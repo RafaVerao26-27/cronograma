@@ -73,18 +73,24 @@
    "status": "confirmado"
   },
   {
-   "id": "dunadoons",
-   "data": "2026-12-16",
-   "nome": "Dunadoonsday",
    "cat": "lil",
-   "status": "confirmado"
+   "data": "2026-12-16",
+   "fim": "22:00",
+   "inicio": "14:00",
+   "nome": "Dunadoonsday",
+   "quem": "Irmão",
+   "status": "confirmado",
+   "id": "dunadoons"
   },
   {
-   "id": "pizzas",
-   "data": "2026-12-19",
-   "nome": "Pizzas e vinhos",
    "cat": "lil",
-   "status": "confirmado"
+   "data": "2026-12-19",
+   "fim": "20:00",
+   "inicio": "17:00",
+   "nome": "Pizzas e vinhos",
+   "quem": "Parceirol",
+   "status": "confirmado",
+   "id": "pizzas"
   },
   {
    "id": "bonfimagradecer",
@@ -457,5 +463,5 @@
    "ordem": 14
   }
  ],
- "atualizado": "2026-11-28 14:34"
+ "atualizado": "2026-11-28 14:45"
 }
