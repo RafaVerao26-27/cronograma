@@ -1,28 +1,10 @@
 {
  "eventos": [
   {
-   "id": "clareou",
-   "atracoes": "Ivete Sangalo",
-   "cat": "verm",
-   "data": "2026-11-14",
-   "nome": "Clareou",
-   "obs": "Festa de samba, do fim da tarde à noite",
-   "status": "confirmado"
-  },
-  {
-   "id": "precaju",
-   "cat": "verm",
-   "data": "2026-11-15",
-   "local": "Aracaju",
-   "nome": "Precaju",
-   "status": "confirmado"
-  },
-  {
-   "id": "ilha",
+   "id": "amigosecreto",
    "cat": "lil",
-   "data": "2026-11-20",
-   "dataFim": "2026-11-22",
-   "nome": "Encontro Pedagógico Ilha",
+   "data": "2026-12-05",
+   "nome": "Amigo secreto da gayzada",
    "status": "confirmado"
   },
   {
@@ -34,103 +16,22 @@
    "status": "confirmado"
   },
   {
-   "id": "santabarbara",
-   "cat": "azul",
-   "data": "2026-12-04",
-   "local": "Centro Histórico",
-   "nome": "Festa de Santa Bárbara",
-   "status": "confirmado"
-  },
-  {
-   "id": "amigosecreto",
-   "cat": "lil",
-   "data": "2026-12-05",
-   "nome": "Amigo secreto da gayzada",
-   "status": "confirmado"
-  },
-  {
-   "id": "saudade",
-   "atracoes": "É o Tchan e Cheiro de Amor, com participações de Patrícia Gomes, Tatau, Tuca Fernandes e Pierre Onassis",
-   "cat": "verm",
-   "data": "2026-12-08",
-   "local": "Casa Baluarte",
-   "nome": "Alô Saudade!",
-   "obs": "Festa com sucessos do axé dos anos 90 e 2000",
-   "status": "confirmado"
-  },
-  {
-   "id": "confmendel",
-   "cat": "lil",
-   "data": "2026-12-12",
-   "nome": "Confra Mendel",
-   "status": "confirmado"
-  },
-  {
-   "id": "lancha",
-   "cat": "lil",
-   "data": "2026-12-13",
-   "nome": "Lancha Axé & Cia",
-   "status": "confirmado"
-  },
-  {
-   "id": "dunadoons",
-   "cat": "lil",
-   "data": "2026-12-16",
-   "fim": "22:00",
-   "inicio": "14:00",
-   "nome": "Dunadoonsday",
-   "quem": "Irmão",
-   "status": "confirmado"
-  },
-  {
-   "id": "pizzas",
-   "cat": "lil",
-   "data": "2026-12-19",
-   "fim": "20:00",
-   "inicio": "17:00",
-   "nome": "Pizzas e vinhos",
-   "quem": "Parceirol",
-   "status": "confirmado"
-  },
-  {
    "id": "bonfimagradecer",
    "cat": "lil",
    "data": "2026-12-20",
    "inicio": "06:00",
    "local": "Igreja do Bonfim",
-   "nome": "Bonfim pra agradecer",
+   "nome": "Bonfim pra agradecer (Corrida)",
    "obs": "Corrida, com largada às 6h da manhã",
    "status": "confirmado"
   },
   {
-   "id": "piscina-ganem",
-   "cat": "lil",
-   "data": "2026-12-20",
-   "inicio": "11:00",
-   "local": "Casa de Ganem",
-   "nome": "Piscina na casa de Ganem",
-   "quem": "Ganem",
-   "status": "confirmado"
-  },
-  {
-   "id": "confperfil",
-   "cat": "lil",
-   "data": "2026-12-22",
-   "nome": "Confra Perfil",
-   "status": "confirmado"
-  },
-  {
-   "id": "natal",
-   "cat": "azul",
-   "data": "2026-12-24",
-   "nome": "Natal",
-   "status": "confirmado"
-  },
-  {
-   "id": "reveillon",
-   "cat": "azul",
-   "data": "2026-12-31",
-   "nome": "Réveillon",
+   "id": "carnaval",
+   "cat": "verm",
+   "data": "2027-02-04",
+   "dataFim": "2027-02-10",
+   "nome": "Carnaval (Sessão Especial)",
+   "obs": "Abertura oficial em 04/02; Arrastão da Quarta-feira de Cinzas em 10/02",
    "status": "confirmado"
   },
   {
@@ -141,62 +42,36 @@
    "status": "confirmado"
   },
   {
-   "id": "pordosom",
-   "atracoes": "Daniela Mercury (27ª edição)",
+   "id": "clareou",
+   "atracoes": "Ivete Sangalo",
    "cat": "verm",
-   "data": "2027-01-01",
-   "inicio": "16:00",
-   "local": "Farol da Barra",
-   "nome": "Pôr do Som",
-   "status": "confirmado",
-   "valor": "Gratuito"
+   "data": "2026-11-14",
+   "nome": "Clareou",
+   "obs": "Festa de samba, do fim da tarde à noite",
+   "status": "confirmado"
   },
   {
-   "id": "vitoryuri",
+   "id": "confmendel",
    "cat": "lil",
-   "data": "2027-01-02",
-   "nome": "Churrasco na casa de Vitor e Yuri",
-   "quem": "Vitor e Yuri",
+   "data": "2026-12-12",
+   "nome": "Confra Mendel",
    "status": "confirmado"
   },
   {
-   "id": "showdani",
-   "atracoes": "Daniela Mercury, no último dia do Festival Virada Salvador. Na mesma noite: É o Tchan, Edson Gomes, BaianaSystem e Psirico",
-   "cat": "verm",
-   "data": "2027-01-03",
-   "local": "Arena O Canto da Cidade, Boca do Rio",
-   "nome": "Show de Dani",
-   "obs": "Show diferente do Pôr do Som. O festival vai de 30/12 a 03/01, com camarote pago à parte.",
+   "id": "confperfil",
+   "cat": "lil",
+   "data": "2026-12-22",
+   "nome": "Confra Perfil",
    "status": "confirmado"
   },
   {
-   "id": "sarau",
-   "atracoes": "Carlinhos Brown; convidados ainda não divulgados",
-   "cat": "verm",
-   "data": "2027-01-10",
-   "inicio": "16:00",
-   "local": "Candyall Guetho Square, Rua Paulo Afonso, 411, Candeal",
-   "nome": "Sarau du Brown",
-   "obs": "Ingressos costumam sair pela Sympla e pela Bora Tickets",
-   "status": "confirmado"
-  },
-  {
-   "id": "lavagem",
-   "cat": "azul",
-   "data": "2027-01-14",
-   "local": "Cortejo da Conceição da Praia até o Bonfim",
-   "nome": "Lavagem do Bonfim",
-   "status": "confirmado",
-   "valor": "Gratuito"
-  },
-  {
-   "id": "timbalada",
-   "atracoes": "Timbalada",
-   "cat": "verm",
-   "data": "2027-01-17",
-   "local": "Candyall Guetho Square, Candeal",
-   "nome": "Ensaio da Timbalada",
-   "obs": "Ingressos para pista, camarote e lounge pela Bora Tickets",
+   "id": "dunadoons",
+   "cat": "lil",
+   "data": "2026-12-16",
+   "fim": "22:00",
+   "inicio": "14:00",
+   "nome": "Dunadoonsday",
+   "quem": "Irmão",
    "status": "confirmado"
   },
   {
@@ -220,12 +95,137 @@
    "valor": "Gratuito"
   },
   {
-   "id": "carnaval",
+   "id": "ilha",
+   "cat": "lil",
+   "data": "2026-11-20",
+   "dataFim": "2026-11-22",
+   "nome": "Encontro Pedagógico Ilha",
+   "status": "confirmado"
+  },
+  {
+   "id": "lancha",
+   "cat": "lil",
+   "data": "2026-12-13",
+   "nome": "Lancha Axé & Cia",
+   "status": "confirmado"
+  },
+  {
+   "id": "lavagem",
+   "cat": "azul",
+   "data": "2027-01-14",
+   "local": "Cortejo da Conceição da Praia até o Bonfim",
+   "nome": "Lavagem do Bonfim",
+   "status": "confirmado",
+   "valor": "Gratuito"
+  },
+  {
+   "id": "natal",
+   "cat": "azul",
+   "data": "2026-12-24",
+   "nome": "Natal",
+   "status": "confirmado"
+  },
+  {
+   "id": "piscina-ganem",
+   "cat": "lil",
+   "data": "2026-12-20",
+   "inicio": "11:00",
+   "local": "Casa de Ganem",
+   "nome": "Piscina na casa de Ganem",
+   "quem": "Ganem",
+   "status": "confirmado"
+  },
+  {
+   "id": "pizzas",
+   "cat": "lil",
+   "data": "2026-12-19",
+   "fim": "20:00",
+   "inicio": "17:00",
+   "nome": "Pizzas e vinhos",
+   "quem": "Parceirol",
+   "status": "confirmado"
+  },
+  {
+   "id": "pordosom",
+   "atracoes": "Daniela Mercury (27ª edição)",
    "cat": "verm",
-   "data": "2027-02-04",
-   "dataFim": "2027-02-10",
-   "nome": "Carnaval (Sessão Especial)",
-   "obs": "Abertura oficial em 04/02; Arrastão da Quarta-feira de Cinzas em 10/02",
+   "data": "2027-01-01",
+   "inicio": "16:00",
+   "local": "Farol da Barra",
+   "nome": "Pôr do Som",
+   "status": "confirmado",
+   "valor": "Gratuito"
+  },
+  {
+   "id": "precaju",
+   "cat": "verm",
+   "data": "2026-11-15",
+   "local": "Aracaju",
+   "nome": "Precaju",
+   "status": "confirmado"
+  },
+  {
+   "id": "reveillon",
+   "cat": "azul",
+   "data": "2026-12-31",
+   "nome": "Réveillon",
+   "status": "confirmado"
+  },
+  {
+   "id": "santabarbara",
+   "cat": "azul",
+   "data": "2026-12-04",
+   "local": "Centro Histórico",
+   "nome": "Festa de Santa Bárbara",
+   "status": "confirmado"
+  },
+  {
+   "id": "sarau",
+   "atracoes": "Carlinhos Brown; convidados ainda não divulgados",
+   "cat": "verm",
+   "data": "2027-01-10",
+   "inicio": "16:00",
+   "local": "Candyall Guetho Square, Rua Paulo Afonso, 411, Candeal",
+   "nome": "Sarau du Brown",
+   "obs": "Ingressos costumam sair pela Sympla e pela Bora Tickets",
+   "status": "confirmado"
+  },
+  {
+   "id": "saudade",
+   "atracoes": "É o Tchan e Cheiro de Amor, com participações de Patrícia Gomes, Tatau, Tuca Fernandes e Pierre Onassis",
+   "cat": "verm",
+   "data": "2026-12-08",
+   "local": "Casa Baluarte",
+   "nome": "Alô Saudade!",
+   "obs": "Festa com sucessos do axé dos anos 90 e 2000",
+   "status": "confirmado"
+  },
+  {
+   "id": "showdani",
+   "atracoes": "Daniela Mercury, no último dia do Festival Virada Salvador. Na mesma noite: É o Tchan, Edson Gomes, BaianaSystem e Psirico",
+   "cat": "verm",
+   "data": "2027-01-03",
+   "local": "Arena O Canto da Cidade, Boca do Rio",
+   "nome": "Show de Dani",
+   "obs": "Show diferente do Pôr do Som. O festival vai de 30/12 a 03/01, com camarote pago à parte.",
+   "status": "confirmado"
+  },
+  {
+   "id": "timbalada",
+   "atracoes": "Timbalada",
+   "cat": "verm",
+   "data": "2027-01-17",
+   "local": "Candyall Guetho Square, Candeal",
+   "nome": "Ensaio da Timbalada",
+   "obs": "Ingressos para pista, camarote e lounge pela Bora Tickets",
+   "status": "confirmado"
+  },
+  {
+   "id": "vitoryuri",
+   "cat": "lil",
+   "data": "2027-01-02",
+   "nome": "Churrasco na casa de Vitor e Yuri",
+   "quem": "Vitor e Yuri",
    "status": "confirmado"
   }
  ],
@@ -300,61 +300,6 @@
  ],
  "news": [
   {
-   "id": "n-ivete-30",
-   "fonte": "https://atarde.com.br/carnaval/ivete-sangalo-em-30-carnavais-relembre-a-trajetoria-da-cantora-em-salvador-1408513",
-   "ordem": 1,
-   "resumo": "A Tarde relembra a trajetória da cantora na folia de Salvador: em 2027 ela completa três décadas puxando trio elétrico.",
-   "tags": [
-    "ivete",
-    "carnaval"
-   ],
-   "titulo": "Ivete chega a 30 Carnavais no comando de trio em 2027",
-   "veiculo": "A Tarde",
-   "vistoEm": "2026-11-28"
-  },
-  {
-   "id": "n-tropicalia-tema",
-   "data": "2026-11-27",
-   "fonte": "https://www.metro1.com.br/noticias/cultura/192082,carnaval-de-salvador-tera-tropicalia-como-tema-em-2027",
-   "ordem": 1,
-   "resumo": "Bruno Reis anunciou a homenagem aos 60 anos do movimento durante a entrega da sede reformada do Ilê Aiyê. A festa oficial vai de 4 a 9 de fevereiro, com Arrastão no dia 10.",
-   "tags": [
-    "carnaval",
-    "cultura"
-   ],
-   "titulo": "Tropicália será o tema do Carnaval de Salvador 2027",
-   "veiculo": "Metro1",
-   "vistoEm": "2026-11-28"
-  },
-  {
-   "id": "n-claudia-carnaval-prefeitura",
-   "data": "2026-11-27",
-   "fonte": "https://bahianoticias.com.br/holofote/noticia/86375-bruno-reis-explica-ausencia-de-claudia-leitte-no-festival-virada-salvador-e-promete-artista-no-carnaval",
-   "ordem": 2,
-   "resumo": "Segundo Bruno Reis, a agenda lotada de fim de ano tirou Claudia Leitte da grade da Virada, mas ela estará entre as atrações da Prefeitura na folia, que terá só artistas baianos contratados.",
-   "tags": [
-    "claudia",
-    "carnaval"
-   ],
-   "titulo": "Prefeito explica ausência de Claudia na Virada e a garante no Carnaval",
-   "veiculo": "Bahia Notícias",
-   "vistoEm": "2026-11-28"
-  },
-  {
-   "id": "n-ivete-previa",
-   "data": "2026-11-19",
-   "fonte": "https://www.correio24horas.com.br/em-alta/ivete-sangalo-libera-previa-de-musica-e-da-pistas-sobre-aposta-para-o-carnaval-de-2027-1126",
-   "ordem": 2,
-   "resumo": "A cantora mostrou um trecho da nova faixa nas redes e deixou os fãs especulando sobre a aposta para o verão.",
-   "tags": [
-    "ivete",
-    "lancamento"
-   ],
-   "titulo": "Ivete solta prévia da música que prepara para o Carnaval 2027",
-   "veiculo": "Correio",
-   "vistoEm": "2026-11-28"
-  },
-  {
    "id": "n-calendario-verao",
    "data": "2026-11-27",
    "fonte": "https://aloalobahia.com/noticias/2026/11/27/de-shakira-ao-carnaval-prefeitura-de-salvador-divulga-calendario-de-festas-do-verao-2026-2027/",
@@ -371,15 +316,41 @@
    "vistoEm": "2026-11-28"
   },
   {
-   "id": "n-ivete-coruja",
-   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/84639-ivete-sangalo-anuncia-vendas-do-bloco-coruja-para-carnaval-de-salvador-de-2027-com-2-dias-de-desfile",
-   "ordem": 3,
-   "resumo": "Ivete antecipou a venda de abadás do Coruja. Ela também está confirmada no Camarote Salvador na terça de Carnaval, 9 de fevereiro.",
+   "id": "n-carnaval-datas",
+   "fonte": "https://atarde.com.br/carnaval/carnaval-de-salvador-2027-veja-tudo-o-que-ja-esta-confirmado-para-a-folia-1405888",
+   "ordem": 13,
+   "resumo": "O pré-Carnaval começa em 29/01, com Furdunço no sábado (30) e Fuzuê no domingo (31). A abertura oficial é em 04/02 e o Arrastão, em 10/02.",
    "tags": [
-    "ivete",
     "carnaval"
    ],
-   "titulo": "Bloco Coruja 2027: vendas abertas e dois dias de desfile",
+   "titulo": "Carnaval 2027 terá 13 dias de folia",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-11-28"
+  },
+  {
+   "id": "n-claudia-album",
+   "fonte": "https://atarde.com.br/carnaval/claudia-leitte-anuncia-novo-album-com-homenagem-especial-a-netinho-1409137",
+   "ordem": 8,
+   "resumo": "O disco guia o Carnaval da cantora, que diz preferir contar sua história em álbuns a apostar numa única música da folia.",
+   "tags": [
+    "claudia",
+    "lancamento"
+   ],
+   "titulo": "Claudia Leitte anuncia álbum novo com homenagem a Netinho",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-11-28"
+  },
+  {
+   "id": "n-claudia-carnaval-prefeitura",
+   "data": "2026-11-27",
+   "fonte": "https://bahianoticias.com.br/holofote/noticia/86375-bruno-reis-explica-ausencia-de-claudia-leitte-no-festival-virada-salvador-e-promete-artista-no-carnaval",
+   "ordem": 2,
+   "resumo": "Segundo Bruno Reis, a agenda lotada de fim de ano tirou Claudia Leitte da grade da Virada, mas ela estará entre as atrações da Prefeitura na folia, que terá só artistas baianos contratados.",
+   "tags": [
+    "claudia",
+    "carnaval"
+   ],
+   "titulo": "Prefeito explica ausência de Claudia na Virada e a garante no Carnaval",
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-11-28"
   },
@@ -399,17 +370,16 @@
    "vistoEm": "2026-11-28"
   },
   {
-   "id": "n-timbalada-ensaio",
-   "data": "2026-11-15",
-   "fonte": "https://www.bahianoticias.com.br/bnhall/noticia/11337-timbalada-abre-temporada-de-ensaios-de-verao-com-candyall-lotado-e-participacao-de-carlinhos-brown",
-   "ordem": 4,
-   "resumo": "A temporada começou com ingressos esgotados e participação de Carlinhos Brown. A banda apresentou a aposta para o Carnaval 2027, “Se Não For Timbalada, Esqueça”.",
+   "id": "n-dani-baile",
+   "fonte": "https://www.correio24horas.com.br/em-alta/daniela-mercury-tera-baile-a-fantasia-inedito-no-carnaval-de-salvador-2027-com-direito-a-12h-de-musica-veja-valores-0926",
+   "ordem": 6,
+   "resumo": "A Rainha vai abrir a folia de um jeito diferente, com uma festa longa no Camarote Baiano.",
    "tags": [
-    "ensaios",
-    "lancamento"
+    "daniela",
+    "carnaval"
    ],
-   "titulo": "Timbalada abre ensaios com Candyall lotado e música nova",
-   "veiculo": "Bahia Notícias",
+   "titulo": "Daniela terá baile à fantasia inédito no Carnaval 2027",
+   "veiculo": "Correio",
    "vistoEm": "2026-11-28"
   },
   {
@@ -427,6 +397,56 @@
    "vistoEm": "2026-11-28"
   },
   {
+   "id": "n-ensaios",
+   "fonte": "https://atarde.com.br/verao/ensaios-de-verao-em-salvador-veja-datas-e-atracoes-confirmadas-1408585",
+   "ordem": 11,
+   "resumo": "Timbalada, Carlinhos Brown, Xanddy Harmonia e Filhos de Jorge estão entre os confirmados da temporada.",
+   "tags": [
+    "ensaios"
+   ],
+   "titulo": "Ensaios de verão 2026/2027: datas e atrações",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-11-28"
+  },
+  {
+   "id": "n-festival-verao",
+   "fonte": "https://www.correio24horas.com.br/em-alta/jao-e-confirmado-no-festival-de-verao-salvador-2027-veja-atracoes-e-precos-dos-ingressos-que-comecam-a-ser-vendidos-hoje-1026",
+   "ordem": 14,
+   "resumo": "Na Arena Festival, com Jão, Marina Sena, Saulo, Timbalada & Olodum e outros nomes.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Festival de Verão 2027 será em 23 e 24 de janeiro",
+   "veiculo": "Correio",
+   "vistoEm": "2026-11-28"
+  },
+  {
+   "id": "n-ivete-30",
+   "fonte": "https://atarde.com.br/carnaval/ivete-sangalo-em-30-carnavais-relembre-a-trajetoria-da-cantora-em-salvador-1408513",
+   "ordem": 1,
+   "resumo": "A Tarde relembra a trajetória da cantora na folia de Salvador: em 2027 ela completa três décadas puxando trio elétrico.",
+   "tags": [
+    "ivete",
+    "carnaval"
+   ],
+   "titulo": "Ivete chega a 30 Carnavais no comando de trio em 2027",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-11-28"
+  },
+  {
+   "id": "n-ivete-coruja",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/84639-ivete-sangalo-anuncia-vendas-do-bloco-coruja-para-carnaval-de-salvador-de-2027-com-2-dias-de-desfile",
+   "ordem": 3,
+   "resumo": "Ivete antecipou a venda de abadás do Coruja. Ela também está confirmada no Camarote Salvador na terça de Carnaval, 9 de fevereiro.",
+   "tags": [
+    "ivete",
+    "carnaval"
+   ],
+   "titulo": "Bloco Coruja 2027: vendas abertas e dois dias de desfile",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-11-28"
+  },
+  {
    "id": "n-ivete-natal-estrelas",
    "data": "2026-11-25",
    "fonte": "https://aloalobahia.com/noticias/2026/11/25/salvador-tera-shows-de-ivete-sangalo-liniker-e-maria-rita-em-dezembro-veja-programacao/",
@@ -441,29 +461,17 @@
    "vistoEm": "2026-11-28"
   },
   {
-   "id": "n-dani-baile",
-   "fonte": "https://www.correio24horas.com.br/em-alta/daniela-mercury-tera-baile-a-fantasia-inedito-no-carnaval-de-salvador-2027-com-direito-a-12h-de-musica-veja-valores-0926",
-   "ordem": 6,
-   "resumo": "A Rainha vai abrir a folia de um jeito diferente, com uma festa longa no Camarote Baiano.",
+   "id": "n-ivete-previa",
+   "data": "2026-11-19",
+   "fonte": "https://www.correio24horas.com.br/em-alta/ivete-sangalo-libera-previa-de-musica-e-da-pistas-sobre-aposta-para-o-carnaval-de-2027-1126",
+   "ordem": 2,
+   "resumo": "A cantora mostrou um trecho da nova faixa nas redes e deixou os fãs especulando sobre a aposta para o verão.",
    "tags": [
-    "daniela",
-    "carnaval"
-   ],
-   "titulo": "Daniela terá baile à fantasia inédito no Carnaval 2027",
-   "veiculo": "Correio",
-   "vistoEm": "2026-11-28"
-  },
-  {
-   "id": "n-claudia-album",
-   "fonte": "https://atarde.com.br/carnaval/claudia-leitte-anuncia-novo-album-com-homenagem-especial-a-netinho-1409137",
-   "ordem": 8,
-   "resumo": "O disco guia o Carnaval da cantora, que diz preferir contar sua história em álbuns a apostar numa única música da folia.",
-   "tags": [
-    "claudia",
+    "ivete",
     "lancamento"
    ],
-   "titulo": "Claudia Leitte anuncia álbum novo com homenagem a Netinho",
-   "veiculo": "A Tarde",
+   "titulo": "Ivete solta prévia da música que prepara para o Carnaval 2027",
+   "veiculo": "Correio",
    "vistoEm": "2026-11-28"
   },
   {
@@ -480,18 +488,6 @@
    "vistoEm": "2026-11-28"
   },
   {
-   "id": "n-ensaios",
-   "fonte": "https://atarde.com.br/verao/ensaios-de-verao-em-salvador-veja-datas-e-atracoes-confirmadas-1408585",
-   "ordem": 11,
-   "resumo": "Timbalada, Carlinhos Brown, Xanddy Harmonia e Filhos de Jorge estão entre os confirmados da temporada.",
-   "tags": [
-    "ensaios"
-   ],
-   "titulo": "Ensaios de verão 2026/2027: datas e atrações",
-   "veiculo": "A Tarde",
-   "vistoEm": "2026-11-28"
-  },
-  {
    "id": "n-saulo-caldas",
    "fonte": "https://atarde.com.br/carnaval/saulo-e-luiz-caldas-farao-encontro-inedito-no-carnaval-de-salvador-1404096",
    "ordem": 12,
@@ -505,29 +501,33 @@
    "vistoEm": "2026-11-28"
   },
   {
-   "id": "n-carnaval-datas",
-   "fonte": "https://atarde.com.br/carnaval/carnaval-de-salvador-2027-veja-tudo-o-que-ja-esta-confirmado-para-a-folia-1405888",
-   "ordem": 13,
-   "resumo": "O pré-Carnaval começa em 29/01, com Furdunço no sábado (30) e Fuzuê no domingo (31). A abertura oficial é em 04/02 e o Arrastão, em 10/02.",
+   "id": "n-timbalada-ensaio",
+   "data": "2026-11-15",
+   "fonte": "https://www.bahianoticias.com.br/bnhall/noticia/11337-timbalada-abre-temporada-de-ensaios-de-verao-com-candyall-lotado-e-participacao-de-carlinhos-brown",
+   "ordem": 4,
+   "resumo": "A temporada começou com ingressos esgotados e participação de Carlinhos Brown. A banda apresentou a aposta para o Carnaval 2027, “Se Não For Timbalada, Esqueça”.",
    "tags": [
-    "carnaval"
+    "ensaios",
+    "lancamento"
    ],
-   "titulo": "Carnaval 2027 terá 13 dias de folia",
-   "veiculo": "A Tarde",
+   "titulo": "Timbalada abre ensaios com Candyall lotado e música nova",
+   "veiculo": "Bahia Notícias",
    "vistoEm": "2026-11-28"
   },
   {
-   "id": "n-festival-verao",
-   "fonte": "https://www.correio24horas.com.br/em-alta/jao-e-confirmado-no-festival-de-verao-salvador-2027-veja-atracoes-e-precos-dos-ingressos-que-comecam-a-ser-vendidos-hoje-1026",
-   "ordem": 14,
-   "resumo": "Na Arena Festival, com Jão, Marina Sena, Saulo, Timbalada & Olodum e outros nomes.",
+   "id": "n-tropicalia-tema",
+   "data": "2026-11-27",
+   "fonte": "https://www.metro1.com.br/noticias/cultura/192082,carnaval-de-salvador-tera-tropicalia-como-tema-em-2027",
+   "ordem": 1,
+   "resumo": "Bruno Reis anunciou a homenagem aos 60 anos do movimento durante a entrega da sede reformada do Ilê Aiyê. A festa oficial vai de 4 a 9 de fevereiro, com Arrastão no dia 10.",
    "tags": [
-    "shows"
+    "carnaval",
+    "cultura"
    ],
-   "titulo": "Festival de Verão 2027 será em 23 e 24 de janeiro",
-   "veiculo": "Correio",
+   "titulo": "Tropicália será o tema do Carnaval de Salvador 2027",
+   "veiculo": "Metro1",
    "vistoEm": "2026-11-28"
   }
  ],
- "atualizado": "2026-11-28 16:23"
+ "atualizado": "2026-11-28 17:36"
 }
