@@ -92,7 +92,9 @@
    "nome": "Bonfim pra agradecer",
    "cat": "lil",
    "local": "Igreja do Bonfim",
-   "status": "confirmado"
+   "status": "confirmado",
+   "inicio": "06:00",
+   "obs": "Corrida, com largada às 6h da manhã"
   },
   {
    "id": "confperfil",
@@ -208,6 +210,16 @@
    "nome": "Carnaval (Sessão Especial)",
    "cat": "verm",
    "obs": "Abertura oficial em 04/02; Arrastão da Quarta-feira de Cinzas em 10/02",
+   "status": "confirmado"
+  },
+  {
+   "id": "piscina-ganem",
+   "nome": "Piscina na casa de Ganem",
+   "data": "2026-12-20",
+   "inicio": "11:00",
+   "cat": "lil",
+   "local": "Casa de Ganem",
+   "quem": "Ganem",
    "status": "confirmado"
   }
  ],
@@ -445,5 +457,5 @@
    "ordem": 14
   }
  ],
- "atualizado": "2026-11-28 13:17"
+ "atualizado": "2026-11-28 14:34"
 }
