@@ -318,14 +318,14 @@ textarea{min-height:80px;resize:vertical}
     <div class="trilha" id="trilha" aria-live="polite"></div>
   </div>
   <svg class="wave" viewBox="0 0 1200 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 C150 0 300 26 450 12 S750 0 900 12 S1100 24 1200 8 V26 H0Z" fill="#ffffff" opacity=".5"/><path class="w2" d="M0 20 C200 6 350 26 600 16 S950 6 1200 18 V26 H0Z"/></svg>
-  <div class="seaband"><nav class="tabs tnav" role="tablist" aria-label="Seções"><button role="tab" data-v="agenda" aria-selected="true"><span class="ti" aria-hidden="true">📅</span><span>Agenda</span></button><button role="tab" data-v="calendario" aria-selected="false"><span class="ti" aria-hidden="true">🗓️</span><span>Calendário</span></button><button role="tab" data-v="ideias" aria-selected="false" class="tab-ideias"><span class="ti" aria-hidden="true">💡</span><span>Ideias</span></button><button role="tab" data-v="cidade" aria-selected="false"><span class="ti" aria-hidden="true">🎉</span><span>Agenda na Cidade</span></button><button role="tab" data-v="news" aria-selected="false"><span class="ti" aria-hidden="true">📰</span><span>RafaNews</span></button></nav></div>
+  <div class="seaband"><nav class="tabs tnav" role="tablist" aria-label="Seções"><button role="tab" data-v="cidade" aria-selected="true"><span class="ti" aria-hidden="true">🎉</span><span>Agenda na Cidade</span></button><button role="tab" data-v="news" aria-selected="false"><span class="ti" aria-hidden="true">📰</span><span>RafaNews</span></button><button role="tab" data-v="calendario" aria-selected="false"><span class="ti" aria-hidden="true">🗓️</span><span>Calendário</span></button><button role="tab" data-v="ideias" aria-selected="false" class="tab-ideias"><span class="ti" aria-hidden="true">💡</span><span>Ideias</span></button><button role="tab" data-v="agenda" aria-selected="false"><span class="ti" aria-hidden="true">📅</span><span>Agenda particular</span></button></nav></div>
 </header>
 <main>
   <div class="bar fl" id="filters"></div>
   <div id="view"></div>
 <p class="note" style="text-align:center;margin-top:30px">Versão para visualização · atualizada em <span id="atu"></span></p>
 </main>
-<nav class="tabs bnav" role="tablist" aria-label="Seções"><button role="tab" data-v="agenda" aria-selected="true"><span class="ti" aria-hidden="true">📅</span><span>Agenda</span></button><button role="tab" data-v="calendario" aria-selected="false"><span class="ti" aria-hidden="true">🗓️</span><span>Calendário</span></button><button role="tab" data-v="ideias" aria-selected="false" class="tab-ideias"><span class="ti" aria-hidden="true">💡</span><span>Ideias</span></button><button role="tab" data-v="cidade" aria-selected="false"><span class="ti" aria-hidden="true">🎉</span><span>Cidade</span></button><button role="tab" data-v="news" aria-selected="false"><span class="ti" aria-hidden="true">📰</span><span>News</span></button></nav>
+<nav class="tabs bnav" role="tablist" aria-label="Seções"><button role="tab" data-v="cidade" aria-selected="true"><span class="ti" aria-hidden="true">🎉</span><span>Cidade</span></button><button role="tab" data-v="news" aria-selected="false"><span class="ti" aria-hidden="true">📰</span><span>News</span></button><button role="tab" data-v="calendario" aria-selected="false"><span class="ti" aria-hidden="true">🗓️</span><span>Calendário</span></button><button role="tab" data-v="ideias" aria-selected="false" class="tab-ideias"><span class="ti" aria-hidden="true">💡</span><span>Ideias</span></button><button role="tab" data-v="agenda" aria-selected="false"><span class="ti" aria-hidden="true">📅</span><span>Particular</span></button></nav>
 <button class="fab" id="fab" data-act="new" aria-label="Novo evento">+</button>
 <div class="ov" id="ov"><div class="sheet" id="modal" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast"></div>
@@ -352,9 +352,9 @@ const ddmm=s=>s.slice(8,10)+"/"+s.slice(5,7);
 const now=new Date();const TODAY=iso(now);
 const daysTo=s=>Math.round((pd(s)-pd(TODAY))/864e5);
 
-let city=CITY.map((c,i)=>({...c,id:"c"+i})),meta=null,fTipo="todos",qT=new Set(["ensaio","axe","pagode","samba"]),events=[],ideas=[],db=null,canWrite=true,view=location.hash.slice(1)||"agenda";
+let city=CITY.map((c,i)=>({...c,id:"c"+i})),meta=null,fTipo="todos",qT=new Set(["ensaio","axe","pagode","samba"]),events=[],ideas=[],db=null,canWrite=true,view=location.hash.slice(1)||"cidade";
 let fCat=new Set(["azul","verm","lil"]),fSt="todos",showPast=false;
-if(!["agenda","calendario","ideias","cidade","news"].includes(view))view="agenda";
+if(!["agenda","calendario","ideias","cidade","news"].includes(view))view="cidade";
 
 function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",2600)}
 const endOf=e=>e.dataFim||e.data;
