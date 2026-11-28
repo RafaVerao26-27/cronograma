@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verão 26/27 · Salvador</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: festa de verão em Salvador — axé, sol, mar, alegria
+   IDEA: o quadro de parede do Rafael pintado com as cores de um abadá
+   PICTURE: céu de pôr do sol com sol grande e ondas turquesa; a agenda logo abaixo
+   COLOUR and TYPE: amarelo-sol, laranja, rosa-axé, turquesa do mar; Baloo 2 + Nunito Sans
+   LAYOUT: cabeçalho quente com contadores, mar com abas, conteúdo até 1100px */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#061a28);--ink:light-dark(#1b1033,#f3f7fb);--mute:light-dark(#5e5873,#a6b9c8);
+--line:light-dark(#f0e6da,#173248);--card:light-dark(#fff6e6,#0d2638);
+--sea:#00a9c4;--deep:#0066b3;--sun:#ffd400;--orange:#ff7a00;--pink:#ff2e7e;
+--azul:#0091e6;--verm:#ff3b2f;--lil:#a63dff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+.top{background:linear-gradient(180deg,var(--g1) 0%,var(--g2) 35%,var(--g3) 65%,var(--g4) 100%);color:#1b1033;transition:background .8s;position:relative;overflow:hidden}
+.top .in{padding:clamp(22px,4vw,44px) max(5vw,16px) 0;position:relative;z-index:1;max-width:1240px}
+.top svg.sun{position:absolute;right:max(2vw,6px);bottom:48px;width:min(440px,44vw);pointer-events:none}
+.top h1{font-size:clamp(36px,6.4vw,58px);font-weight:800;color:#1b1033;text-shadow:3px 3px 0 rgba(255,255,255,.55)}
+.top p{margin:6px 0 18px;font-weight:800;color:var(--sub)}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.stat{background:#fff;border-radius:16px;padding:10px 18px;box-shadow:0 6px 0 rgba(27,16,51,.15)}
+.stat b{display:block;font:800 32px/1 "Baloo 2",sans-serif}
+.stat:nth-child(1) b{color:var(--pink)}.stat:nth-child(2) b{color:var(--orange)}.stat:nth-child(3) b{color:var(--sea)}
+.stat span{font-size:14px;font-weight:700;color:#4b4060}
+
+/* ---- visual por momento do dia ---- */
+:root{--g1:#1e88e5;--g2:#42a5f5;--g3:#7cc8ff;--g4:#c4e9ff;--sub:#0b2a55;--band:#00a9c4;--mar:#0277bd;--mar2:#29b6f6;--sh1:#ff2e7e;--sh2:#0066b3}
+:root[data-per=manha]{--g1:#8fd3ff;--g2:#b9e6ff;--g3:#dff4ff;--g4:#fff0d4;--sub:#1f3a66;--band:#5fd3e6;--mar:#3cb4d8;--mar2:#a6e6f2;--pink:#ff6f91;--orange:#ff9a3d;--sea:#2bb8d1;--sh1:#ff8fab;--sh2:#4a90d9}
+:root[data-per=por]{--g1:#34428f;--g2:#9b55a0;--g3:#ff7e5f;--g4:#ffb347;--sub:#fff2e6;--band:#2a6fb0;--mar:#1f4f8a;--mar2:#ff9966;--pink:#ff2e7e;--orange:#ff5a1f;--sea:#8a4fff;--sh1:#7a1fa0;--sh2:#1b1033}
+:root[data-per=noite]{--g1:#040b26;--g2:#0b1d4d;--g3:#13306e;--g4:#1d3f80;--sub:#cfe6ff;--band:#0a4b6e;--mar:#082a47;--mar2:#1c4f7a;--pink:#ff4fd8;--orange:#8f6bff;--sea:#00d9c0;--sh1:#ff4fd8;--sh2:#00a9c4}
+:root[data-esp=iemanja]{--g1:#1d5fd1;--g2:#4a9dff;--g3:#a9dcff;--g4:#f2fbff;--mar:#1d5fd1;--mar2:#7ec3ff;--sub:#0d2a5c;--band:#1d5fd1;--sh1:#4a9dff;--sh2:#0d2a5c;--pink:#1d7fe0}
+:root[data-esp=carnaval]{--g1:#1e88e5;--g2:#a63dff;--g3:#ff2e7e;--g4:#ffd400;--mar:#0277bd;--mar2:#29b6f6;--sub:#fff;--band:#1b1033;--sh1:#1b1033;--sh2:#ff2e7e}
+:root[data-esp=bonfim]{--g1:#7cc4ff;--g2:#bfe3ff;--g3:#eaf6ff;--g4:#ffffff;--mar:#1d5fd1;--mar2:#7ec3ff;--sub:#0d2a5c;--band:#1d5fd1;--sh1:#ffb400;--sh2:#1d5fd1;--pink:#1d7fe0;--orange:#e0a000}
+:root[data-esp=bonfim] .top h1 .y{background:#ffd400;color:#1b1033;box-shadow:4px 4px 0 #1d5fd1}
+:root[data-esp=bonfim] .top h1 .v{color:#1d5fd1}:root[data-esp=bonfim] .confete{opacity:.75}:root[data-esp=bonfim] .kick{font-size:15px;background:#fff;color:#1d5fd1;border:2px solid #1d5fd1}
+:root[data-esp=ivete]{--g1:#3fa0f0;--g2:#8fd0ff;--g3:#ffe08a;--g4:#ffc23d;--mar:#0277bd;--mar2:#ffd34d;--sub:#4a2a00;--sh1:#c98a00;--sh2:#7a3a00}
+.top h1 .v{color:#ffd400!important;-webkit-text-stroke:3px #0b3d91;paint-order:stroke fill;text-shadow:5px 5px 0 #0b3d91!important;letter-spacing:.5px}
+.top h1 .y{background:#ff7a00!important;color:#fff!important;box-shadow:4px 4px 0 #0b3d91!important;font-size:.7em}
+:root[data-per=noite] .top h1 .v{text-shadow:0 0 18px rgba(255,212,0,.45),5px 5px 0 #0b3d91!important}
+.mar{position:absolute;left:0;right:0;bottom:44px;height:clamp(90px,14vw,130px);background:linear-gradient(180deg,var(--mar2) 0,var(--mar) 38%,var(--mar) 100%);transition:background .8s}
+.mar::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(180deg,transparent 0 14px,rgba(255,255,255,.18) 14px 16px)}
+.top .in{z-index:2}
+.sun .sunb,.sun .rays{transition:transform 1s,opacity 1s,filter 1s}
+.sun .moon,.sun .stars,.sun .glow{opacity:0;transition:opacity 1s}
+:root[data-per=manha] .sun .sunb{transform:translateY(40px);opacity:.9}
+:root[data-per=manha] .sun .rays{opacity:.45}
+:root[data-per=por] .sun .sunb{transform:translateY(105px);filter:hue-rotate(-25deg) saturate(1.3)}
+:root[data-per=por] .sun .rays{opacity:.3}
+:root[data-per=por] .sun .glow{opacity:.7}
+:root[data-per=noite] .sun .sunb,:root[data-per=noite] .sun .rays{opacity:0}
+:root[data-per=noite] .sun .moon,:root[data-per=noite] .sun .stars,:root[data-per=noite] .sun .glow{opacity:1}
+.sun .beams{transform-origin:200px 131px}
+:root[data-per=noite] .sun .beams{opacity:1}
+@media(prefers-reduced-motion:no-preference){:root[data-per=noite] .sun .beams{animation:sweep 6s ease-in-out infinite alternate}@keyframes sweep{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+.sun .stars circle{animation:tw 3s ease-in-out infinite alternate}.sun .stars circle:nth-child(2n){animation-delay:1.4s}@keyframes tw{to{opacity:.3}}}
+:root[data-per=noite] .confete{filter:saturate(1.5) brightness(1.2)}
+:root[data-per=noite] .stat{background:#16224f;box-shadow:0 6px 0 rgba(0,0,0,.35)}:root[data-per=noite] .stat span{color:#cfe0ff}
+:root[data-per=noite] .tabs button[aria-selected=false],:root[data-per=por] .tabs button[aria-selected=false]{background:rgba(255,255,255,.14)}
+.per{position:absolute;top:12px;left:max(5vw,16px);display:none}
+.peri{display:flex;gap:6px;margin:0 0 10px}
+.peri button{width:36px;height:36px;border-radius:50%;border:2px solid rgba(255,255,255,.7);background:rgba(255,255,255,.25);font-size:17px;cursor:pointer;padding:0;line-height:1}
+.peri button[aria-pressed=true]{background:#fff;border-color:#1b1033;transform:scale(1.1)}
+.peri .auto{width:auto;border-radius:999px;padding:0 10px;font:800 12px "Nunito Sans",sans-serif;color:#1b1033}
+.kickrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px}.kickrow .kick{margin:0}.kickrow .peri{margin:0}
+.confete{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.kick{display:inline-block;background:#1b1033;color:#ffd400;font:800 13px "Nunito Sans",sans-serif;padding:5px 12px;border-radius:999px;margin-bottom:10px;transform:rotate(-2deg)}
+.top h1 .v{color:#fff;text-shadow:3px 3px 0 #ff2e7e,6px 6px 0 #0066b3}
+.top h1 .y{display:inline-block;background:#00a9c4;color:#fff;padding:0 14px;border-radius:14px;transform:rotate(-3deg);font-size:.62em;vertical-align:middle;box-shadow:4px 4px 0 #a63dff;text-shadow:none}
+.trilha .vibe{display:block;font-style:italic;color:#ffe9a8;font-size:14px;margin-top:2px}
+.nw{display:grid;gap:12px}
+.nc{background:var(--card);border-radius:16px;padding:16px 18px;border-left:6px solid var(--c,var(--sea))}
+.nc.fav{border-left-color:#ffb000;background:light-dark(#fff3c4,#2c2608)}
+.nc h3{font-size:21px;font-weight:800;margin:6px 0}
+.nc p{margin:6px 0;font-size:15px}
+.nc .src{font-size:13px;color:var(--mute);font-weight:700}
+.nc a{font-weight:800;color:var(--pink)}
+.nc .tags{display:flex;flex-wrap:wrap;gap:6px}
+.nhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;margin:8px 0 14px}
+.nhead h2{font-size:34px;font-weight:800;background:linear-gradient(90deg,var(--pink),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+.trilha{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:rgba(27,16,51,.88);color:#fff;border-radius:18px;padding:12px 16px;margin-bottom:24px;max-width:640px;box-shadow:0 6px 0 rgba(27,16,51,.2)}
+.trilha .disc{width:46px;height:46px;border-radius:50%;flex:none;background:radial-gradient(circle,#ffd400 0 18%,#1b1033 19% 24%,#ff2e7e 25% 60%,#00a9c4 61% 100%)}
+@media(prefers-reduced-motion:no-preference){.trilha .disc{animation:spin 6s linear infinite}}
+.trilha .tx{flex:1 1 220px}
+.trilha small{display:block;color:#ffd400;font-weight:800;font-size:13px}
+.trilha b{font:800 20px/1.15 "Baloo 2",sans-serif}
+.trilha .ar{color:#d8d0ea;font-size:14px}
+.trilha .acts{display:flex;gap:6px;flex-wrap:wrap}
+.trilha a,.trilha button{border:0;border-radius:999px;padding:8px 14px;font:800 14px "Nunito Sans",sans-serif;text-decoration:none;cursor:pointer;min-height:40px;display:inline-flex;align-items:center}
+.trilha .sp{background:#1ed760;color:#10202c}.trilha .yt{background:#ff2e2e;color:#fff}.trilha .ot{background:rgba(255,255,255,.15);color:#fff}
+.sea{position:relative;background:var(--band);margin-top:-1px}
+.sea svg{position:absolute;left:0;bottom:100%;width:100%;height:44px;display:block}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px) 0;position:relative;z-index:1}
+.tabs button[hidden]{display:none}.tabs button{flex:none;border:0;background:rgba(255,255,255,.18);color:#fff;font:800 16px "Nunito Sans",sans-serif;padding:12px 18px;border-radius:14px 14px 0 0;cursor:pointer;min-height:46px;white-space:nowrap}
+.tabs button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+main{max-width:1100px;margin:0 auto;padding:20px max(4vw,14px) 60px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+.chip{border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:7px 14px;font:800 14px "Nunito Sans",sans-serif;cursor:pointer;min-height:40px}
+.chip[aria-pressed=true]{border-color:transparent;background:var(--k,var(--ink));color:#fff}
+.chip[data-cat=azul]{--k:var(--azul)}.chip[data-cat=verm]{--k:var(--verm)}.chip[data-cat=lil]{--k:var(--lil)}
+.chip[aria-pressed=true] .dot{background:#fff}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.c-azul{background:var(--azul)}.c-verm{background:var(--verm)}.c-lil{background:var(--lil)}
+.btn{border:0;border-radius:14px;padding:10px 18px;font:800 15px "Nunito Sans",sans-serif;cursor:pointer;min-height:44px;background:var(--pink);color:#fff;box-shadow:0 4px 0 #c4125a}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 #c4125a}
+.btn.ghost{background:var(--card);color:var(--ink);box-shadow:none}.btn.danger{background:var(--verm);box-shadow:0 4px 0 #b71c13}
+.btn:focus-visible,.chip:focus-visible,.tabs button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.ev:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.spacer{flex:1}
+.month{margin:28px 0 10px;font-size:28px;font-weight:800;display:inline-block;padding:2px 16px 0;border-radius:12px;color:#fff;background:var(--mc,var(--orange))}
+.ev{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;padding:14px 10px;border-radius:14px;cursor:pointer}
+.ev:nth-of-type(odd){background:light-dark(#fffaf1,#0a2232)}
+.ev:hover{background:light-dark(#fff1d6,#103049)}
+.ev:hover .nm{text-decoration:underline}
+.when{text-align:right;border-right:6px solid var(--c);padding-right:12px}
+.when b{display:block;font:800 32px/1 "Baloo 2",sans-serif;color:var(--c)}
+.when span{font-size:13px;font-weight:700;color:var(--mute);white-space:nowrap}
+.nm{font:800 20px/1.2 "Baloo 2",sans-serif}
+.meta{color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:3px}
+.meta span{white-space:nowrap}
+.tag{font-size:12px;font-weight:800;border-radius:6px;padding:2px 8px;background:var(--card)}
+.tag.tk{background:var(--sun);color:#1b1033}
+.past{opacity:.5}
+a.tix{font-weight:800;color:var(--pink)}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.gh{font:800 13px "Nunito Sans",sans-serif;color:#fff;background:var(--deep);border-radius:8px;text-align:center;padding:5px 0}
+.cell{min-height:86px;border:2px solid var(--line);border-radius:10px;padding:4px 5px;font-size:12px;background:var(--bg);cursor:pointer}
+.cell.pastd{opacity:.45}
+.cell.today{border-color:var(--pink);box-shadow:0 0 0 2px var(--pink)}
+.cell .d{font-weight:800;font-size:13px}.cell .mo{font-size:11px;color:var(--orange);font-weight:800}
+.pill{display:block;color:#fff;border-radius:5px;padding:1px 5px;margin-top:3px;font-weight:800;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pill.azul{background:var(--azul)}.pill.verm{background:var(--verm)}.pill.lil{background:var(--lil)}
+.cell.free{background:light-dark(#fff3b0,#3a3208);border-color:light-dark(#ffe06a,#5a4c0c)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:12px 0;font-size:14px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.card{background:var(--card);border-radius:16px;padding:16px;border-top:6px solid var(--c,var(--orange))}
+.card h3{font-size:20px;font-weight:800;margin-bottom:4px}
+.card p{margin:6px 0;font-size:15px}
+.card .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.free-list{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.free-list span{background:var(--sun);color:#1b1033;border-radius:10px;padding:4px 10px;font-weight:800;font-size:14px;white-space:nowrap}
+section h2{font-size:30px;font-weight:800;margin:28px 0 6px;color:var(--h,var(--ink))}
+section:nth-of-type(1) h2{--h:var(--orange)}section:nth-of-type(2) h2{--h:var(--pink)}section:nth-of-type(3) h2{--h:var(--sea)}
+.note{font-size:13px;color:var(--mute)}
+.search{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;align-items:end;background:light-dark(#e3fbff,#0b2c3c);padding:16px;border-radius:16px}
+label{font-weight:800;font-size:14px;display:block}
+input,select,textarea{width:100%;font:16px "Nunito Sans",sans-serif;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:4px}
+textarea{min-height:70px;resize:vertical}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.links a{background:var(--sea);color:#fff;text-decoration:none;font-weight:800;padding:10px 14px;border-radius:12px;font-size:15px}
+.links a:nth-child(2){background:var(--orange)}.links a:nth-child(3){background:var(--pink)}.links a:nth-child(4){background:var(--deep)}.links a:nth-child(5){background:var(--lil)}
+.ov{position:fixed;inset:0;background:rgba(20,8,40,.6);display:none;align-items:flex-start;justify-content:center;padding:4vh 12px;overflow-y:auto;z-index:9}
+.ov.on{display:flex}
+.modal{background:var(--bg);border-radius:20px;padding:22px;width:100%;max-width:620px;border-top:8px solid var(--orange)}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.fg .w{grid-column:1/-1}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.seg button{flex:1 1 140px;min-height:48px;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;font:800 15px "Nunito Sans",sans-serif;cursor:pointer}.seg button[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}.seg button:disabled{opacity:.6}
+.okbtn{border:0;border-radius:999px;background:#1b9a5a;color:#fff;font:800 13px "Nunito Sans",sans-serif;padding:6px 12px;min-height:34px;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--pink);color:#fff;padding:10px 18px;border-radius:12px;font-weight:800;display:none;z-index:10}
+.empty{padding:30px;text-align:center;color:var(--mute);background:var(--card);border-radius:14px}
+@media(max-width:600px){.cell{min-height:64px;padding:3px}.pill{font-size:10px;padding:0 3px}.ev{grid-template-columns:66px minmax(0,1fr);padding:12px 6px}.when b{font-size:26px}.fg{grid-template-columns:minmax(0,1fr)}.top svg.sun{width:170px;bottom:auto;top:6px;right:-24px}.top h1,.top p{padding-right:96px}.top h1 .y{font-size:.7em}.chip{padding:6px 12px;font-size:13px;min-height:38px}.stat b{font-size:26px}}
+@media(prefers-reduced-motion:no-preference){.top svg.sun .rays{transform-origin:250px 150px;animation:spin 60s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
+
+/* ---- mobile first ---- */
+.tabs .ti,.tabs .ts{display:none}
+.fab{display:none}
+.daypanel{margin-top:12px}
+@media(max-width:700px){
+ body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+ .top .in{padding:16px 14px 0}
+ .kickrow{gap:6px}.peri button{width:32px;height:32px;font-size:15px}.peri .auto{padding:0 8px}
+ .top h1{font-size:44px}
+ .top p{font-size:14px;margin:4px 0 12px}
+ .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px}
+ .stat{padding:8px 10px;border-radius:12px}.stat b{font-size:22px}.stat span{font-size:12px;line-height:1.25;display:block}
+ .trilha{padding:10px 12px;gap:8px 10px;margin-bottom:16px}.trilha .disc{width:38px;height:38px}.trilha b{font-size:17px}.trilha .vibe{font-size:13px}
+ .trilha .acts{width:100%}.trilha .acts a,.trilha .acts button{flex:1;justify-content:center;min-height:42px}
+ .mar{height:70px}
+ .tabs{position:fixed;left:0;right:0;bottom:0;z-index:8;background:var(--bg);padding:6px 4px calc(6px + env(safe-area-inset-bottom));gap:2px;box-shadow:0 -2px 12px rgba(0,0,0,.12);overflow:visible}
+ .tabs button{flex:1 1 0;min-width:0;background:transparent!important;color:var(--mute)!important;border-radius:12px;padding:4px 2px;min-height:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px}
+ .tabs button[aria-selected=true]{color:var(--ink)!important;background:var(--card)!important}
+ .tabs .ti{display:block;font-size:20px;line-height:1}.tabs .tl{display:none}.tabs .ts{display:block;white-space:nowrap}
+ .sea{min-height:14px}
+ main{padding:14px 12px 30px}
+ .bar.fl{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -12px 14px;padding:2px 12px}
+ .bar.fl::-webkit-scrollbar{display:none}
+ .bar.fl>*{flex:none}
+ .bar.fl select{width:auto}
+ .bar.fl .btn[data-act=new],.bar.fl .spacer{display:none}
+ .fab{display:flex;position:fixed;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:9;width:58px;height:58px;border-radius:50%;border:0;background:var(--pink);color:#fff;font:800 32px/1 "Baloo 2",sans-serif;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,0,0,.25);cursor:pointer}
+ .fab[hidden]{display:none}
+ .month{font-size:22px;margin:20px 0 8px}
+ .ev{grid-template-columns:58px minmax(0,1fr);gap:10px;padding:12px 8px}.when b{font-size:26px}.when{padding-right:8px;border-right-width:5px}.nm{font-size:18px}
+ .grid{gap:3px}.gh{font-size:11px;padding:4px 0}
+ .cell{min-height:54px;padding:3px 3px 4px;border-radius:8px}
+ .cell .pill{font-size:0;height:6px;padding:0;margin-top:3px;border-radius:3px}
+ .cell.sel{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink)}
+ .cards{grid-template-columns:minmax(0,1fr)}
+ .nhead h2{font-size:28px}.nc{padding:14px}.nc h3{font-size:18px}
+ section h2{font-size:24px}
+ .ov{padding:0;align-items:stretch}
+ .modal{border-radius:0;min-height:100%;max-width:none;padding:18px 16px calc(24px + env(safe-area-inset-bottom))}
+ .fg{grid-template-columns:minmax(0,1fr)}
+ .toast{bottom:calc(150px + env(safe-area-inset-bottom))}
+}
+@media(min-width:701px){.daypanel{display:none}}
+
+.top .in{max-width:1100px;margin:0 auto;padding-left:max(4vw,14px);padding-right:max(4vw,14px)}
+@media(min-width:701px){.bar.fl .chip{padding:6px 11px;font-size:13px}.bar.fl select{width:auto;font-size:14px;padding:8px 10px}.tabs{max-width:1100px;margin:0 auto;padding-left:max(4vw,14px);padding-right:max(4vw,14px)}}
+@media(min-width:701px) and (max-width:1000px){.top svg.sun{width:30vw}.trilha{max-width:520px}}
+@media(max-width:700px){.when span{white-space:normal}.top p{padding-right:120px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <svg class="confete" id="confete" aria-hidden="true" preserveAspectRatio="none"></svg>
+  <div class="mar" aria-hidden="true"></div>
+  <svg class="sun" viewBox="0 0 420 380" aria-hidden="true">
+    <defs><path id="ray" d="M242 0 L258 0 L253 52 L247 52Z"/><radialGradient id="sg" cx=".4" cy=".35"><stop offset="0" stop-color="#fffbe0"/><stop offset=".55" stop-color="#ffe14d"/><stop offset="1" stop-color="#ffb000"/></radialGradient>
+    <linearGradient id="tw" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#fff"/><stop offset="1" stop-color="#ffd9c2"/></linearGradient></defs>
+    <g class="stars" fill="#fff"><circle cx="60" cy="40" r="2.5"/><circle cx="120" cy="90" r="2"/><circle cx="340" cy="30" r="2.5"/><circle cx="380" cy="120" r="2"/><circle cx="90" cy="170" r="1.8"/><circle cx="300" cy="200" r="2"/><circle cx="20" cy="110" r="1.8"/><circle cx="400" cy="200" r="1.6"/></g>
+    <g class="moon"><circle cx="300" cy="80" r="44" fill="#fff6d6"/><circle cx="322" cy="66" r="40" fill="#13306e"/></g>
+    <g class="rays" fill="#fff6a8" opacity=".75"><use href="#ray"/><use href="#ray" transform="rotate(30 250 150)"/><use href="#ray" transform="rotate(60 250 150)"/><use href="#ray" transform="rotate(90 250 150)"/><use href="#ray" transform="rotate(120 250 150)"/><use href="#ray" transform="rotate(150 250 150)"/><use href="#ray" transform="rotate(180 250 150)"/><use href="#ray" transform="rotate(210 250 150)"/><use href="#ray" transform="rotate(240 250 150)"/><use href="#ray" transform="rotate(270 250 150)"/><use href="#ray" transform="rotate(300 250 150)"/><use href="#ray" transform="rotate(330 250 150)"/></g>
+    <circle class="sunb" cx="250" cy="150" r="92" fill="url(#sg)"/>
+    <g class="beams"><polygon points="186,118 40,60 40,104" fill="#fff8c4" opacity=".55"/>
+    <polygon points="214,118 420,70 420,112" fill="#fff8c4" opacity=".45"/></g>
+    <path d="M60 380 L80 330 L120 318 L160 326 L190 300 L240 296 L300 300 L340 318 L380 322 L420 340 V380Z" fill="#7a3b2e"/>
+    <path d="M110 330 V292 H122 V284 H134 V292 H154 V284 H166 V292 H186 V284 H198 V292 H230 V284 H242 V292 H262 V284 H274 V292 H294 V284 H306 V292 H330 V330Z" fill="#ffe7a3"/>
+    <rect x="110" y="292" width="220" height="38" fill="#ffd36b"/>
+    <rect x="110" y="320" width="220" height="10" fill="#e9a94a"/>
+    <path d="M186 292 L190 150 L210 150 L214 292Z" fill="url(#tw)"/>
+    <rect x="188.6" y="200" width="22.8" height="16" fill="#1b1033"/>
+    <rect x="187.4" y="245" width="25.2" height="16" fill="#1b1033"/>
+    <rect x="180" y="142" width="40" height="8" rx="2" fill="#1b1033"/>
+    <rect x="188" y="120" width="24" height="22" fill="#fffbe0" stroke="#1b1033" stroke-width="3"/>
+    <path d="M186 120 Q200 102 214 120Z" fill="#e0362c"/>
+    <circle class="glow" cx="200" cy="131" r="22" fill="#fff6a8" opacity="0"/><circle cx="200" cy="131" r="6" fill="#ffd400"/>
+  </svg>
+  <div class="in">
+    <div class="kickrow"><span class="kick" id="kick">☀ Salvador · Bahia · Axé</span><div class="peri" id="peri" role="group" aria-label="Ver visual do momento"><button data-per="manha" aria-label="Visual da manhã">☀️</button><button data-per="tarde" aria-label="Visual da tarde">🔥</button><button data-per="por" aria-label="Visual do fim de tarde">🌅</button><button data-per="noite" aria-label="Visual da noite">🌙</button><button class="auto" data-per="auto">Agora</button></div></div>
+    <h1><span class="v">Verão</span> <span class="y">26/27</span></h1>
+    <p>Do Clareou ao Carnaval: a temporada mais quente do ano</p>
+    <div class="stats" id="stats"></div>
+    <div class="trilha" id="trilha" aria-live="polite"></div>
+  </div>
+  <div class="sea">
+    <svg viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 28 C150 0 300 44 450 22 S750 0 900 22 S1100 40 1200 18 V44 H0Z" fill="#ffffff" opacity=".55"/>
+      <path d="M0 34 C200 14 350 44 600 30 S950 14 1200 32 V44 H0Z" style="fill:var(--band)"/>
+    </svg>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-v="agenda" aria-selected="true"><span class="ti" aria-hidden="true">📅</span><span class="tl">Agenda</span><span class="ts">Agenda</span></button>
+      <button role="tab" data-v="calendario" aria-selected="false"><span class="ti" aria-hidden="true">🗓️</span><span class="tl">Calendário</span><span class="ts">Calendário</span></button>
+      <button role="tab" data-v="ideias" aria-selected="false" id="tab-ideias"><span class="ti" aria-hidden="true">💡</span><span class="tl">Ideias</span><span class="ts">Ideias</span></button>
+      <button role="tab" data-v="cidade" aria-selected="false"><span class="ti" aria-hidden="true">🎉</span><span class="tl">Agenda na Cidade</span><span class="ts">Cidade</span></button>
+      <button role="tab" data-v="news" aria-selected="false"><span class="ti" aria-hidden="true">📰</span><span class="tl">RafaNews</span><span class="ts">News</span></button>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="bar fl" id="filters"></div>
+  <div id="view"></div>
+<p class="note" style="text-align:center;margin-top:30px">Versão para visualização · dados de 28/11/2026</p>
+</main>
+<button class="fab" id="fab" data-act="new" aria-label="Novo evento">+</button>
+<div class="ov" id="ov"><div class="modal" id="modal" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast"></div>
+<script>
+{
+const SEED_EVENTS=[
+{id:"clareou",data:"2026-11-14",nome:"Clareou",cat:"verm",atracoes:"Ivete Sangalo",obs:"Festa de samba, do fim da tarde à noite",status:"confirmado"},
+{id:"precaju",data:"2026-11-15",nome:"Precaju",cat:"verm",local:"Aracaju",status:"confirmado"},
+{id:"ilha",data:"2026-11-20",dataFim:"2026-11-22",nome:"Encontro Pedagógico Ilha",cat:"lil",status:"confirmado"},
+{id:"baiano",data:"2026-12-01",nome:"Baiano com Paulo e Jô",cat:"lil",quem:"Paulo e Jô",status:"confirmado"},
+{id:"santabarbara",data:"2026-12-04",nome:"Festa de Santa Bárbara",cat:"azul",local:"Centro Histórico",status:"confirmado"},
+{id:"amigosecreto",data:"2026-12-05",nome:"Amigo secreto da gayzada",cat:"lil",status:"confirmado"},
+{id:"saudade",data:"2026-12-08",nome:"Alô Saudade!",cat:"verm",local:"Casa Baluarte",atracoes:"É o Tchan e Cheiro de Amor, com participações de Patrícia Gomes, Tatau, Tuca Fernandes e Pierre Onassis",obs:"Festa com sucessos do axé dos anos 90 e 2000",status:"confirmado"},
+{id:"confmendel",data:"2026-12-12",nome:"Confra Mendel",cat:"lil",status:"confirmado"},
+{id:"lancha",data:"2026-12-13",nome:"Lancha Axé & Cia",cat:"lil",status:"confirmado"},
+{id:"dunadoons",data:"2026-12-16",nome:"Dunadoonsday",cat:"lil",status:"confirmado"},
+{id:"pizzas",data:"2026-12-19",nome:"Pizzas e vinhos",cat:"lil",status:"confirmado"},
+{id:"bonfimagradecer",data:"2026-12-20",nome:"Bonfim pra agradecer",cat:"lil",local:"Igreja do Bonfim",status:"confirmado"},
+{id:"confperfil",data:"2026-12-22",nome:"Confra Perfil",cat:"lil",status:"confirmado"},
+{id:"natal",data:"2026-12-24",nome:"Natal",cat:"azul",status:"confirmado"},
+{id:"reveillon",data:"2026-12-31",nome:"Réveillon",cat:"azul",status:"confirmado"},
+{id:"churrasconovo",data:"2027-01-01",nome:"Churrasco de Ano Novo",cat:"azul",status:"confirmado"},
+{id:"pordosom",data:"2027-01-01",inicio:"16:00",nome:"Pôr do Som",cat:"verm",local:"Farol da Barra",atracoes:"Daniela Mercury (27ª edição)",valor:"Gratuito",status:"confirmado"},
+{id:"vitoryuri",data:"2027-01-02",nome:"Churrasco na casa de Vitor e Yuri",cat:"lil",quem:"Vitor e Yuri",status:"confirmado"},
+{id:"showdani",data:"2027-01-03",nome:"Show de Dani",cat:"verm",local:"Arena O Canto da Cidade, Boca do Rio",atracoes:"Daniela Mercury, no último dia do Festival Virada Salvador. Na mesma noite: É o Tchan, Edson Gomes, BaianaSystem e Psirico",obs:"Show diferente do Pôr do Som. O festival vai de 30/12 a 03/01, com camarote pago à parte.",status:"confirmado"},
+{id:"sarau",data:"2027-01-10",inicio:"16:00",nome:"Sarau du Brown",cat:"verm",local:"Candyall Guetho Square, Rua Paulo Afonso, 411, Candeal",atracoes:"Carlinhos Brown; convidados ainda não divulgados",obs:"Ingressos costumam sair pela Sympla e pela Bora Tickets",status:"confirmado"},
+{id:"lavagem",data:"2027-01-14",nome:"Lavagem do Bonfim",cat:"azul",local:"Cortejo da Conceição da Praia até o Bonfim",valor:"Gratuito",status:"confirmado"},
+{id:"timbalada",data:"2027-01-17",nome:"Ensaio da Timbalada",cat:"verm",local:"Candyall Guetho Square, Candeal",atracoes:"Timbalada",obs:"Ingressos para pista, camarote e lounge pela Bora Tickets",status:"confirmado"},
+{id:"furdunco",data:"2027-01-30",inicio:"14:00",nome:"Furdunço",cat:"verm",local:"Circuito Orlando Tapajós (Ondina–Barra)",valor:"Gratuito",obs:"Sábado do pré-Carnaval: Pipoco na sexta (29/01) e Fuzuê no domingo (31/01). Horário baseado na edição anterior.",status:"confirmado"},
+{id:"iemanja",data:"2027-02-02",nome:"Festa de Iemanjá",cat:"azul",local:"Rio Vermelho",valor:"Gratuito",status:"confirmado"},
+{id:"carnaval",data:"2027-02-04",dataFim:"2027-02-10",nome:"Carnaval (Sessão Especial)",cat:"verm",obs:"Abertura oficial em 04/02; Arrastão da Quarta-feira de Cinzas em 10/02",status:"confirmado"}
+];
+const SEED_IDEAS=[];
+const CITY=[
+{tipo:"ensaio",nome:"Ensaio da Timbalada",data:"2026-12-06",local:"Candyall Guetho Square",cat:"verm",fonte:"https://atarde.com.br/verao/timbalada-divulga-datas-dos-ensaios-de-verao-em-salvador-confira-1405477"},
+{tipo:"ensaio",nome:"Ensaio da Timbalada",data:"2026-12-20",local:"Candyall Guetho Square",cat:"verm",fonte:"https://atarde.com.br/verao/timbalada-divulga-datas-dos-ensaios-de-verao-em-salvador-confira-1405477"},
+{tipo:"musica",nome:"Sarau du Brown (estreia, com Xand Avião e Os Garotin)",data:"2026-12-13",inicio:"16:00",local:"Candyall Guetho Square",cat:"verm",fonte:"https://muitainformacao.com.br/cultura/carlinhos-brown-anuncia-xand-aviao-para-a-abertura-do-sarau-du-brown-em-salvador/"},
+{tipo:"axe",nome:"Festival Virada Salvador",data:"2026-12-30",dataFim:"2027-01-03",local:"Arena O Canto da Cidade, Boca do Rio",cat:"verm",fonte:"https://www.correio24horas.com.br/salvador/daniela-mercury-confirma-por-do-som-no-dia-1-de-janeiro-de-2027-no-farol-da-barra-1126"},
+{tipo:"axe",nome:"Furdunço de Vilas",data:"2027-01-23",local:"Vilas do Atlântico, Lauro de Freitas",cat:"verm",fonte:"https://atarde.com.br/carnaval/festa-tradicional-de-furdunco-ja-tem-data-para-o-carnaval-2027-1408863"},
+{tipo:"musica",nome:"Festival de Verão Salvador",data:"2027-01-23",dataFim:"2027-01-24",local:"Arena Festival (Wet), Paralela",atracoes:"Jão, Marina Sena, João Gomes, Saulo, Timbalada & Olodum e outros",cat:"verm",fonte:"https://www.correio24horas.com.br/em-alta/jao-e-confirmado-no-festival-de-verao-salvador-2027-veja-atracoes-e-precos-dos-ingressos-que-comecam-a-ser-vendidos-hoje-1026"},
+{tipo:"arlivre",nome:"Fuzuê",data:"2027-01-31",local:"Circuito Orlando Tapajós",cat:"verm",fonte:"https://atarde.com.br/carnaval/carnaval-de-salvador-2027-veja-tudo-o-que-ja-esta-confirmado-para-a-folia-1405888"}
+];
+const TIPOS={ensaio:"Ensaios de verão",axe:"Axé music",pagode:"Pagode",samba:"Samba",musica:"Shows e música",arlivre:"Ao ar livre",passeio:"Passeios",bar:"Bares e promoções"};
+const QS={ensaio:"ensaio de verão",axe:"show axé music",pagode:"pagode",samba:"roda de samba",musica:"show música ao vivo",arlivre:"evento ao ar livre gratuito",passeio:"passeio programa de verão",bar:"bar promoção happy hour música ao vivo"};
+const CATS={azul:"Tradições & Datas Fixas",verm:"Shows & Festas",lil:"Passeios & Encontros"};
+const ST={confirmado:"Confirmado",talvez:"Talvez",comprado:"Ingresso comprado"};
+const WD=["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"];
+const MES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const START="2026-11-14",END="2027-02-10";
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>typeof u==="string"&&/^https:\/\//i.test(u.trim())?u.trim():"";
+const pd=s=>{const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const ddmm=s=>s.slice(8,10)+"/"+s.slice(5,7);
+const now=new Date();const TODAY=iso(now);
+const daysTo=s=>Math.round((pd(s)-pd(TODAY))/864e5);
+
+let city=CITY.map((c,i)=>({...c,id:"c"+i})),meta=null,fTipo="todos",qT=new Set(["ensaio","axe","pagode","samba"]),events=[],ideas=[],db=null,canWrite=true,view=location.hash.slice(1)||"agenda";
+let fCat=new Set(["azul","verm","lil"]),fSt="todos",showPast=false;
+if(!["agenda","calendario","ideias","cidade","news"].includes(view))view="agenda";
+
+function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",2600)}
+const endOf=e=>e.dataFim||e.data;
+const sorted=()=>[...events].sort((a,b)=>(a.data+(a.inicio||"")).localeCompare(b.data+(b.inicio||"")));
+function onDay(s){return events.filter(e=>e.data<=s&&endOf(e)>=s)}
+
+
+const SONGS={
+manha:[["Tempo de Alegria","Ivete Sangalo","Hoje o dia já acordou sorrindo."],["Beleza Rara","Banda Eva","Café com mar e o dia nascendo dourado na Barra."],["Prefixo de Verão","Banda Mel","O verão abriu a porta e entrou sem pedir licença."],["Água Mineral","Timbalada","Pé na areia, timbau ao longe e a alma lavada."],["Me Abraça","Banda Eva","Manhã boa é abraço de amigo e cheiro de maresia."],["Dandalunda","Margareth Menezes","Bênção das águas pra começar o dia."]],
+tarde:[["Sorte Grande","Ivete Sangalo","Sol a pino e a Bahia inteira pulando junto."],["Festa","Ivete Sangalo","Se tem Veveta tocando, a tarde já virou festa."],["Arerê","Banda Eva","Calor, abadá e coração batendo no ritmo do trio."],["Swing da Cor","Daniela Mercury","A cidade tem cor, tem suingue e tem você no meio."],["Exttravasa","Claudia Leitte","Dia de soltar a voz e deixar o corpo ir."],["Voa Voa","Chiclete com Banana","Asa aberta, Bell no comando e ninguém fica parado."],["Toda Boa","Psirico","Pagode do jeito certo: com Márcio Victor puxando."]],
+por:[["O Canto da Cidade","Daniela Mercury","O sol mergulha atrás do Farol e Salvador canta junto."],["Cadê Dalila","Ivete Sangalo","Pôr do sol pedindo Ivete no volume máximo."],["Madagascar Olodum","Banda Reflexu's","Céu laranja, tambor no peito e saudade do Pelô."],["Elegibô","Margareth Menezes","Fim de tarde com axé de raiz e brisa da Baía."],["Beija-Flor","Timbalada","O dia se despede devagar, no compasso do Candeal."],["Rapunzel","Daniela Mercury","Hora dourada: cabelo ao vento no Porto da Barra."]],
+noite:[["Levada Louca","Ivete Sangalo","A noite chegou e a pista é toda sua."],["Abalou","Ivete Sangalo","Hoje a cidade treme: é Ivete, é verão, é Bahia."],["Acelera Aê","Ivete Sangalo","Acelera que a noite é curta e o verão é longo."],["Faraó, Divindade do Egito","Olodum","Noite de tambor ecoando pelas ladeiras."],["Fricote","Luiz Caldas","Axé das antigas pra lembrar como tudo começou."],["Selva Branca","Chiclete com Banana","Bell chamou, a noite respondeu."],["Dança do Vampiro","Asa de Águia","Durval no trio e você de vampirinho na pista."],["Lepo Lepo","Psirico","Quando bate o Psirico, ninguém segura."]]};
+const EVSONG=[[/iemanj/i,["Dois de Fevereiro","Dorival Caymmi","Flores no mar e presente pra Rainha no Rio Vermelho."],"Dia de Iemanjá"],[/bonfim/i,["Baianidade Nagô","Banda Mel","Fita no pulso e fé no passo até a Colina Sagrada."],"Dia de Bonfim"],[/timbalada/i,["Água Mineral","Timbalada","Hoje o Candeal vira o centro do mundo."],"Dia de ensaio da Timbalada"],[/sarau|brown/i,["Beija-Flor","Timbalada","Domingo de Candeal, Brown no comando e tarde sem fim."],"Dia de Sarau du Brown"],[/p[oô]r do som|dani/i,["O Canto da Cidade","Daniela Mercury","Hoje a Rainha canta e a cidade responde."],"Dia de Daniela Mercury"],[/saudade/i,["Arerê","Banda Eva","Noite de axé dos anos 90: volta no tempo sem sair do lugar."],"Dia de Alô Saudade!"],[/clareou|ivete/i,["Sorte Grande","Ivete Sangalo","Dia de Veveta: não tem como dar errado."],"Dia de Ivete"],[/carnaval/i,["Festa","Ivete Sangalo","É Carnaval: Salvador vira a maior festa do planeta."],"É Carnaval!"],[/furdun|fuzu/i,["Faraó, Divindade do Egito","Olodum","Esquenta oficial: a folia já tomou a orla."],"Pré-Carnaval"],[/r[ée]veillon/i,["Tempo de Alegria","Ivete Sangalo","Ano novo com axé pra abrir os caminhos."],"Virada do ano"]];
+const ARTISTS=[
+{re:/ivete|veveta|clareou/i,nome:"Ivete Sangalo",autores:["Ivete Sangalo","Banda Eva"],extra:[]},
+{re:/daniela|p[oô]r do som|\bdani\b/i,nome:"Daniela Mercury",autores:["Daniela Mercury"],extra:[]},
+{re:/claudia|claudinha/i,nome:"Claudia Leitte",autores:["Claudia Leitte"],extra:[["Largadinho","Claudia Leitte","Hoje é dia de se largar no trio da Claudinha."]]},
+{re:/\bbell\b|chiclete/i,nome:"Bell Marques",autores:["Chiclete com Banana"],extra:[["Diga que Valeu","Chiclete com Banana","Dia de Bell: chapéu na cabeça e coração no trio."]]},
+{re:/durval|asa de [aá]guia/i,nome:"Durval Lelys",autores:["Asa de Águia"],extra:[]},
+{re:/psirico|m[aá]rcio victor/i,nome:"Psirico",autores:["Psirico"],extra:[]},
+{re:/timbalada/i,nome:"Timbalada",autores:["Timbalada"],extra:[]},
+{re:/margareth/i,nome:"Margareth Menezes",autores:["Margareth Menezes"],extra:[]},
+{re:/olodum/i,nome:"Olodum",autores:["Olodum"],extra:[["Avisa Lá","Olodum","O tambor do Pelô chamando a cidade inteira."]]},
+{re:/carlinhos brown|sarau du brown|\bbrown\b/i,nome:"Carlinhos Brown",autores:["Carlinhos Brown"],extra:[["A Namorada","Carlinhos Brown","Tarde de Candeal com o cacique no comando."],["Maria Caipirinha","Carlinhos Brown","Brown no palco e a cidade dançando junto."]]},
+{re:/saulo/i,nome:"Saulo",autores:["Saulo"],extra:[["Raiz de Todo Bem","Saulo","Dia de Saulo: leveza, praia e coração aberto."]]},
+{re:/luiz caldas/i,nome:"Luiz Caldas",autores:["Luiz Caldas"],extra:[]}];
+function artistSongs(a){const all=Object.values(SONGS).flat().concat(EVSONG.map(x=>x[1]));const seen=new Set();return all.filter(s=>a.autores.includes(s[1])).concat(a.extra).filter(s=>!seen.has(s[0])&&seen.add(s[0]))}
+let songIdx=0,songPool=[],songWhy="";
+let selDay=null,perOverride=null,readOnly=true;
+const perNow=()=>{const hr=new Date().getHours();return hr>=5&&hr<12?"manha":hr<17?"tarde":hr<19?"por":"noite"};
+const curPer=()=>perOverride||perNow();
+const PERLAB={manha:"☀️ Manhã em Salvador",tarde:"🔥 Tarde de sol",por:"🌅 Pôr do sol no Farol",noite:"🌙 Noite de verão"};
+function especial(){const t=onDay(TODAY);if(t.some(e=>/lavagem do bonfim/i.test(e.nome)))return"bonfim";if(t.some(e=>/carnaval/i.test(e.nome)))return"carnaval";if(t.some(e=>/iemanj/i.test(e.nome)))return"iemanja";if(t.some(e=>/ivete|clareou/i.test((e.nome||"")+" "+(e.atracoes||""))))return"ivete";return""}
+function applyTheme(){
+  const p=curPer(),esp=especial(),r=document.documentElement;
+  r.dataset.per=p;if(esp)r.dataset.esp=esp;else delete r.dataset.esp;
+  $("#kick").textContent=esp==="bonfim"?"🙏 Quem tem fé vai a pé":esp==="carnaval"?"🎉 É Carnaval em Salvador!":esp==="iemanja"?"🌊 Dia de Iemanjá · Odoyá!":esp==="ivete"?"✨ Dia de Ivete":PERLAB[p];
+  document.querySelectorAll("#peri button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.per===(perOverride||"auto"))));
+}
+function pickSongs(){
+  const wd=WD[now.getDay()].toLowerCase(),p=curPer();
+  const per=p==="manha"?["manha","Manhã de "+(wd==="sáb"?"sábado":wd==="dom"?"domingo":"praia e sol")]:p==="tarde"?["tarde","Tarde de sol"]:p==="por"?["por","Hora do pôr do sol no Farol"]:["noite","Noite de festa"];
+  const base=SONGS[per[0]];let seed=0;for(const c of TODAY)seed=(seed*31+c.charCodeAt(0))%9973;
+  songPool=base.slice(seed%base.length).concat(base.slice(0,seed%base.length));songWhy=per[1];songIdx=0;
+  const today=onDay(TODAY);
+  const txt=today.map(e=>(e.nome||"")+" "+(e.atracoes||"")).join(" | ");
+  const art=today.length?ARTISTS.find(a=>a.re.test(txt)):null;
+  if(art){const mine=artistSongs(art);let sd=seed%mine.length;const rot=mine.slice(sd).concat(mine.slice(0,sd));songPool=rot.concat(songPool.filter(x=>!rot.some(y=>y[0]===x[0])));songWhy="Dia de show: "+art.nome;return}
+  for(const[re,song,why]of EVSONG){if(today.some(e=>re.test(e.nome))){songPool=[song,...songPool.filter(x=>x[0]!==song[0])];songWhy=why;break}}
+}
+function renderSong(){
+  const[s,a,vb]=songPool[songIdx%songPool.length],q=encodeURIComponent(s+" "+a);
+  $("#trilha").innerHTML=`<span class="disc" aria-hidden="true"></span><div class="tx"><small>Trilha do dia · ${esc(songIdx?"outra sugestão":songWhy)}</small><b>${esc(s)}</b> <span class="ar">— ${esc(a)}</span>${vb?`<span class="vibe">“${esc(vb)}”</span>`:""}</div><div class="acts"><a class="sp" href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener">▶ Spotify</a><a class="yt" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">▶ YouTube</a><button class="ot" data-act="song">Outra</button></div>`;
+}
+const NEWS=[{"id": "n-ivete-30", "titulo": "Ivete chega a 30 Carnavais no comando de trio em 2027", "resumo": "A Tarde relembra a trajetória da cantora na folia de Salvador: em 2027 ela completa três décadas puxando trio elétrico.", "veiculo": "A Tarde", "fonte": "https://atarde.com.br/carnaval/ivete-sangalo-em-30-carnavais-relembre-a-trajetoria-da-cantora-em-salvador-1408513", "tags": ["ivete", "carnaval"], "ordem": 1}, {"id": "n-ivete-previa", "titulo": "Ivete solta prévia da música que prepara para o Carnaval 2027", "resumo": "A cantora mostrou um trecho da nova faixa nas redes e deixou os fãs especulando sobre a aposta para o verão.", "veiculo": "Correio", "data": "2026-11-19", "fonte": "https://www.correio24horas.com.br/em-alta/ivete-sangalo-libera-previa-de-musica-e-da-pistas-sobre-aposta-para-o-carnaval-de-2027-1126", "tags": ["ivete", "lancamento"], "ordem": 2}, {"id": "n-ivete-coruja", "titulo": "Bloco Coruja 2027: vendas abertas e dois dias de desfile", "resumo": "Ivete antecipou a venda de abadás do Coruja. Ela também está confirmada no Camarote Salvador na terça de Carnaval, 9 de fevereiro.", "veiculo": "Bahia Notícias", "fonte": "https://www.bahianoticias.com.br/holofote/noticia/84639-ivete-sangalo-anuncia-vendas-do-bloco-coruja-para-carnaval-de-salvador-de-2027-com-2-dias-de-desfile", "tags": ["ivete", "carnaval"], "ordem": 3}, {"id": "n-timbalada-ensaio", "titulo": "Timbalada abre ensaios com Candyall lotado e música nova", "resumo": "A temporada começou com ingressos esgotados e participação de Carlinhos Brown. A banda apresentou a aposta para o Carnaval 2027, “Se Não For Timbalada, Esqueça”.", "veiculo": "Bahia Notícias", "data": "2026-11-15", "fonte": "https://www.bahianoticias.com.br/bnhall/noticia/11337-timbalada-abre-temporada-de-ensaios-de-verao-com-candyall-lotado-e-participacao-de-carlinhos-brown", "tags": ["ensaios", "lancamento"], "ordem": 4}, {"id": "n-dani-pordosom", "titulo": "Daniela confirma Pôr do Som em 1º de janeiro e show no dia 3", "resumo": "A 27ª edição será no Farol da Barra. No dia 3 ela volta ao Festival Virada Salvador, na Arena O Canto da Cidade, com um show de outro formato.", "veiculo": "Correio", "fonte": "https://www.correio24horas.com.br/salvador/daniela-mercury-confirma-por-do-som-no-dia-1-de-janeiro-de-2027-no-farol-da-barra-1126", "tags": ["daniela", "shows"], "ordem": 5}, {"id": "n-dani-baile", "titulo": "Daniela terá baile à fantasia inédito no Carnaval 2027", "resumo": "A Rainha vai abrir a folia de um jeito diferente, com uma festa longa no Camarote Baiano.", "veiculo": "Correio", "fonte": "https://www.correio24horas.com.br/em-alta/daniela-mercury-tera-baile-a-fantasia-inedito-no-carnaval-de-salvador-2027-com-direito-a-12h-de-musica-veja-valores-0926", "tags": ["daniela", "carnaval"], "ordem": 6}, {"id": "n-dani-mangueira", "titulo": "Daniela, Alcione, Bethânia e Leci gravam samba da Mangueira", "resumo": "“Oyá por nós”, música de Daniela com Margareth Menezes, virou o samba-enredo da Mangueira para o Carnaval carioca de 2027.", "veiculo": "O Imparcial", "data": "2026-09-29", "fonte": "https://m.imirante.com/entretenimento/brasil/2026/09/29/alcione-bethania-leci-e-daniela-mercury-se-unem-por-samba-da-mangueira", "tags": ["daniela", "lancamento"], "ordem": 7}, {"id": "n-claudia-album", "titulo": "Claudia Leitte anuncia álbum novo com homenagem a Netinho", "resumo": "O disco guia o Carnaval da cantora, que diz preferir contar sua história em álbuns a apostar numa única música da folia.", "veiculo": "A Tarde", "fonte": "https://atarde.com.br/carnaval/claudia-leitte-anuncia-novo-album-com-homenagem-especial-a-netinho-1409137", "tags": ["claudia", "lancamento"], "ordem": 8}, {"id": "n-psirico-camarote", "titulo": "Psirico confirmado no Camarote Salvador no domingo de Carnaval", "resumo": "Márcio Victor comanda a festa no camarote em 7 de fevereiro de 2027.", "veiculo": "Correio", "data": "2026-09-03", "fonte": "https://www.correio24horas.com.br/em-alta/camarote-salvador-anuncia-e-o-tchan-e-psirico-no-carnaval-2027-0926", "tags": ["psirico", "carnaval"], "ordem": 9}, {"id": "n-sarau", "titulo": "Sarau du Brown estreia em 13/12 com Xand Avião e Os Garotin", "resumo": "A temporada 2026/2027 abre no Candyall Guetho Square às 16h. A segunda edição já está marcada para 10 de janeiro.", "veiculo": "Portal M!", "fonte": "https://muitainformacao.com.br/cultura/carlinhos-brown-anuncia-xand-aviao-para-a-abertura-do-sarau-du-brown-em-salvador/", "tags": ["ensaios", "shows"], "ordem": 10}, {"id": "n-ensaios", "titulo": "Ensaios de verão 2026/2027: datas e atrações", "resumo": "Timbalada, Carlinhos Brown, Xanddy Harmonia e Filhos de Jorge estão entre os confirmados da temporada.", "veiculo": "A Tarde", "fonte": "https://atarde.com.br/verao/ensaios-de-verao-em-salvador-veja-datas-e-atracoes-confirmadas-1408585", "tags": ["ensaios"], "ordem": 11}, {"id": "n-saulo-caldas", "titulo": "Saulo e Luiz Caldas fazem encontro inédito no Carnaval 2027", "resumo": "É a primeira vez que os dois dividem o palco de um camarote na folia, no Camarote Club.", "veiculo": "A Tarde", "fonte": "https://atarde.com.br/carnaval/saulo-e-luiz-caldas-farao-encontro-inedito-no-carnaval-de-salvador-1404096", "tags": ["carnaval", "shows"], "ordem": 12}, {"id": "n-carnaval-datas", "titulo": "Carnaval 2027 terá 13 dias de folia", "resumo": "O pré-Carnaval começa em 29/01, com Furdunço no sábado (30) e Fuzuê no domingo (31). A abertura oficial é em 04/02 e o Arrastão, em 10/02.", "veiculo": "A Tarde", "fonte": "https://atarde.com.br/carnaval/carnaval-de-salvador-2027-veja-tudo-o-que-ja-esta-confirmado-para-a-folia-1405888", "tags": ["carnaval"], "ordem": 13}, {"id": "n-festival-verao", "titulo": "Festival de Verão 2027 será em 23 e 24 de janeiro", "resumo": "Na Arena Festival, com Jão, Marina Sena, Saulo, Timbalada & Olodum e outros nomes.", "veiculo": "Correio", "fonte": "https://www.correio24horas.com.br/em-alta/jao-e-confirmado-no-festival-de-verao-salvador-2027-veja-atracoes-e-precos-dos-ingressos-que-comecam-a-ser-vendidos-hoje-1026", "tags": ["shows"], "ordem": 14}];
+const NTAGS={ivete:"Ivete",daniela:"Daniela",claudia:"Claudia Leitte",bell:"Bell Marques",durval:"Durval",margareth:"Margareth",timbalada:"Timbalada",psirico:"Psirico",carnaval:"Carnaval",ensaios:"Ensaios de verão",lancamento:"Lançamentos",shows:"Shows e eventos",cultura:"Cultura"};
+let news=NEWS.map(n=>({...n})),nTag="todos",newsMeta=null;
+function renderNews(){
+  const list=news.filter(n=>nTag==="todos"||(n.tags||[]).includes(nTag)).sort((a,b)=>String(b.data||"").localeCompare(String(a.data||""))||String(b.vistoEm||"").localeCompare(String(a.vistoEm||""))||(a.ordem||99)-(b.ordem||99));
+  const used=new Set(news.flatMap(n=>n.tags||[]));
+  let h=`<div class="nhead"><h2>RafaNews</h2><span class="note">Notícias do verão, do axé e do Carnaval de Salvador${newsMeta&&newsMeta.ultima?` · atualizado em ${esc(ddmm(String(newsMeta.ultima).slice(0,10)))}${String(newsMeta.ultima).length>10?" às "+esc(String(newsMeta.ultima).slice(11,16)):""}`:""} · atualizações todo dia, de manhã e à tarde</span></div>`;
+  h+=`<div class="bar"><button class="chip" data-ntag="todos" aria-pressed="${nTag==="todos"}">Tudo</button>${Object.entries(NTAGS).filter(([k])=>used.has(k)).map(([k,v])=>`<button class="chip" data-ntag="${k}" aria-pressed="${nTag===k}">${v}</button>`).join("")}</div>`;
+  if(!list.length)return h+`<div class="empty">Nenhuma notícia nessa categoria ainda.</div>`;
+  return h+`<div class="nw">${list.map(n=>{const src=safeUrl(n.fonte);return `<article class="nc"><div class="tags">${(n.tags||[]).map(t=>`<span class="tag">${esc(NTAGS[t]||t)}</span>`).join("")}</div><h3>${esc(n.titulo)}</h3>${n.resumo?`<p>${esc(n.resumo)}</p>`:""}<div class="src">${esc(n.veiculo||"")}${n.data?" · "+esc(ddmm(String(n.data)))+"/"+esc(String(n.data).slice(0,4)):""}${src?` · <a href="${esc(src)}" target="_blank" rel="noopener">Ler matéria ↗</a>`:""}</div></article>`}).join("")}</div>`;
+}
+function renderStats(){
+  const nxt=sorted().find(e=>endOf(e)>=TODAY);
+  const car=daysTo("2027-02-04");
+  const left=events.filter(e=>endOf(e)>=TODAY).length;
+  let h="";
+  if(nxt){const d=daysTo(nxt.data);h+=`<div class="stat"><b>${d<=0?"Hoje":d===1?"Amanhã":d+" dias"}</b><span>até ${esc(nxt.nome)}</span></div>`}
+  h+=`<div class="stat"><b>${car>0?car+" dias":"Já é!"}</b><span>até o Carnaval</span></div>`;
+  h+=`<div class="stat"><b>${left}</b><span>eventos pela frente</span></div>`;
+  $("#stats").innerHTML=h;
+}
+function renderFilters(){
+  if(view==="news"||view==="cidade"){$("#filters").innerHTML="";return}
+  if(view==="ideias"){$("#filters").innerHTML=readOnly?"":`<span class="spacer"></span><button class="btn" data-act="newidea">+ Nova ideia</button>`;return}
+  let h=Object.entries(CATS).map(([k,v])=>`<button class="chip" data-cat="${k}" aria-pressed="${fCat.has(k)}"><span class="dot c-${k}"></span>${v}</button>`).join("");
+  h+=`<select id="fst" aria-label="Status" style="width:auto;margin:0"><option value="todos">Todos os status</option>${Object.entries(ST).map(([k,v])=>`<option value="${k}"${fSt===k?" selected":""}>${v}</option>`).join("")}</select>`;
+  if(view==="agenda")h+=`<button class="chip" data-act="past" aria-pressed="${showPast}">Mostrar passados</button>`;
+  h+=readOnly?`<span class="spacer"></span><span class="tag">👀 Modo visualização</span>`:`<span class="spacer"></span><button class="btn" data-act="new">+ Evento</button>`;
+  $("#filters").innerHTML=h;
+}
+const visible=e=>fCat.has(e.cat)&&(fSt==="todos"||e.status===fSt);
+
+function whenLabel(e){
+  const d=pd(e.data);let s=WD[d.getDay()];
+  if(e.dataFim){s+="–"+WD[pd(e.dataFim).getDay()]}
+  return s+(e.inicio?" · "+e.inicio+(e.fim?"–"+e.fim:""):"");
+}
+function renderAgenda(){
+  const list=sorted().filter(visible).filter(e=>showPast||endOf(e)>=TODAY);
+  if(!list.length){return `<div class="empty">Nenhum evento com esses filtros.</div>`}
+  let h="",cur="";
+  for(const e of list){
+    const m=e.data.slice(0,7);
+    if(m!==cur){cur=m;h+=`<h2 class="month" style="--mc:${["var(--orange)","var(--pink)","var(--sea)","var(--lil)"][+m.slice(5)%4]}">${MES[+m.slice(5)-1].replace(/^./,c=>c.toUpperCase())} ${m.slice(0,4)}</h2>`}
+    const past=endOf(e)<TODAY,url=safeUrl(e.link);
+    const range=e.dataFim?`<span>até ${ddmm(e.dataFim)}</span>`:"";
+    h+=`<div class="ev${past?" past":""}" data-id="${esc(e.id)}" tabindex="0" style="--c:var(--${e.cat==="azul"?"azul":e.cat==="verm"?"verm":"lil"})">
+      <div class="when"><b>${ddmm(e.data).slice(0,2)}</b><span>${esc(whenLabel(e))}</span>${range?"<br>"+range:""}</div>
+      <div><div class="nm">${esc(e.nome)}</div>
+      <div class="meta">${e.local?`<span>📍 ${esc(e.local)}</span>`:""}${e.valor?`<span>${esc(e.valor)}</span>`:""}${e.quem?`<span>com ${esc(e.quem)}</span>`:""}
+      ${e.status==="comprado"?'<span class="tag tk">Ingresso comprado</span>':e.status==="talvez"?`<span class="tag">Talvez</span>${!readOnly&&!past?`<button class="okbtn" data-confirm="${esc(e.id)}">✓ Confirmar</button>`:""}`:""}
+      ${url?`<a class="tix" href="${esc(url)}" target="_blank" rel="noopener">Ingressos ↗</a>`:""}</div>
+      ${e.atracoes?`<div class="meta"><span style="white-space:normal">🎤 ${esc(e.atracoes)}</span></div>`:""}
+      ${e.obs?`<div class="meta"><span style="white-space:normal">${esc(e.obs)}</span></div>`:""}</div></div>`;
+  }
+  return h;
+}
+function renderCal(){
+  const order=[6,0,1,2,3,4,5];
+  let h=`<div class="legend">${Object.entries(CATS).map(([k,v])=>`<span><span class="dot c-${k}"></span>${v}</span>`).join("")}<span><span class="dot" style="background:#ffe39a"></span>Fim de semana livre</span></div><div class="grid">`;
+  h+=order.map(i=>`<div class="gh">${WD[i]}</div>`).join("");
+  let d=pd(START);const end=pd(END);
+  while(d<=end){
+    const s=iso(d),evs=onDay(s).filter(visible),wk=d.getDay()===0||d.getDay()===6;
+    const free=wk&&!onDay(s).length&&s>=TODAY;
+    const cls=["cell",s<TODAY?"pastd":"",s===TODAY?"today":"",free?"free":"",s===selDay?"sel":""].join(" ");
+    const mo=(d.getDate()===1||s===START)?`<span class="mo"> ${MES[d.getMonth()].slice(0,3)}</span>`:"";
+    h+=`<div class="${cls}" data-day="${s}" title="${esc(evs.map(e=>e.nome).join(", "))}"><span class="d">${d.getDate()}</span>${mo}${evs.map(e=>`<span class="pill ${e.cat}">${esc(e.nome)}</span>`).join("")}</div>`;
+    d.setDate(d.getDate()+1);
+  }
+  h+=`</div>`;
+  if(selDay){const evs=onDay(selDay).filter(visible);h+=`<div class="daypanel"><h3 style="font-size:20px">${WD[pd(selDay).getDay()]} ${ddmm(selDay)}</h3>${evs.length?evs.map(e=>`<div class="ev" data-id="${esc(e.id)}" tabindex="0" style="--c:var(--${e.cat})"><div class="when"><b>${ddmm(e.data).slice(0,2)}</b><span>${esc(whenLabel(e))}</span></div><div><div class="nm">${esc(e.nome)}</div><div class="meta">${e.local?`<span>📍 ${esc(e.local)}</span>`:""}</div></div></div>`).join(""):`<p class="note">Dia livre.</p>`}${readOnly?"":`<button class="btn" data-newday="${selDay}" style="margin-top:8px">+ Evento neste dia</button>`}</div>`}
+  return h+`<p class="note">${matchMedia("(max-width:700px)").matches?"Toque num dia para ver os eventos.":"Toque num dia para abrir ou adicionar um evento."}</p>`;
+}
+function freeWeekends(){
+  const out=[];let d=pd(TODAY>START?TODAY:START);const end=pd(END);
+  while(d<=end){const s=iso(d);if((d.getDay()===0||d.getDay()===6)&&!onDay(s).length)out.push(s);d.setDate(d.getDate()+1)}
+  return out;
+}
+function renderIdeas(){
+  const fw=freeWeekends();
+  let h=`<section><h2>Possibilidades</h2><p class="note">Programas ainda sem data. Use “Agendar” para transformar em evento.</p>`;
+  h+=ideas.length?`<div class="cards">${ideas.map(i=>`<div class="card" style="--c:var(--${i.cat==="azul"?"azul":i.cat==="verm"?"verm":"lil"})"><h3>${esc(i.titulo)}</h3>${i.obs?`<p>${esc(i.obs)}</p>`:""}${readOnly?"":`<div class="row"><button class="btn" data-sched="${esc(i.id)}">Agendar</button><button class="btn ghost" data-delidea="${esc(i.id)}">Remover</button></div>`}</div>`).join("")}</div>`:`<div class="empty">Nenhuma ideia ainda.</div>`;
+  h+=`<h3 style="margin-top:18px;font-size:19px">Sábados e domingos livres</h3><div class="free-list">${fw.map(s=>`<span>${WD[pd(s).getDay()]} ${ddmm(s)}</span>`).join("")||"<span>Nenhum</span>"}</div></section>`;
+  return h;
+}
+function renderCidade(){
+  let h="";
+  const cs=city.filter(c=>!c.data||endOf(c)>=TODAY).filter(c=>fTipo==="todos"||c.tipo===fTipo).sort((a,b)=>(a.data||"9").localeCompare(b.data||"9"));
+  const novo=c=>c.adicionadoEm&&daysTo(c.adicionadoEm)>=-4;
+  h+=`<section><h2>Acontecendo em Salvador</h2><p class="note">${meta&&meta.ultima?`Pesquisa automática toda segunda e sexta · última em ${esc(ddmm(String(meta.ultima)))}${meta.resumo?" · "+esc(meta.resumo):""}`:"Pesquisa automática toda segunda e sexta. Confira a fonte antes de comprar."}</p>
+  <div class="bar"><button class="chip" data-tipo="todos" aria-pressed="${fTipo==="todos"}">Tudo</button>${Object.entries(TIPOS).map(([k,v])=>`<button class="chip" data-tipo="${k}" aria-pressed="${fTipo===k}">${v}</button>`).join("")}</div>
+  ${cs.length?`<div class="cards">${cs.map(c=>{
+    const clash=c.data?onDay(c.data).map(e=>e.nome):[],src=safeUrl(c.fonte),tix=safeUrl(c.link);
+    const quando=c.data?`${WD[pd(c.data).getDay()]} ${ddmm(c.data)}${c.dataFim?" a "+ddmm(c.dataFim):""}`:(c.quando||"Data a confirmar");
+    return `<div class="card" style="--c:var(--${c.tipo==="bar"?"orange":c.tipo==="ensaio"||c.tipo==="axe"?"pink":c.tipo==="arlivre"||c.tipo==="passeio"?"sea":"verm"})">${novo(c)?'<span class="tag tk">Novo</span> ':""}<span class="tag">${esc(TIPOS[c.tipo]||"Evento")}</span><h3 style="margin-top:6px">${esc(c.nome)}</h3><p><b>${esc(quando)}</b>${c.inicio?" · "+esc(c.inicio):""}${c.local?`<br>📍 ${esc(c.local)}`:""}</p>${c.atracoes?`<p>🎤 ${esc(c.atracoes)}</p>`:""}${c.valor?`<p>💲 ${esc(c.valor)}</p>`:""}${c.obs?`<p>${esc(c.obs)}</p>`:""}${clash.length?`<p class="note">Mesmo dia de: ${esc(clash.join(", "))}</p>`:c.data&&[0,6].includes(pd(c.data).getDay())?'<p class="note">Cai num dia livre seu</p>':""}<div class="row">${readOnly?"":`<button class="btn" data-city="${esc(c.id)}">Adicionar</button>`}${tix?`<a class="btn ghost" style="text-decoration:none" href="${esc(tix)}" target="_blank" rel="noopener">Ingressos ↗</a>`:""}${src?`<a class="btn ghost" style="text-decoration:none" href="${esc(src)}" target="_blank" rel="noopener">Fonte ↗</a>`:""}${db&&!readOnly?`<button class="btn ghost" data-dismiss="${esc(c.id)}">Dispensar</button>`:""}</div></div>`}).join("")}</div>`:`<div class="empty">Nada nessa categoria por enquanto. A próxima pesquisa automática pode trazer novidades.</div>`}</section>`;
+  const mes=["dezembro 2026","janeiro 2027","fevereiro 2027"],mm=+TODAY.slice(5,7);
+  h+=`<section><h2>Pesquisar eventos</h2><div class="search" style="grid-template-columns:minmax(0,1fr)">
+    <div><label>O que procurar</label><div class="bar" style="margin:6px 0 0">${Object.entries(TIPOS).map(([k,v])=>`<button class="chip" data-qt="${k}" aria-pressed="${qT.has(k)}">${v}</button>`).join("")}</div></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;align-items:end">
+    <div><label for="q-mes">Quando</label><select id="q-mes"><option value="esta semana">Esta semana</option><option value="fim de semana">Próximo fim de semana</option>${mes.map((m,i)=>`<option${(mm===12&&i===0)||(mm===1&&i===1)||(mm===2&&i===2)?" selected":""}>${m}</option>`).join("")}</select></div>
+    <div><label for="q-extra">Bairro ou palavra-chave</label><input id="q-extra" placeholder="ex.: Rio Vermelho, Barra"></div>
+    <button class="btn" data-act="search">Gerar buscas</button></div></div>
+    <div id="links"></div>
+    <p class="note">As buscas abrem fora da página, já filtradas para Salvador. Para uma pesquisa na hora, peça no chat com o Claude.</p></section>`;
+  return h;
+}
+function render(){
+  if(readOnly&&view==="ideias")view="cidade";
+  document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.v===view));
+  renderStats();renderFilters();
+  const ti=$("#tab-ideias");if(ti)ti.hidden=readOnly;
+  $("#fab").hidden=readOnly||!(view==="agenda"||view==="calendario");
+  $("#view").innerHTML=view==="agenda"?renderAgenda():view==="calendario"?renderCal():view==="news"?renderNews():view==="cidade"?renderCidade():renderIdeas();
+}
+
+/* ---------- formulário ---------- */
+function openForm(e,prefill){
+  const x=e||Object.assign({data:TODAY>START?TODAY:START,cat:"lil",status:"confirmado"},prefill||{});
+  const f=(id,lab,type="text",w)=>`<div class="${w?"w":""}"><label for="f-${id}">${lab}</label><input id="f-${id}" type="${type}" value="${esc(x[id]||"")}"></div>`;
+  $("#modal").innerHTML=`<h2 style="font-size:28px">${e?"Editar evento":"Novo evento"}</h2><form id="form"><div class="fg">
+    ${f("nome","Nome do evento","text",1)}
+    ${f("data","Data","date")}${f("dataFim","Data final (opcional)","date")}
+    ${f("inicio","Início","time")}${f("fim","Fim","time")}
+    <div><label for="f-cat">Categoria</label><select id="f-cat">${Object.entries(CATS).map(([k,v])=>`<option value="${k}"${x.cat===k?" selected":""}>${v}</option>`).join("")}</select></div>
+    <div class="w"><label>Status</label><input type="hidden" id="f-status" value="${esc(x.status||"confirmado")}"><div class="seg" id="seg">${[["confirmado","✓ Confirmado"],["talvez","? Talvez"],["comprado","🎟 Comprei ingresso"]].map(([k,v])=>`<button type="button" data-st="${k}" aria-pressed="${(x.status||"confirmado")===k}">${v}</button>`).join("")}</div></div>
+    ${f("local","Local / endereço","text",1)}
+    ${f("atracoes","Atrações / line-up","text",1)}
+    ${f("link","Link do ingresso (https://…)","url",1)}
+    ${f("valor","Valor do ingresso")}${f("quem","Com quem vou")}
+    <div class="w"><label for="f-obs">Observações</label><textarea id="f-obs">${esc(x.obs||"")}</textarea></div>
+  </div><div class="bar">${e?`<button type="button" class="btn danger" data-act="del">Excluir</button>`:""}<span class="spacer"></span><button type="button" class="btn ghost" data-act="close">Cancelar</button><button class="btn" type="submit">Salvar</button></div><div id="confirm"></div></form>`;
+  $("#ov").classList.add("on");
+  if(readOnly){$("#modal h2").textContent="Detalhes do evento";$("#modal").querySelectorAll("input,select,textarea,#seg button").forEach(x=>x.disabled=true);$("#modal").querySelectorAll('[type=submit],[data-act=del]').forEach(x=>x.remove());const u=safeUrl(x.link);if(u){const a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener";a.className="btn";a.style.textDecoration="none";a.textContent="Ingressos ↗";$("#modal .bar").appendChild(a)}}
+  else $("#f-nome").focus();
+  $("#form").onsubmit=ev=>{ev.preventDefault();if(!readOnly)save(e?e.id:null)};
+  $("#modal").dataset.id=e?e.id:"";
+}
+function closeForm(){$("#ov").classList.remove("on")}
+async function save(id){
+  const g=k=>($("#f-"+k).value||"").trim();
+  const o={nome:g("nome"),data:g("data"),dataFim:g("dataFim"),inicio:g("inicio"),fim:g("fim"),cat:g("cat"),status:g("status"),local:g("local"),atracoes:g("atracoes"),link:g("link"),valor:g("valor"),quem:g("quem"),obs:g("obs")};
+  if(!o.nome||!o.data){toast("Preencha o nome e a data");return}
+  if(o.link&&!safeUrl(o.link)){toast("O link precisa começar com https://");return}
+  if(o.dataFim&&o.dataFim<=o.data)o.dataFim="";
+  Object.keys(o).forEach(k=>{if(o[k]==="")delete o[k]});
+  const nid=id||(o.nome.toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,40)||"ev")+"-"+Date.now().toString(36);
+  await putEvent(nid,o);closeForm();toast("Salvo!");
+}
+
+/* ---------- dados ---------- */
+function local(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(_){return null}}
+async function putEvent(id,o){
+  if(db){try{await db.collection("eventos").doc(id).set(o);return}catch(err){toast(err&&err.code==="invalid_argument"?"Sem permissão para editar. Abra logado na sua conta.":"Não consegui salvar agora. Tente de novo.");return}}
+  events=events.filter(e=>e.id!==id).concat([{...o,id}]);local("verao-ev",events);render();
+}
+async function delEvent(id){
+  if(db){try{await db.collection("eventos").doc(id).delete()}catch(_){toast("Não consegui excluir")}}
+  else{events=events.filter(e=>e.id!==id);local("verao-ev",events);render()}
+}
+async function putIdea(id,o){
+  if(db){try{await db.collection("ideias").doc(id).set(o)}catch(_){toast("Não consegui salvar")}return}
+  ideas=ideas.filter(i=>i.id!==id).concat([{...o,id}]);local("verao-id",ideas);render();
+}
+async function delIdea(id){
+  if(db){try{await db.collection("ideias").doc(id).delete()}catch(_){toast("Não consegui remover")}}
+  else{ideas=ideas.filter(i=>i.id!==id);local("verao-id",ideas);render()}
+}
+
+/* ---------- eventos de interface ---------- */
+document.addEventListener("click",async ev=>{
+  const t=ev.target.closest("button,[data-id],[data-day]");if(!t)return;
+  if(t.matches(".tabs button")){view=t.dataset.v;location.hash=view;render();return}
+  if(t.dataset.cat){fCat.has(t.dataset.cat)?fCat.delete(t.dataset.cat):fCat.add(t.dataset.cat);render();return}
+  const a=t.dataset.act;
+  if(t.closest("#peri")&&t.dataset.per){perOverride=t.dataset.per==="auto"?null:t.dataset.per;applyTheme();pickSongs();renderSong();return}
+  if(t.dataset.st&&t.closest("#seg")){if(readOnly)return;$("#f-status").value=t.dataset.st;$("#seg").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b===t)));return}
+  if(t.dataset.confirm){const e=events.find(x=>x.id===t.dataset.confirm);if(e&&!readOnly){const o={...e};delete o.id;o.status="confirmado";await putEvent(e.id,o);toast("Confirmado!")}return}
+  if(a==="song"){songIdx++;renderSong();return}
+  if(a==="past"){showPast=!showPast;render();return}
+  if(a==="new"){openForm();return}
+  if(a==="close"){closeForm();return}
+  if(a==="del"){$("#confirm").innerHTML=`<div class="bar" style="margin-top:12px"><b>Excluir este evento?</b><span class="spacer"></span><button type="button" class="btn ghost" data-act="nodel">Não</button><button type="button" class="btn danger" data-act="yesdel">Sim, excluir</button></div>`;return}
+  if(a==="nodel"){$("#confirm").innerHTML="";return}
+  if(a==="yesdel"){await delEvent($("#modal").dataset.id);closeForm();toast("Excluído");return}
+  if(a==="newidea"){$("#modal").innerHTML=`<h2 style="font-size:28px">Nova ideia</h2><form id="iform"><div class="fg"><div class="w"><label for="i-t">Ideia</label><input id="i-t"></div><div class="w"><label for="i-o">Observações</label><textarea id="i-o"></textarea></div></div><div class="bar"><span class="spacer"></span><button type="button" class="btn ghost" data-act="close">Cancelar</button><button class="btn">Salvar</button></div></form>`;$("#ov").classList.add("on");$("#i-t").focus();
+    $("#iform").onsubmit=async e=>{e.preventDefault();const tt=$("#i-t").value.trim();if(!tt)return;await putIdea("ideia-"+Date.now().toString(36),{titulo:tt,obs:$("#i-o").value.trim(),cat:"lil"});closeForm()};return}
+  if(a==="search"){
+    const m=$("#q-mes").value,ex=$("#q-extra").value.trim();
+    if(!qT.size){toast("Escolha pelo menos um tema");return}
+    const P=[["Google",q=>q],["Sympla",q=>"site:sympla.com.br "+q],["Bora Tickets",q=>"Bora Tickets "+q],["Instagram",q=>"site:instagram.com "+q],["A Tarde",q=>"site:atarde.com.br "+q]];
+    $("#links").innerHTML=[...qT].map(k=>{const q=[QS[k],"Salvador",m,ex].filter(Boolean).join(" ");return `<div style="margin-top:12px"><b>${esc(TIPOS[k])}</b><div class="links" style="margin-top:6px">${P.map(([n,f])=>`<a href="https://www.google.com/search?q=${encodeURIComponent(f(q))}" target="_blank" rel="noopener">${n} ↗</a>`).join("")}</div></div>`}).join("");return}
+  if(t.dataset.ntag){nTag=t.dataset.ntag;render();return}
+  if(t.dataset.tipo){fTipo=t.dataset.tipo;render();return}
+  if(t.dataset.qt){qT.has(t.dataset.qt)?qT.delete(t.dataset.qt):qT.add(t.dataset.qt);t.setAttribute("aria-pressed",qT.has(t.dataset.qt));return}
+  if(t.dataset.dismiss){if(db){try{await db.collection("sugestoes").doc(t.dataset.dismiss).delete();toast("Sugestão dispensada")}catch(_){toast("Não consegui dispensar")}}return}
+  if(t.dataset.sched){const i=ideas.find(x=>x.id===t.dataset.sched);if(i)openForm(null,{nome:i.titulo,obs:i.obs,cat:i.cat||"lil",data:freeWeekends()[0]||TODAY});return}
+  if(t.dataset.delidea){await delIdea(t.dataset.delidea);toast("Ideia removida");return}
+  if(t.dataset.city){const c=city.find(x=>x.id===t.dataset.city);if(c)openForm(null,{nome:c.nome,data:c.data||(TODAY>START?TODAY:START),dataFim:c.dataFim,inicio:c.inicio,local:c.local,atracoes:c.atracoes,valor:c.valor,link:safeUrl(c.link),cat:c.tipo==="passeio"||c.tipo==="bar"?"lil":"verm",status:"talvez",obs:[c.quando,c.obs,c.fonte?"Fonte: "+c.fonte:""].filter(Boolean).join(" · ")});return}
+  if(t.dataset.id&&!ev.target.closest("a")){const e=events.find(x=>x.id===t.dataset.id);if(e)openForm(e);return}
+  if(t.dataset.newday){openForm(null,{data:t.dataset.newday});return}
+  if(t.dataset.day&&matchMedia("(max-width:700px)").matches){selDay=t.dataset.day;render();setTimeout(()=>{const p=document.querySelector(".daypanel");if(p)p.scrollIntoView({behavior:"smooth",block:"nearest"})},30);return}
+  if(t.dataset.day){const evs=onDay(t.dataset.day);if(evs.length===1)openForm(evs[0]);else if(!readOnly)openForm(null,{data:t.dataset.day});return}
+});
+document.addEventListener("change",ev=>{if(ev.target.id==="fst"){fSt=ev.target.value;render()}});
+document.addEventListener("keydown",ev=>{
+  if(ev.key==="Escape")closeForm();
+  if(ev.key==="Enter"&&ev.target.matches(".ev")){const e=events.find(x=>x.id===ev.target.dataset.id);if(e)openForm(e)}
+});
+$("#ov").addEventListener("click",ev=>{if(ev.target.id==="ov")closeForm()});
+window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(["agenda","calendario","ideias","cidade","news"].includes(h)&&h!==view){view=h;render()}});
+
+/* ---------- início ---------- */
+events=SEED_EVENTS.map(e=>({...e}));
+ideas=[];meta={ultima:"2026-11-28"};newsMeta={ultima:"2026-11-28"};
+render();applyTheme();pickSongs();renderSong();
+setInterval(()=>{if(perOverride)return;const p=perNow();if(document.documentElement.dataset.per!==p){applyTheme();pickSongs();renderSong()}},60000);
+{const c=$("#confete"),W=1000,H=400;c.setAttribute("viewBox",`0 0 ${W} ${H}`);const cols=["#ffd400","#ff7a00","#ffffff","#00e0c6","#a63dff","#1ed760"];let r=7,g="";const rnd=()=>{r=(r*9301+49297)%233280;return r/233280};
+for(let i=0;i<(especial()==="carnaval"?110:46);i++){const x=rnd()*W,y=rnd()*H*.9,cl=cols[i%cols.length],a=Math.round(rnd()*180);g+=i%3?`<rect x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="10" height="5" rx="1.5" fill="${cl}" opacity=".8" transform="rotate(${a} ${x.toFixed(0)} ${y.toFixed(0)})"/>`:`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="4" fill="${cl}" opacity=".75"/>`}
+if(especial()==="bonfim"){const fc=["#ffd400","#1d5fd1","#e0362c","#1b9a5a","#ff2e7e","#a63dff","#ff7a00","#ffffff"];g="";for(let i=0;i<14;i++){const x=30+i*70+rnd()*20;g+=`<path d="M${x.toFixed(0)} -10 C${(x+30).toFixed(0)} 80 ${(x-30).toFixed(0)} 160 ${(x+15).toFixed(0)} 250" fill="none" stroke="${fc[i%fc.length]}" stroke-width="7" stroke-linecap="round" opacity=".85"/>`}}
+else g+=`<path d="M-10 60 C80 10 140 120 230 60 S380 20 440 80" fill="none" stroke="#ffd400" stroke-width="5" stroke-linecap="round" opacity=".7"/><path d="M560 380 C620 300 700 360 760 300" fill="none" stroke="#a63dff" stroke-width="5" stroke-linecap="round" opacity=".5"/><path d="M380 20 C420 70 470 30 520 70" fill="none" stroke="#00a9c4" stroke-width="5" stroke-linecap="round" opacity=".6"/>`;c.innerHTML=g}
+(async()=>{
+  return;
+  db=d;let loaded=false;
+  try{const u=await window.claude.use("user");if(u){const own=await u.isOwner();let w=null;if(!own){try{w=await u.can("data.write")}catch(_){}}readOnly=!(own||w===true)}else readOnly=false;render()}catch(_){readOnly=false}
+  const timer=setTimeout(()=>{if(!loaded)toast("A agenda salva ainda não respondeu; mostrando a cópia local")},10000);
+  db.collection("eventos").onSnapshot(s=>{
+    if(!s.metadata.fromCache){loaded=true;clearTimeout(timer)}
+    if(s.empty&&!s.metadata.fromCache){return}
+    events=s.docs.map(x=>({...x.data(),id:x.id}));render();
+  },()=>{clearTimeout(timer);db=null;toast("Agenda salva indisponível; editando só neste navegador")});
+  db.collection("sugestoes").onSnapshot(s=>{if(s.empty&&s.metadata.fromCache)return;if(s.empty&&!meta)return;city=s.docs.map(x=>({...x.data(),id:x.id}));if(view==="cidade")render()},()=>{});
+  db.collection("news").onSnapshot(s=>{if(s.empty)return;news=s.docs.map(x=>({...x.data(),id:x.id}));if(view==="news")render()},()=>{});
+  db.doc("meta/news").onSnapshot(s=>{newsMeta=s.exists?s.data():null;if(view==="news")render()},()=>{});
+  db.doc("meta/pesquisa").onSnapshot(s=>{meta=s.exists?s.data():null;if(view==="cidade")render()},()=>{});
+  db.collection("ideias").onSnapshot(s=>{if(s.empty&&s.metadata.fromCache)return;ideas=s.docs.map(x=>({...x.data(),id:x.id}));render()},()=>{});
+})();
+}
+</script>
+</body>
+</html>
