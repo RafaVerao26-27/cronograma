@@ -334,7 +334,8 @@
     "daniela",
     "shows"
    ],
-   "ordem": 5
+   "ordem": 5,
+   "data": "2026-11-04"
   },
   {
    "id": "n-dani-baile",
@@ -444,5 +445,5 @@
    "ordem": 14
   }
  ],
- "atualizado": "2026-11-28"
+ "atualizado": "2026-11-28 13:17"
 }
