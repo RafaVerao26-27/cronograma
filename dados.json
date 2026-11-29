@@ -314,6 +314,20 @@
       "id": "n-agenda-fds-2711"
     },
     {
+      "data": "2026-11-27",
+      "fonte": "https://atarde.com.br/carnaval/baianasystem-anuncia-atracao-internacional-para-bloco-do-carnaval-2027-1410894",
+      "ordem": 3,
+      "resumo": "A banda anunciou nas redes que o cantor franco-espanhol será convidado do seu trio no Carnaval de Salvador; o dia da participação ainda não foi divulgado.",
+      "tags": [
+        "carnaval",
+        "shows"
+      ],
+      "titulo": "Manu Chao vai subir no Navio Pirata do BaianaSystem em 2027",
+      "veiculo": "A Tarde",
+      "vistoEm": "2026-11-29",
+      "id": "n-baiana-manu-chao"
+    },
+    {
       "data": "2026-11-24",
       "fonte": "https://aloalobahia.com/noticias/2026/11/24/quanto-custa-sair-nos-blocos-de-bell-marques-no-carnaval-de-salvador-2027/",
       "ordem": 4,
@@ -358,6 +372,19 @@
       "id": "n-calendario-verao"
     },
     {
+      "data": "2026-11-29",
+      "fonte": "https://aloalobahia.com/noticias/2026/11/29/camarote-red-anuncia-ampliacao-da-estrutura-e-novidades-para-o-carnaval-de-salvador-em-2027/",
+      "ordem": 1,
+      "resumo": "O espaço no circuito Barra-Ondina funciona de 4 a 9 de fevereiro com novo andar corporativo, open bar ampliado e um modelo de abadá diferente para cada dia, sob o mote “Sagrado. Profano. Baiano”.",
+      "tags": [
+        "carnaval"
+      ],
+      "titulo": "Camarote RED ganha terceiro andar no Carnaval 2027",
+      "veiculo": "Alô Alô Bahia",
+      "vistoEm": "2026-11-29",
+      "id": "n-camarote-red-2027"
+    },
+    {
       "fonte": "https://atarde.com.br/carnaval/carnaval-de-salvador-2027-veja-tudo-o-que-ja-esta-confirmado-para-a-folia-1405888",
       "ordem": 13,
       "resumo": "O pré-Carnaval começa em 29/01, com Furdunço no sábado (30) e Fuzuê no domingo (31). A abertura oficial é em 04/02 e o Arrastão, em 10/02.",
@@ -370,6 +397,7 @@
       "id": "n-carnaval-datas"
     },
     {
+      "data": "2026-11-11",
       "fonte": "https://atarde.com.br/carnaval/claudia-leitte-anuncia-novo-album-com-homenagem-especial-a-netinho-1409137",
       "ordem": 8,
       "resumo": "O disco guia o Carnaval da cantora, que diz preferir contar sua história em álbuns a apostar numa única música da folia.",
@@ -453,6 +481,7 @@
       "id": "n-dani-pordosom"
     },
     {
+      "data": "2026-11-06",
       "fonte": "https://atarde.com.br/verao/ensaios-de-verao-em-salvador-veja-datas-e-atracoes-confirmadas-1408585",
       "ordem": 11,
       "resumo": "Timbalada, Carlinhos Brown, Xanddy Harmonia e Filhos de Jorge estão entre os confirmados da temporada.",
@@ -477,6 +506,20 @@
       "id": "n-festival-verao"
     },
     {
+      "data": "2026-11-27",
+      "fonte": "https://atarde.com.br/carnaval/bloco-comandado-por-tatau-anuncia-retorno-ao-carnaval-de-salvador-2027-1410896",
+      "ordem": 4,
+      "resumo": "Depois de não conseguir desfilar em 2026 por problema no trio, o bloco sai no domingo de Carnaval (7/2), às 17h, no Circuito Osmar, com o tema da memória afetiva dos foliões.",
+      "tags": [
+        "carnaval"
+      ],
+      "titulo": "Bloco Frenesi volta ao Campo Grande com Tatau",
+      "veiculo": "A Tarde",
+      "vistoEm": "2026-11-29",
+      "id": "n-frenesi-tatau"
+    },
+    {
+      "data": "2026-11-07",
       "fonte": "https://atarde.com.br/carnaval/ivete-sangalo-em-30-carnavais-relembre-a-trajetoria-da-cantora-em-salvador-1408513",
       "ordem": 1,
       "resumo": "A Tarde relembra a trajetória da cantora na folia de Salvador: em 2027 ela completa três décadas puxando trio elétrico.",
@@ -544,6 +587,20 @@
       "id": "n-ivete-rebate-rumores"
     },
     {
+      "data": "2026-11-28",
+      "fonte": "https://www.portalsalvadorfm.com.br/salvador/confira-a-programacao-completa-do-natal-do-salvador-2026-em-salvador/",
+      "ordem": 2,
+      "resumo": "A Arquidiocese abriu em 28/11 uma agenda de concertos, missas, autos de Natal e Mercado de Natal, com destaque para o concerto da Orquestra Barroco na Bahia na Catedral (13/12) e a festa de Bom Jesus dos Navegantes na virada do ano.",
+      "tags": [
+        "cultura",
+        "shows"
+      ],
+      "titulo": "Natal do Salvador 2026 começa com programação até o Dia de Reis",
+      "veiculo": "Portal Salvador FM",
+      "vistoEm": "2026-11-29",
+      "id": "n-natal-do-salvador"
+    },
+    {
       "fonte": "https://muitainformacao.com.br/cultura/carlinhos-brown-anuncia-xand-aviao-para-a-abertura-do-sarau-du-brown-em-salvador/",
       "ordem": 10,
       "resumo": "A temporada 2026/2027 abre no Candyall Guetho Square às 16h. A segunda edição já está marcada para 10 de janeiro.",
@@ -555,19 +612,6 @@
       "veiculo": "Portal M!",
       "vistoEm": "2026-11-28",
       "id": "n-sarau"
-    },
-    {
-      "fonte": "https://atarde.com.br/carnaval/saulo-e-luiz-caldas-farao-encontro-inedito-no-carnaval-de-salvador-1404096",
-      "ordem": 12,
-      "resumo": "É a primeira vez que os dois dividem o palco de um camarote na folia, no Camarote Club.",
-      "tags": [
-        "carnaval",
-        "shows"
-      ],
-      "titulo": "Saulo e Luiz Caldas fazem encontro inédito no Carnaval 2027",
-      "veiculo": "A Tarde",
-      "vistoEm": "2026-11-28",
-      "id": "n-saulo-caldas"
     },
     {
       "data": "2026-11-15",
@@ -598,5 +642,5 @@
       "id": "n-tropicalia-tema"
     }
   ],
-  "atualizado": "2026-11-29 10:22"
+  "atualizado": "2026-11-29 16:23"
 }
