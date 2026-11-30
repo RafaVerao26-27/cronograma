@@ -473,6 +473,22 @@
       "id": "n-agenda-fds-2711"
     },
     {
+      "data": "2026-11-22",
+      "fonte": "https://billboard.com.br/axe-brasil-anuncia-ivete-sangalo-bell-marques/",
+      "ordem": 3,
+      "resumo": "O festival será em 24 de abril de 2027, em Belo Horizonte, com Saulo, Tom Kray e Rafa e Pipo Marques também na grade. As vendas começaram em 26/11 pela Sympla.",
+      "tags": [
+        "ivete",
+        "bell",
+        "durval",
+        "shows"
+      ],
+      "titulo": "Axé Brasil volta ao Mineirão com Ivete, Bell e Durval",
+      "veiculo": "Billboard Brasil",
+      "vistoEm": "2026-11-30",
+      "id": "n-axe-brasil-2027"
+    },
+    {
       "data": "2026-11-27",
       "fonte": "https://atarde.com.br/carnaval/baianasystem-anuncia-atracao-internacional-para-bloco-do-carnaval-2027-1410894",
       "ordem": 3,
@@ -692,6 +708,21 @@
       "id": "n-ivete-30"
     },
     {
+      "data": "2026-11-27",
+      "fonte": "https://aloalobahia.com/noticias/2026/11/27/ivete-sangalo-divulga-coreografia-de-nova-musica-para-o-carnaval-2027-veja-video/",
+      "ordem": 2,
+      "resumo": "A cantora publicou um vídeo dançando a música nova, ainda sem título oficial, e disse que a faixa chega às plataformas na primeira quinzena de dezembro.",
+      "tags": [
+        "ivete",
+        "lancamento",
+        "carnaval"
+      ],
+      "titulo": "Ivete mostra a coreografia da aposta para o Carnaval 2027",
+      "veiculo": "Alô Alô Bahia",
+      "vistoEm": "2026-11-30",
+      "id": "n-ivete-coreografia"
+    },
+    {
       "fonte": "https://www.bahianoticias.com.br/holofote/noticia/84639-ivete-sangalo-anuncia-vendas-do-bloco-coruja-para-carnaval-de-salvador-de-2027-com-2-dias-de-desfile",
       "ordem": 3,
       "resumo": "Ivete antecipou a venda de abadás do Coruja. Ela também está confirmada no Camarote Salvador na terça de Carnaval, 9 de fevereiro.",
@@ -842,7 +873,26 @@
       "veiculo": "Metro1",
       "vistoEm": "2026-11-28",
       "id": "n-tropicalia-tema"
+    },
+    {
+      "data": "2026-11-30",
+      "fonte": "https://cajaon.com.br/cajazeiras/faltam-30-dias-para-o-festival-virada-salvador-2027/",
+      "ordem": 1,
+      "resumo": "A festa gratuita vai de 30/12 a 3/1 na Arena O Canto da Cidade, na Boca do Rio, com dois palcos. Ivete comanda a contagem regressiva, e a grade tem Daniela, Bell, Durval, Timbalada, Olodum e Psirico.",
+      "tags": [
+        "shows",
+        "ivete",
+        "daniela",
+        "bell",
+        "durval",
+        "timbalada",
+        "psirico"
+      ],
+      "titulo": "Falta um mês para o Festival Virada Salvador",
+      "veiculo": "Notícias Cajazeiras",
+      "vistoEm": "2026-11-30",
+      "id": "n-virada-um-mes"
     }
   ],
-  "atualizado": "2026-11-30 10:23"
+  "atualizado": "2026-11-30 16:23"
 }
