@@ -9,9 +9,10 @@
     },
     {
       "cat": "lil",
-      "data": "2026-12-01",
-      "nome": "Baiano com Paulo e Jô",
-      "quem": "Paulo e Jô",
+      "data": "2026-11-30",
+      "inicio": "18:00",
+      "nome": "Formação pedagógica no Baiano",
+      "quem": "Jô, Paulo e Crede",
       "status": "confirmado",
       "id": "baiano"
     },
@@ -136,13 +137,17 @@
       "id": "piscina-ganem"
     },
     {
-      "cat": "lil",
+      "atracoes": "Zeca Pagodinho, Alcione e Jorge Aragão",
+      "cat": "verm",
       "data": "2026-12-19",
-      "fim": "20:00",
-      "inicio": "17:00",
-      "nome": "Pizzas e vinhos",
+      "inicio": "20:00",
+      "link": "https://www.eventim.com.br/event/zeca-alcione-aragao-o-maior-encontro-do-samba-casa-de-apostas-arena-fonte-nova-21306914/",
+      "local": "Casa de Apostas Arena Fonte Nova, Nazaré",
+      "nome": "O Maior Encontro do Samba",
+      "obs": "Portões às 16h. Ingressos na Eventim (QR code só no app, liberado 24h antes) ou sem taxa na Loja Pida do Salvador Shopping.",
       "quem": "Parceirol",
       "status": "confirmado",
+      "valor": "R$ 145 a R$ 890 (inteira); meia a partir de R$ 72,50",
       "id": "pizzas"
     },
     {
@@ -163,6 +168,15 @@
       "nome": "Precaju",
       "status": "confirmado",
       "id": "precaju"
+    },
+    {
+      "cat": "lil",
+      "data": "2026-12-03",
+      "inicio": "15:00",
+      "nome": "Reunião Geral",
+      "quem": "Parceirol",
+      "status": "confirmado",
+      "id": "reuniaogeral"
     },
     {
       "cat": "azul",
@@ -231,6 +245,19 @@
   ],
   "sugestoes": [
     {
+      "adicionadoEm": "2026-11-30",
+      "atracoes": "Olodum",
+      "data": "2027-01-05",
+      "fonte": "https://atarde.com.br/verao/ensaios-de-verao-em-salvador-veja-datas-e-atracoes-confirmadas-1408585",
+      "inicio": "20:00",
+      "local": "Praça das Artes Mestre Neguinho do Samba, Pelourinho",
+      "nome": "Bênção do Olodum 2027",
+      "obs": "Portões às 19h; ingressos no Meu Bilhete",
+      "quando": "Terças 05, 12 e 19/01",
+      "tipo": "ensaio",
+      "id": "bencao-olodum"
+    },
+    {
       "adicionadoEm": "2026-11-28",
       "data": "2026-12-06",
       "fonte": "https://atarde.com.br/verao/timbalada-divulga-datas-dos-ensaios-de-verao-em-salvador-confira-1405477",
@@ -296,6 +323,138 @@
       "nome": "Fuzuê",
       "tipo": "arlivre",
       "id": "c7"
+    },
+    {
+      "adicionadoEm": "2026-11-30",
+      "atracoes": "Alex Maxx, Patrulha do Samba e Lu Costa",
+      "data": "2026-12-18",
+      "fonte": "https://atarde.com.br/verao/ensaios-de-verao-em-salvador-veja-datas-e-atracoes-confirmadas-1408585",
+      "inicio": "18:00",
+      "local": "Praça das Artes Mestre Neguinho do Samba, Pelourinho",
+      "nome": "Ensaio de Verão Raízes",
+      "quando": "18/12, 14/01 e 22/01",
+      "tipo": "arlivre",
+      "valor": "Gratuito",
+      "id": "ensaio-raizes"
+    },
+    {
+      "adicionadoEm": "2026-11-30",
+      "atracoes": "Jairo Barboza, Roberta Leal e outros",
+      "data": "2026-12-12",
+      "dataFim": "2026-12-13",
+      "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+      "local": "Largo da Mariquita, Rio Vermelho",
+      "nome": "Festival de Forró de Salvador",
+      "tipo": "arlivre",
+      "valor": "Gratuito",
+      "id": "forro-rio-vermelho"
+    },
+    {
+      "adicionadoEm": "2026-11-30",
+      "atracoes": "Ivete Sangalo e Orquestra Sinfônica da Bahia",
+      "data": "2026-12-19",
+      "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86287-natal-das-estrelas-da-osba-tera-ivete-sangalo-e-zeca-baleiro-em-shows-beneficentes",
+      "inicio": "20:00",
+      "local": "Sala Principal do Teatro Castro Alves",
+      "nome": "Natal das Estrelas – OSBA recebe Ivete Sangalo",
+      "obs": "Beneficente (Martagão Gesteira). Ingressos no Sympla e bilheteria do TCA",
+      "tipo": "axe",
+      "id": "ivete-natal-estrelas"
+    },
+    {
+      "adicionadoEm": "2026-11-30",
+      "atracoes": "Jau, com Rachel Reis, Edson Gomes, Tatau, Pierre Onassis e Olodum",
+      "data": "2026-12-06",
+      "fonte": "https://aloalobahia.com/noticias/2026/11/25/salvador-tera-shows-de-ivete-sangalo-liniker-e-maria-rita-em-dezembro-veja-programacao/",
+      "inicio": "17:00",
+      "local": "Concha Acústica do TCA, Campo Grande",
+      "nome": "Jau na Concha – 40 anos de carreira",
+      "tipo": "axe",
+      "id": "jau-40-concha"
+    },
+    {
+      "adicionadoEm": "2026-11-30",
+      "atracoes": "Márcia Freire",
+      "data": "2026-12-13",
+      "fonte": "https://www.salvadordabahia.com/eventos/marcia-freire-apresenta-minha-historia/",
+      "inicio": "15:00",
+      "local": "Pátio da Ordem Terceira, Pelourinho",
+      "nome": "Márcia Freire apresenta \"Minha História\"",
+      "tipo": "axe",
+      "id": "marcia-freire"
+    },
+    {
+      "adicionadoEm": "2026-11-30",
+      "atracoes": "Maria Rita",
+      "data": "2026-12-11",
+      "fonte": "https://aloalobahia.com/noticias/2026/11/25/salvador-tera-shows-de-ivete-sangalo-liniker-e-maria-rita-em-dezembro-veja-programacao/",
+      "inicio": "19:00",
+      "local": "Concha Acústica do TCA, Campo Grande",
+      "nome": "Maria Rita – Redescobrir Vol. 2",
+      "tipo": "samba",
+      "id": "maria-rita-concha"
+    },
+    {
+      "adicionadoEm": "2026-11-30",
+      "atracoes": "Carla Visi e Dan Miranda",
+      "data": "2026-12-31",
+      "fonte": "https://atarde.com.br/verao/do-gratuito-ao-luxo-veja-festas-para-curtir-o-reveillon-em-salvador-1408667",
+      "inicio": "21:00",
+      "link": "https://vendas.ticketmaker.com.br/evento/reveillon-ayo/29486-1175",
+      "local": "MAM Bahia, Avenida Contorno",
+      "nome": "Réveillon AYÓ",
+      "obs": "Das 21h às 4h",
+      "tipo": "axe",
+      "valor": "A partir de R$ 300 + taxa",
+      "id": "reveillon-ayo"
+    },
+    {
+      "adicionadoEm": "2026-11-30",
+      "atracoes": "31/12: Jau, Saulo e Durval Lelys (02/01: Xanddy Harmonia e Péricles)",
+      "data": "2026-12-31",
+      "fonte": "https://atarde.com.br/verao/do-gratuito-ao-luxo-veja-festas-para-curtir-o-reveillon-em-salvador-1408667",
+      "link": "https://vendas.ticketmaker.com.br/evento/reveillon-guarajuba-2027/7217-239",
+      "local": "Villa Guarajuba, Camaçari",
+      "nome": "Réveillon Guarajuba 2027",
+      "tipo": "axe",
+      "id": "reveillon-guarajuba"
+    },
+    {
+      "adicionadoEm": "2026-11-30",
+      "data": "2026-12-05",
+      "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+      "inicio": "17:00",
+      "link": "https://vendas.ticketmaker.com.br/evento/samba-do-loro/29750-182",
+      "local": "Barraca do Lôro, Pedra do Sal",
+      "nome": "Samba do Lôro",
+      "obs": "Samba em barraca de praia",
+      "tipo": "bar",
+      "id": "samba-do-loro"
+    },
+    {
+      "adicionadoEm": "2026-11-30",
+      "atracoes": "Filhos de Jorge, com Arthur Ramos, Dan Vasco e Papito Gomes",
+      "data": "2026-12-25",
+      "fonte": "https://atarde.com.br/verao/ensaios-de-verao-em-salvador-veja-datas-e-atracoes-confirmadas-1408585",
+      "inicio": "15:00",
+      "local": "Chácara Baluarte, Santo Antônio Além do Carmo",
+      "nome": "Som de Jorge (edição de Natal)",
+      "obs": "Ingressos na Bilheteria Digital",
+      "tipo": "ensaio",
+      "valor": "A partir de R$ 70",
+      "id": "som-de-jorge"
+    },
+    {
+      "adicionadoEm": "2026-11-30",
+      "atracoes": "Xande de Pilares e Jau",
+      "data": "2027-01-23",
+      "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+      "inicio": "14:00",
+      "link": "https://www.meubilhete.com.br/xande-e-jau",
+      "local": "Porto Salvador, Comércio",
+      "nome": "Xande & Jau",
+      "tipo": "samba",
+      "id": "xande-jau"
     }
   ],
   "news": [
@@ -587,6 +746,21 @@
       "id": "n-ivete-rebate-rumores"
     },
     {
+      "data": "2026-11-29",
+      "fonte": "https://aloalobahia.com/noticias/2026/11/29/margareth-menezes-canta-ao-lado-de-lazzo-matumbi-durante-show-na-concha-acustica/",
+      "ordem": 1,
+      "resumo": "No domingo (29), Margareth cantou com Lazzo, homenageado do 24º Festival de Música da Educadora FM, em noite que também teve Chico César. O festival distribui R$ 530 mil em prêmios.",
+      "tags": [
+        "margareth",
+        "shows",
+        "cultura"
+      ],
+      "titulo": "Margareth divide o palco com Lazzo Matumbi na Concha",
+      "veiculo": "Alô Alô Bahia",
+      "vistoEm": "2026-11-30",
+      "id": "n-margareth-lazzo-concha"
+    },
+    {
       "data": "2026-11-28",
       "fonte": "https://www.portalsalvadorfm.com.br/salvador/confira-a-programacao-completa-do-natal-do-salvador-2026-em-salvador/",
       "ordem": 2,
@@ -599,6 +773,34 @@
       "veiculo": "Portal Salvador FM",
       "vistoEm": "2026-11-29",
       "id": "n-natal-do-salvador"
+    },
+    {
+      "data": "2026-11-29",
+      "fonte": "https://aloalobahia.com/noticias/2026/11/29/olodum-lota-pelourinho-com-show-gratuito-no-encerramento-do-novembro-negro/",
+      "ordem": 2,
+      "resumo": "O grupo lotou o Largo do Pelourinho no fim de semana com convidados e avisou nas redes que já se prepara para a temporada de verão, prometendo novidades.",
+      "tags": [
+        "shows",
+        "cultura"
+      ],
+      "titulo": "Olodum fecha o Novembro Negro com show grátis no Pelourinho",
+      "veiculo": "Alô Alô Bahia",
+      "vistoEm": "2026-11-30",
+      "id": "n-olodum-novembro-negro"
+    },
+    {
+      "data": "2026-11-30",
+      "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1195-blog-do-marrom-o-samba-toma-conta-do-pelourinho-durante-dois-dias",
+      "ordem": 3,
+      "resumo": "Nesta segunda (30/11) e terça (1º/12), a partir das 18h, o Largo Pedro Archanjo recebe rodas de samba com entrada mediante doação de brinquedo novo. É o aquecimento para o Samba na Concha, em 2 de dezembro.",
+      "tags": [
+        "shows",
+        "cultura"
+      ],
+      "titulo": "Pelourinho tem rodas de samba hoje e amanhã pelo Dia do Samba",
+      "veiculo": "Bahia Notícias",
+      "vistoEm": "2026-11-30",
+      "id": "n-samba-pelourinho-dia-do-samba"
     },
     {
       "fonte": "https://muitainformacao.com.br/cultura/carlinhos-brown-anuncia-xand-aviao-para-a-abertura-do-sarau-du-brown-em-salvador/",
@@ -642,5 +844,5 @@
       "id": "n-tropicalia-tema"
     }
   ],
-  "atualizado": "2026-11-29 16:23"
+  "atualizado": "2026-11-30 10:23"
 }
