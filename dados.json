@@ -27,6 +27,14 @@
       "id": "bonfimagradecer"
     },
     {
+      "cat": "lil",
+      "data": "2026-12-01",
+      "nome": "Cantinho da Jô/ BDP",
+      "quem": "Paulo",
+      "status": "confirmado",
+      "id": "cantinhojo"
+    },
+    {
       "cat": "verm",
       "data": "2027-02-04",
       "dataFim": "2027-02-10",
@@ -102,6 +110,15 @@
       "nome": "Encontro Pedagógico Ilha",
       "status": "confirmado",
       "id": "ilha"
+    },
+    {
+      "cat": "lil",
+      "data": "2027-01-23",
+      "dataFim": "2027-01-24",
+      "nome": "1ª jornada pedagógica",
+      "quem": "Jô, Cleide e Paulo",
+      "status": "confirmado",
+      "id": "jornada1"
     },
     {
       "cat": "lil",
@@ -560,18 +577,6 @@
       "id": "n-camarote-red-2027"
     },
     {
-      "fonte": "https://atarde.com.br/carnaval/carnaval-de-salvador-2027-veja-tudo-o-que-ja-esta-confirmado-para-a-folia-1405888",
-      "ordem": 13,
-      "resumo": "O pré-Carnaval começa em 29/01, com Furdunço no sábado (30) e Fuzuê no domingo (31). A abertura oficial é em 04/02 e o Arrastão, em 10/02.",
-      "tags": [
-        "carnaval"
-      ],
-      "titulo": "Carnaval 2027 terá 13 dias de folia",
-      "veiculo": "A Tarde",
-      "vistoEm": "2026-11-28",
-      "id": "n-carnaval-datas"
-    },
-    {
       "data": "2026-11-11",
       "fonte": "https://atarde.com.br/carnaval/claudia-leitte-anuncia-novo-album-com-homenagem-especial-a-netinho-1409137",
       "ordem": 8,
@@ -615,17 +620,18 @@
       "id": "n-claudia-reimaginario"
     },
     {
-      "fonte": "https://www.correio24horas.com.br/em-alta/daniela-mercury-tera-baile-a-fantasia-inedito-no-carnaval-de-salvador-2027-com-direito-a-12h-de-musica-veja-valores-0926",
-      "ordem": 6,
-      "resumo": "A Rainha vai abrir a folia de um jeito diferente, com uma festa longa no Camarote Baiano.",
+      "data": "2026-11-30",
+      "fonte": "https://www.correio24horas.com.br/em-alta/carla-cristina-e-anunciada-como-atracao-surpresa-do-crocodilo-no-carnaval-de-salvador-1126",
+      "ordem": 1,
+      "resumo": "A surpresa foi anunciada nas redes de Daniela Mercury: Carla Cristina comanda o bloco em 8/2 no circuito Barra-Ondina, e Daniela segue à frente do Crocodilo no domingo, 7/2.",
       "tags": [
         "daniela",
         "carnaval"
       ],
-      "titulo": "Daniela terá baile à fantasia inédito no Carnaval 2027",
+      "titulo": "Carla Cristina vai puxar o Crocodilo na segunda de Carnaval",
       "veiculo": "Correio",
-      "vistoEm": "2026-11-28",
-      "id": "n-dani-baile"
+      "vistoEm": "2026-12-01",
+      "id": "n-crocodilo-carla-cristina"
     },
     {
       "data": "2026-11-17",
@@ -669,18 +675,6 @@
       "id": "n-ensaios"
     },
     {
-      "fonte": "https://www.correio24horas.com.br/em-alta/jao-e-confirmado-no-festival-de-verao-salvador-2027-veja-atracoes-e-precos-dos-ingressos-que-comecam-a-ser-vendidos-hoje-1026",
-      "ordem": 14,
-      "resumo": "Na Arena Festival, com Jão, Marina Sena, Saulo, Timbalada & Olodum e outros nomes.",
-      "tags": [
-        "shows"
-      ],
-      "titulo": "Festival de Verão 2027 será em 23 e 24 de janeiro",
-      "veiculo": "Correio",
-      "vistoEm": "2026-11-28",
-      "id": "n-festival-verao"
-    },
-    {
       "data": "2026-11-27",
       "fonte": "https://atarde.com.br/carnaval/bloco-comandado-por-tatau-anuncia-retorno-ao-carnaval-de-salvador-2027-1410896",
       "ordem": 4,
@@ -721,19 +715,6 @@
       "veiculo": "Alô Alô Bahia",
       "vistoEm": "2026-11-30",
       "id": "n-ivete-coreografia"
-    },
-    {
-      "fonte": "https://www.bahianoticias.com.br/holofote/noticia/84639-ivete-sangalo-anuncia-vendas-do-bloco-coruja-para-carnaval-de-salvador-de-2027-com-2-dias-de-desfile",
-      "ordem": 3,
-      "resumo": "Ivete antecipou a venda de abadás do Coruja. Ela também está confirmada no Camarote Salvador na terça de Carnaval, 9 de fevereiro.",
-      "tags": [
-        "ivete",
-        "carnaval"
-      ],
-      "titulo": "Bloco Coruja 2027: vendas abertas e dois dias de desfile",
-      "veiculo": "Bahia Notícias",
-      "vistoEm": "2026-11-28",
-      "id": "n-ivete-coruja"
     },
     {
       "data": "2026-11-25",
@@ -821,6 +802,20 @@
     },
     {
       "data": "2026-11-30",
+      "fonte": "https://aloalobahia.com/noticias/2026/11/30/desfile-dos-palhacos-do-rio-vermelho-anuncia-data-e-homenagem-especial-para-2027/",
+      "ordem": 3,
+      "resumo": "O desfile gratuito, uma das festas que antecedem o Carnaval, sai no sábado, 23 de janeiro, unindo palhaçaria e capoeira regional em tributo ao mestre.",
+      "tags": [
+        "carnaval",
+        "cultura"
+      ],
+      "titulo": "Palhaços do Rio Vermelho homenageiam Mestre Bimba em 2027",
+      "veiculo": "Alô Alô Bahia",
+      "vistoEm": "2026-12-01",
+      "id": "n-palhacos-mestre-bimba"
+    },
+    {
+      "data": "2026-11-30",
       "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1195-blog-do-marrom-o-samba-toma-conta-do-pelourinho-durante-dois-dias",
       "ordem": 3,
       "resumo": "Nesta segunda (30/11) e terça (1º/12), a partir das 18h, o Largo Pedro Archanjo recebe rodas de samba com entrada mediante doação de brinquedo novo. É o aquecimento para o Samba na Concha, em 2 de dezembro.",
@@ -834,6 +829,7 @@
       "id": "n-samba-pelourinho-dia-do-samba"
     },
     {
+      "data": "2026-11-11",
       "fonte": "https://muitainformacao.com.br/cultura/carlinhos-brown-anuncia-xand-aviao-para-a-abertura-do-sarau-du-brown-em-salvador/",
       "ordem": 10,
       "resumo": "A temporada 2026/2027 abre no Candyall Guetho Square às 16h. A segunda edição já está marcada para 10 de janeiro.",
@@ -845,6 +841,20 @@
       "veiculo": "Portal M!",
       "vistoEm": "2026-11-28",
       "id": "n-sarau"
+    },
+    {
+      "data": "2026-11-30",
+      "fonte": "https://aloalobahia.com/noticias/2026/11/30/tatau-abre-temporada-de-verao-com-show-especial-no-rio-vermelho-saiba-detalhes/",
+      "ordem": 2,
+      "resumo": "O primeiro Ensaio de Verão do cantor será em 18/12, às 20h, na Casa Rosa, com abertura de Jéssica Montez e repertório de sucessos. Ingressos pelo Sympla.",
+      "tags": [
+        "ensaios",
+        "shows"
+      ],
+      "titulo": "Tatau abre a temporada de verão com ensaio no Rio Vermelho",
+      "veiculo": "Alô Alô Bahia",
+      "vistoEm": "2026-12-01",
+      "id": "n-tatau-ensaio-verao"
     },
     {
       "data": "2026-11-15",
@@ -894,5 +904,5 @@
       "id": "n-virada-um-mes"
     }
   ],
-  "atualizado": "2026-11-30 16:23"
+  "atualizado": "2026-12-01 10:22"
 }
