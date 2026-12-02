@@ -617,6 +617,19 @@
    "id": "n-cheiro-de-amor-bloco"
   },
   {
+   "data": "2026-12-02",
+   "fonte": "https://www.correio24horas.com.br/colunistas/alo-alo/chitaozinho-amp-xororo-farao-show-de-despedida-em-salvador-ao-lado-de-jorge-amp-mateus-1226",
+   "ordem": 4,
+   "resumo": "A turnê “Entretempos” chega a Salvador em 20 de novembro de 2027; a pré-venda abre em 3/12 e a venda geral em 10/12, pela Q2 Ingressos.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Chitãozinho & Xororó se despedem na Fonte Nova com Jorge & Mateus",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-02",
+   "id": "n-chitaozinho-despedida-fonte-nova"
+  },
+  {
    "data": "2026-11-11",
    "fonte": "https://atarde.com.br/carnaval/claudia-leitte-anuncia-novo-album-com-homenagem-especial-a-netinho-1409137",
    "ordem": 8,
@@ -674,6 +687,20 @@
    "id": "n-crocodilo-carla-cristina"
   },
   {
+   "data": "2026-12-02",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86427-daniela-mercury-consegue-mudanca-em-ordem-de-desfile-de-blocos-na-barra-apos-polemica-com-crocodilo-em-2026",
+   "ordem": 1,
+   "resumo": "Segundo o Comcar, a assembleia dos blocos aprovou a mudança: o Crocodilo será o 5º trio no domingo, com Daniela, e o 7º na segunda, com Carla Cristina. Em 2026 a ordem de saída virou disputa na Justiça.",
+   "tags": [
+    "daniela",
+    "carnaval"
+   ],
+   "titulo": "Crocodilo de Daniela sai mais cedo na Barra em 2027",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-02",
+   "id": "n-crocodilo-ordem-desfile"
+  },
+  {
    "data": "2026-11-17",
    "fonte": "https://aloalobahia.com/noticias/2026/11/17/daniela-mercury-anuncia-lancamento-de-versao-de-samba-enredo-da-mangueira-nesta-sexta-feira/",
    "ordem": 5,
@@ -713,6 +740,20 @@
    "veiculo": "A Tarde",
    "vistoEm": "2026-11-28",
    "id": "n-ensaios"
+  },
+  {
+   "data": "2026-12-02",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86429-festival-do-parque-confirma-edicao-de-2027-com-shows-de-filhos-de-jorge-tomate-jau-thiago-aquino-e-mais-confira",
+   "ordem": 3,
+   "resumo": "Serão três fins de semana (9-10, 16-17 e 23-24/1) no Itaigara, com Filhos de Jorge, Tomate, Jau, Thiago Aquino e atrações infantis.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Festival do Parque volta em janeiro com shows grátis no Parque da Cidade",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-02",
+   "id": "n-festival-do-parque-2027"
   },
   {
    "data": "2026-11-27",
@@ -896,6 +937,20 @@
    "id": "n-palhacos-mestre-bimba"
   },
   {
+   "data": "2026-12-02",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1208-blog-do-marrom-alexandre-peixe-comemora-agenda-cheia-no-verao-que-se-aproxima",
+   "ordem": 2,
+   "resumo": "O cantor lança em 12/12 o audiovisual “Tudo Vira Bahia”, gravado em frente ao Farol da Barra, e faz o Axézin de Natal em Salvador no dia 25.",
+   "tags": [
+    "lancamento",
+    "shows"
+   ],
+   "titulo": "Alexandre Peixe tem 45 shows até o Carnaval e lança audiovisual",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-02",
+   "id": "n-peixe-tudo-vira-bahia"
+  },
+  {
    "data": "2026-11-30",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1195-blog-do-marrom-o-samba-toma-conta-do-pelourinho-durante-dois-dias",
    "ordem": 3,
@@ -1011,5 +1066,5 @@
    "id": "n-virada-um-mes"
   }
  ],
- "atualizado": "2026-12-02 10:23"
+ "atualizado": "2026-12-02 16:23"
 }
