@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -188,6 +189,12 @@ section:nth-of-type(1) h2{--h:var(--orange)}section:nth-of-type(2) h2{--h:var(--
 .nc .src{font-size:13px;color:var(--mute);font-weight:700}
 .nc a{font-weight:800;color:var(--pink)}
 .nc .tags{display:flex;flex-wrap:wrap;gap:6px}
+.nfil{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:8px;margin:0 0 12px}
+.nfil select,.nfil input{margin:0;height:42px;padding:8px 12px;font-size:16px;border-radius:999px}
+.nfil select{width:100%;padding-right:30px}
+.nfil .nsel,.nfil .nq{display:block;min-width:0}
+.nfil .nq input{width:100%}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .nhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:4px 0 12px}
 .nhead h2{font-size:30px;font-weight:800;background:linear-gradient(90deg,var(--pink),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
 .empty{padding:28px;text-align:center;color:var(--mute);background:var(--card);border-radius:14px}
@@ -411,14 +418,22 @@ function renderSong(){
 }
 const NEWS=DADOS.news||[];
 const NTAGS={ivete:"Ivete",daniela:"Daniela",claudia:"Claudia Leitte",bell:"Bell Marques",durval:"Durval",margareth:"Margareth",timbalada:"Timbalada",psirico:"Psirico",carnaval:"Carnaval",ensaios:"Ensaios de verão",lancamento:"Lançamentos",shows:"Shows e eventos",cultura:"Cultura"};
-let news=NEWS.map(n=>({...n})),nTag="todos",newsMeta=null;
+let news=NEWS.map(n=>({...n})),nTag="todos",nQ="",newsMeta=null;
+const fold=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const nDate=n=>String(n.data||n.vistoEm||"");
+function newsList(){
+  const q=fold(nQ).trim();
+  const list=news.filter(n=>nTag==="todos"||(n.tags||[]).includes(nTag))
+    .filter(n=>!q||fold([n.titulo,n.resumo,n.veiculo,(n.tags||[]).map(t=>NTAGS[t]||t).join(" ")].join(" ")).includes(q))
+    .sort((a,b)=>nDate(b).localeCompare(nDate(a))||(a.ordem||99)-(b.ordem||99));
+  if(!list.length)return `<div class="empty">Nenhuma notícia encontrada${q?" para “"+esc(nQ.trim())+"”":""}.</div>`;
+  return `<div class="nw">${list.map(n=>{const src=safeUrl(n.fonte),dt=n.data?String(n.data):"";return `<article class="nc"><div class="tags">${(n.tags||[]).map(t=>`<span class="tag">${esc(NTAGS[t]||t)}</span>`).join("")}</div><h3>${esc(n.titulo)}</h3>${n.resumo?`<p>${esc(n.resumo)}</p>`:""}<div class="src">${esc(n.veiculo||"")}${dt?" · "+esc(ddmm(dt))+"/"+esc(dt.slice(0,4)):""}${src?` · <a href="${esc(src)}" target="_blank" rel="noopener">Ler matéria ↗</a>`:""}</div></article>`}).join("")}</div>`;
+}
 function renderNews(){
-  const list=news.filter(n=>nTag==="todos"||(n.tags||[]).includes(nTag)).sort((a,b)=>String(b.data||"").localeCompare(String(a.data||""))||String(b.vistoEm||"").localeCompare(String(a.vistoEm||""))||(a.ordem||99)-(b.ordem||99));
   const used=new Set(news.flatMap(n=>n.tags||[]));
-  let h=`<div class="nhead"><h2>RafaNews</h2><span class="note">Notícias do verão, do axé e do Carnaval de Salvador${newsMeta&&newsMeta.ultima?` · atualizado em ${esc(ddmm(String(newsMeta.ultima).slice(0,10)))}${String(newsMeta.ultima).length>10?" às "+esc(String(newsMeta.ultima).slice(11,16)):""}`:""} · atualizações todo dia, de manhã e à tarde</span></div>`;
-  h+=`<div class="bar"><button class="chip" data-ntag="todos" aria-pressed="${nTag==="todos"}">Tudo</button>${Object.entries(NTAGS).filter(([k])=>used.has(k)).map(([k,v])=>`<button class="chip" data-ntag="${k}" aria-pressed="${nTag===k}">${v}</button>`).join("")}</div>`;
-  if(!list.length)return h+`<div class="empty">Nenhuma notícia nessa categoria ainda.</div>`;
-  return h+`<div class="nw">${list.map(n=>{const src=safeUrl(n.fonte);return `<article class="nc"><div class="tags">${(n.tags||[]).map(t=>`<span class="tag">${esc(NTAGS[t]||t)}</span>`).join("")}</div><h3>${esc(n.titulo)}</h3>${n.resumo?`<p>${esc(n.resumo)}</p>`:""}<div class="src">${esc(n.veiculo||"")}${n.data?" · "+esc(ddmm(String(n.data)))+"/"+esc(String(n.data).slice(0,4)):""}${src?` · <a href="${esc(src)}" target="_blank" rel="noopener">Ler matéria ↗</a>`:""}</div></article>`}).join("")}</div>`;
+  let h=`<div class="nhead"><h2>RafaNews</h2><span class="note">Notícias do verão, do axé e do Carnaval de Salvador${newsMeta&&newsMeta.ultima?` · atualizado em ${esc(ddmm(String(newsMeta.ultima).slice(0,10)))}${String(newsMeta.ultima).length>10?" às "+esc(String(newsMeta.ultima).slice(11,16)):""}`:""}</span></div>`;
+  h+=`<div class="nfil" role="search"><label class="nsel"><span class="sr">Filtrar por tema</span><select id="ntag" aria-label="Filtrar por tema"><option value="todos">Todas</option>${Object.entries(NTAGS).filter(([k])=>used.has(k)).map(([k,v])=>`<option value="${k}"${nTag===k?" selected":""}>${esc(v)}</option>`).join("")}</select></label><label class="nq"><span class="sr">Buscar notícia</span><input id="nq" type="search" inputmode="search" enterkeyhint="search" placeholder="Buscar…" value="${esc(nQ)}" aria-label="Buscar notícia"></label></div>`;
+  return h+`<div id="nwlist">${newsList()}</div>`;
 }
 function renderStats(){
   const nxt=sorted().find(e=>endOf(e)>=TODAY);
@@ -652,7 +667,7 @@ document.addEventListener("click",async ev=>{
     if(!qT.size){toast("Escolha pelo menos um tema");return}
     const P=[["Google",q=>q],["Sympla",q=>"site:sympla.com.br "+q],["Bora Tickets",q=>"Bora Tickets "+q],["Instagram",q=>"site:instagram.com "+q],["A Tarde",q=>"site:atarde.com.br "+q]];
     $("#links").innerHTML=[...qT].map(k=>{const q=[QS[k],"Salvador",m,ex].filter(Boolean).join(" ");return `<div style="margin-top:12px"><b>${esc(TIPOS[k])}</b><div class="links" style="margin-top:6px">${P.map(([n,f])=>`<a href="https://www.google.com/search?q=${encodeURIComponent(f(q))}" target="_blank" rel="noopener">${n} ↗</a>`).join("")}</div></div>`}).join("");return}
-  if(t.dataset.ntag){nTag=t.dataset.ntag;render();return}
+  
   if(t.dataset.tipo){fTipo=t.dataset.tipo;render();return}
   if(t.dataset.qt){qT.has(t.dataset.qt)?qT.delete(t.dataset.qt):qT.add(t.dataset.qt);t.setAttribute("aria-pressed",qT.has(t.dataset.qt));return}
   if(t.dataset.dismiss){if(db){try{await db.collection("sugestoes").doc(t.dataset.dismiss).delete();toast("Sugestão dispensada")}catch(_){toast("Não consegui dispensar")}}return}
@@ -662,7 +677,8 @@ document.addEventListener("click",async ev=>{
   if(t.dataset.newday){openForm(null,{data:t.dataset.newday});return}
   if(t.dataset.day){selDay=t.dataset.day;document.querySelectorAll(".day.sel").forEach(b=>b.classList.remove("sel"));t.classList.add("sel");openDay(t.dataset.day);return}
 });
-document.addEventListener("change",ev=>{if(ev.target.id==="fst"){fSt=ev.target.value;render()}});
+document.addEventListener("input",ev=>{if(ev.target.id==="nq"){nQ=ev.target.value;const l=$("#nwlist");if(l)l.innerHTML=newsList()}});
+document.addEventListener("change",ev=>{if(ev.target.id==="ntag"){nTag=ev.target.value;const l=$("#nwlist");if(l)l.innerHTML=newsList();return}if(ev.target.id==="fst"){fSt=ev.target.value;render()}});
 document.addEventListener("keydown",ev=>{
   if(ev.key==="Escape")closeForm();
   if((ev.key==="Enter"||ev.key===" ")&&ev.target.matches(".ev[data-open]")){ev.preventDefault();openEvent(events.find(x=>x.id===ev.target.dataset.open),ev.target.dataset.from||"")}
@@ -701,3 +717,5 @@ else g+=`<path d="M-10 60 C80 10 140 120 230 60 S380 20 440 80" fill="none" stro
 </script>
 </body>
 </html>
+
+</body></html>
