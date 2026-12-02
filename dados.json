@@ -490,6 +490,20 @@
    "id": "n-agenda-fds-2711"
   },
   {
+   "data": "2026-11-29",
+   "fonte": "https://atarde.com.br/musica/alice-caymmi-celebra-legado-da-tia-nana-em-quatro-shows-em-salvador-1410956",
+   "ordem": 4,
+   "resumo": "O tributo “Para minha tia Nana” ocupa a unidade da Rua Carlos Gomes de 4 a 6 de dezembro, com piano de Eduardo Farias; ingressos a R$ 30 (inteira) pelo Sympla.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Alice Caymmi faz quatro shows em homenagem a Nana na Caixa Cultural",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-02",
+   "id": "n-alice-caymmi-nana"
+  },
+  {
    "data": "2026-12-01",
    "fonte": "https://aloalobahia.com/noticias/2026/12/01/prestes-a-completar-87-anos-arlete-soares-inaugura-espaco-com-acervo-de-70-mil-imagens-no-centro-historico-de-salvador/",
    "ordem": 2,
@@ -588,6 +602,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-11-29",
    "id": "n-camarote-red-2027"
+  },
+  {
+   "data": "2026-11-23",
+   "fonte": "https://atarde.com.br/carnaval/bloco-cheiro-revela-data-de-desfile-no-carnaval-de-salvador-2027-1410412",
+   "ordem": 5,
+   "resumo": "Com Raquel Tombesi à frente, o bloco sai em 5 de fevereiro no circuito Barra-Ondina, misturando clássicos e músicas novas; abadás de R$ 260 a R$ 800.",
+   "tags": [
+    "carnaval"
+   ],
+   "titulo": "Bloco Cheiro desfila na sexta de Carnaval com o Cheiro de Amor",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-02",
+   "id": "n-cheiro-de-amor-bloco"
   },
   {
    "data": "2026-11-11",
@@ -730,6 +757,19 @@
    "id": "n-ivete-coreografia"
   },
   {
+   "data": "2026-12-01",
+   "fonte": "https://www.correio24horas.com.br/em-alta/ivete-sangalo-surpreende-fas-ao-correr-pelas-ruas-de-salvador-e-interage-com-moradores-veja-video-1226",
+   "ordem": 1,
+   "resumo": "No fim da tarde de terça (1º), a cantora alternou corrida e caminhada até o Campo Grande, cumprimentou quem a reconheceu e mostrou o treino nas redes, comemorando o calorão de Salvador.",
+   "tags": [
+    "ivete"
+   ],
+   "titulo": "Ivete corre pelo Corredor da Vitória e para para falar com fãs",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-02",
+   "id": "n-ivete-corrida-campo-grande"
+  },
+  {
    "data": "2026-11-25",
    "fonte": "https://aloalobahia.com/noticias/2026/11/25/salvador-tera-shows-de-ivete-sangalo-liniker-e-maria-rita-em-dezembro-veja-programacao/",
    "ordem": 5,
@@ -801,6 +841,19 @@
    "id": "n-margareth-lazzo-concha"
   },
   {
+   "data": "2026-12-01",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86405-musical-gil-andar-com-fe-tera-temporada-em-salvador-em-2027-saiba-mais",
+   "ordem": 3,
+   "resumo": "“Gil - Andar com Fé”, com Gui Ventura no papel do cantor, passa pelo Rio em março e depois chega à capital baiana; datas e teatro ainda não foram divulgados.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Musical sobre Gilberto Gil terá temporada em Salvador em 2027",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-02",
+   "id": "n-musical-gil-salvador"
+  },
+  {
    "data": "2026-11-28",
    "fonte": "https://www.portalsalvadorfm.com.br/salvador/confira-a-programacao-completa-do-natal-do-salvador-2026-em-salvador/",
    "ordem": 2,
@@ -855,6 +908,19 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-11-30",
    "id": "n-samba-pelourinho-dia-do-samba"
+  },
+  {
+   "data": "2026-12-01",
+   "fonte": "https://www.correio24horas.com.br/salvador/festa-de-santa-barbara-tera-distribuicao-de-2-mil-quentinhas-de-caruru-gratuitas-em-salvador-1226",
+   "ordem": 2,
+   "resumo": "Na sexta (4), o quartel do 1º Batalhão de Bombeiros, na Barroquinha, recebe missa campal às 8h, chegada da procissão às 10h e distribuição gratuita de caruru ao meio-dia.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Festa de Santa Bárbara terá 2 mil quentinhas de caruru grátis",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-02",
+   "id": "n-santa-barbara-caruru"
   },
   {
    "data": "2026-11-11",
@@ -945,5 +1011,5 @@
    "id": "n-virada-um-mes"
   }
  ],
- "atualizado": "2026-12-01 16:23"
+ "atualizado": "2026-12-02 10:23"
 }
