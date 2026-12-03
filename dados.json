@@ -575,6 +575,20 @@
    "id": "n-brown-rua-primeira"
   },
   {
+   "data": "2026-12-02",
+   "fonte": "https://www.correio24horas.com.br/entretenimento/btca-e-osba-se-unem-em-espetaculo-neste-fim-de-semana-1226",
+   "ordem": 3,
+   "resumo": "O espetáculo ocupa a Sala Principal do Teatro Castro Alves nesta sexta (4) e sábado (5), às 20h, com ingressos de R$ 15 a R$ 50 na bilheteria e no Sympla.",
+   "tags": [
+    "cultura",
+    "shows"
+   ],
+   "titulo": "BTCA e OSBA juntos em concerto dançado pelos 45 anos do balé",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-03",
+   "id": "n-btca-osba-concerto-dancado"
+  },
+  {
    "data": "2026-11-27",
    "fonte": "https://aloalobahia.com/noticias/2026/11/27/de-shakira-ao-carnaval-prefeitura-de-salvador-divulga-calendario-de-festas-do-verao-2026-2027/",
    "ordem": 3,
@@ -602,6 +616,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-11-29",
    "id": "n-camarote-red-2027"
+  },
+  {
+   "data": "2026-12-01",
+   "fonte": "https://atarde.com.br/carnaval/moradores-ganham-novo-prazo-para-cadastrar-veiculos-no-carnaval-1411303",
+   "ordem": 4,
+   "resumo": "A Transalvador prorrogou o prazo, que acabaria em 30/11; o cadastro é feito no site do órgão, por área de restrição. Até agora só cerca de 11% dos imóveis aptos se inscreveram.",
+   "tags": [
+    "carnaval"
+   ],
+   "titulo": "Moradores têm até 10/12 para cadastrar veículos para o Carnaval",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-03",
+   "id": "n-carnaval-cadastro-veiculos"
   },
   {
    "data": "2026-11-23",
@@ -727,6 +754,21 @@
    "veiculo": "Correio",
    "vistoEm": "2026-11-28",
    "id": "n-dani-pordosom"
+  },
+  {
+   "data": "2026-12-01",
+   "fonte": "https://atarde.com.br/carnaval/tema-do-carnaval-da-banda-dida-vai-homenagear-a-copa-do-mundo-feminina-1411285",
+   "ordem": 1,
+   "resumo": "O tema “As Nêgas Vão Virar o Jogo” terá a ex-jogadora Formiga como madrinha. A banda festeja 33 anos em 13/12 na sede, no Centro Histórico, e faz ensaios em 16 e 23 de janeiro na Praça Tereza Batista.",
+   "tags": [
+    "carnaval",
+    "ensaios",
+    "cultura"
+   ],
+   "titulo": "Banda Didá leva a Copa do Mundo Feminina para o Carnaval 2027",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-03",
+   "id": "n-dida-copa-feminina"
   },
   {
    "data": "2026-11-06",
@@ -909,6 +951,20 @@
    "id": "n-natal-do-salvador"
   },
   {
+   "data": "2026-12-02",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/02/guilherme-arantes-e-confirmado-em-concerto-beneficente-da-osba-no-tca/",
+   "ordem": 2,
+   "resumo": "Os dois cantam com a OSBA em 20/12, às 19h, um dia depois da noite com Ivete. A renda vai para o Hospital Martagão Gesteira; ingressos no Sympla e na bilheteria do teatro.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Guilherme Arantes e Zeca Baleiro completam o Natal das Estrelas no TCA",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-03",
+   "id": "n-natal-estrelas-arantes"
+  },
+  {
    "data": "2026-11-29",
    "fonte": "https://aloalobahia.com/noticias/2026/11/29/olodum-lota-pelourinho-com-show-gratuito-no-encerramento-do-novembro-negro/",
    "ordem": 2,
@@ -1066,5 +1122,5 @@
    "id": "n-virada-um-mes"
   }
  ],
- "atualizado": "2026-12-02 16:23"
+ "atualizado": "2026-12-03 10:23"
 }
