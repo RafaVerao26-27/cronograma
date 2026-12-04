@@ -86,6 +86,19 @@ button{font-family:inherit}
 .trilha .vibe{display:block;font-style:italic;color:#ffe9a8;font-size:13px;margin-top:2px}
 .trilha .acts{display:flex;gap:6px;width:100%}
 .trilha a,.trilha button{flex:1;border:0;border-radius:999px;padding:8px 10px;font:800 14px "Nunito Sans",sans-serif;text-decoration:none;cursor:pointer;min-height:42px;display:inline-flex;align-items:center;justify-content:center}
+.ssa{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:8px 0 2px}
+.ssa-n{display:inline-block;background:#fff;color:#0b3d91;font:800 clamp(22px,6.4vw,28px)/1 "Baloo 2",sans-serif;padding:7px 14px 5px;border-radius:14px;box-shadow:4px 4px 0 #0b3d91;transform:rotate(-1.5deg);letter-spacing:.3px}
+.ssa-t{font:italic 700 13px "Nunito Sans",sans-serif;color:var(--sub);opacity:.9}
+:root[data-esp=barbara] .ssa-n{color:#7a0010;box-shadow:4px 4px 0 #ffb000}
+:root[data-esp=bonfim] .ssa-n{color:#1d5fd1;box-shadow:4px 4px 0 #ffd400}
+.trilha{padding:6px 8px 6px 10px!important;gap:6px 8px!important;border-radius:14px!important;max-width:560px!important}
+.trilha .disc{width:24px;height:24px}
+.trilha .tx{flex:1 1 150px!important;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trilha small{display:inline;font-size:11px;margin-right:6px}
+.trilha b{font-size:14px}
+.trilha .ar{font-size:12px}
+.trilha .acts{width:auto!important;gap:4px}
+.trilha a,.trilha button{flex:none!important;min-height:30px;padding:4px 10px!important;font-size:12px}
 .trilha .sp{background:#1ed760;color:#10202c}.trilha .yt{background:#ff2e2e;color:#fff}.trilha .ot{background:rgba(255,255,255,.15);color:#fff}
 .wave .w2{fill:var(--bg)}
 .top .wave{display:block;width:100%;height:26px;position:relative;z-index:2;margin-top:-26px}
@@ -325,6 +338,7 @@ textarea{min-height:80px;resize:vertical}
   <div class="in">
     <div class="kickrow"><span class="kick" id="kick">☀ Salvador · Bahia · Axé</span><div class="peri" id="peri" role="group" aria-label="Ver visual do momento"><button data-per="manha" aria-label="Visual da manhã">☀️</button><button data-per="tarde" aria-label="Visual da tarde">🔥</button><button data-per="por" aria-label="Visual do fim de tarde">🌅</button><button data-per="noite" aria-label="Visual da noite">🌙</button><button class="auto" data-per="auto">Agora</button></div></div>
     <h1><span class="v">Verão</span> <span class="y">26/27</span></h1>
+    <p class="ssa"><span class="ssa-n">📍 Salvador</span><span class="ssa-t">a única cidade que existe 😌</span></p>
     <p class="sub">Do Clareou ao Carnaval: a temporada mais quente do ano</p>
     <div class="stats" id="stats"></div>
     <div class="trilha" id="trilha" aria-live="polite"></div>
@@ -421,7 +435,7 @@ function pickSongs(){
 }
 function renderSong(){
   const[s,a,vb]=songPool[songIdx%songPool.length],q=encodeURIComponent(s+" "+a);
-  $("#trilha").innerHTML=`<span class="disc" aria-hidden="true"></span><div class="tx"><small>Trilha do dia · ${esc(songIdx?"outra sugestão":songWhy)}</small><b>${esc(s)}</b> <span class="ar">— ${esc(a)}</span>${vb?`<span class="vibe">“${esc(vb)}”</span>`:""}</div><div class="acts"><a class="sp" href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener">▶ Spotify</a><a class="yt" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">▶ YouTube</a><button class="ot" data-act="song">Outra</button></div>`;
+  $("#trilha").innerHTML=`<span class="disc" aria-hidden="true"></span><div class="tx"><small>🎵 ${esc(songIdx?"Outra sugestão":"Trilha do dia")}</small><b>${esc(s)}</b> <span class="ar">— ${esc(a)}</span></div><div class="acts"><a class="sp" href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener">Spotify</a><a class="yt" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">YouTube</a><button class="ot" data-act="song">Outra</button></div>`;
 }
 const NEWS=DADOS.news||[];
 const NTAGS={ivete:"Ivete",daniela:"Daniela",claudia:"Claudia Leitte",bell:"Bell Marques",durval:"Durval",margareth:"Margareth",timbalada:"Timbalada",psirico:"Psirico",carnaval:"Carnaval",ensaios:"Ensaios de verão",lancamento:"Lançamentos",shows:"Shows e eventos",cultura:"Cultura"};
