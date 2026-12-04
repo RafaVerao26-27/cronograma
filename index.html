@@ -439,7 +439,7 @@ function renderSong(){
 }
 const NEWS=DADOS.news||[];
 const NTAGS={ivete:"Ivete",daniela:"Daniela",claudia:"Claudia Leitte",bell:"Bell Marques",durval:"Durval",margareth:"Margareth",timbalada:"Timbalada",psirico:"Psirico",carnaval:"Carnaval",ensaios:"Ensaios de verão",lancamento:"Lançamentos",shows:"Shows e eventos",cultura:"Cultura"};
-let news=NEWS.map(n=>({...n})),nTag="todos",nQ="",newsMeta=null;
+let news=NEWS.map(n=>({...n})),nTag="todos",nQ="",newsMeta=null,cQ="";
 const fold=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
 const nDate=n=>String(n.data||n.vistoEm||"");
 function newsList(){
@@ -535,19 +535,23 @@ function renderIdeas(){
   h+=`<h3 style="margin-top:18px;font-size:19px">Sábados e domingos livres</h3><div class="free-list">${fw.map(s=>`<span>${WD[pd(s).getDay()]} ${ddmm(s)}</span>`).join("")||"<span>Nenhum</span>"}</div></section>`;
   return h;
 }
-function renderCidade(){
-  let h="";
-  const cs=city.filter(c=>!c.data||endOf(c)>=TODAY).filter(c=>fTipo==="todos"||c.tipo===fTipo).sort((a,b)=>(a.data||"9").localeCompare(b.data||"9"));
+function cityList(){
+  const q=fold(cQ).trim();
+  const cs=city.filter(c=>!c.data||endOf(c)>=TODAY).filter(c=>fTipo==="todos"||c.tipo===fTipo).filter(c=>!q||fold([c.nome,c.local,c.atracoes,c.obs,c.quando,c.valor,TIPOS[c.tipo]].join(" ")).includes(q)).sort((a,b)=>(a.data||"9").localeCompare(b.data||"9"));
   const novo=c=>c.adicionadoEm&&daysTo(c.adicionadoEm)>=-4;
-  h+=`<section><h2>Acontecendo em Salvador</h2><p class="note">${meta&&meta.ultima?`Pesquisa automática toda segunda e sexta · última em ${esc(ddmm(String(meta.ultima)))}${meta.resumo?" · "+esc(meta.resumo):""}`:"Pesquisa automática toda segunda e sexta. Confira a fonte antes de comprar."}</p>
-  <div class="bar"><button class="chip" data-tipo="todos" aria-pressed="${fTipo==="todos"}">Tudo</button>${Object.entries(TIPOS).map(([k,v])=>`<button class="chip" data-tipo="${k}" aria-pressed="${fTipo===k}">${v}</button>`).join("")}</div>
-  ${cs.length?`<div class="cards">${cs.map(c=>{
+  return cs.length?`<div class="cards">${cs.map(c=>{
     const clash=c.data?onDay(c.data).map(e=>e.nome):[],src=safeUrl(c.fonte),tix=safeUrl(c.link);
     const quando=c.data?`${WD[pd(c.data).getDay()]} ${ddmm(c.data)}${c.dataFim?" a "+ddmm(c.dataFim):""}`:(c.quando||"Data a confirmar");
-    return `<div class="card" style="--c:var(--${c.tipo==="bar"?"orange":c.tipo==="ensaio"||c.tipo==="axe"?"pink":c.tipo==="arlivre"||c.tipo==="passeio"?"sea":"verm"})">${novo(c)?'<span class="tag tk">Novo</span> ':""}<span class="tag">${esc(TIPOS[c.tipo]||"Evento")}</span><h3 style="margin-top:6px">${esc(c.nome)}</h3><p><b>${esc(quando)}</b>${c.inicio?" · "+esc(c.inicio):""}${c.local?`<br>📍 ${esc(c.local)}`:""}</p>${c.atracoes?`<p>🎤 ${esc(c.atracoes)}</p>`:""}${c.valor?`<p>💲 ${esc(c.valor)}</p>`:""}${c.obs?`<p>${esc(c.obs)}</p>`:""}${clash.length?`<p class="note">Mesmo dia de: ${esc(clash.join(", "))}</p>`:c.data&&[0,6].includes(pd(c.data).getDay())?'<p class="note">Cai num dia livre seu</p>':""}<div class="row">${readOnly?"":`<button class="btn" data-city="${esc(c.id)}">Adicionar</button>`}${tix?`<a class="btn ghost" style="text-decoration:none" href="${esc(tix)}" target="_blank" rel="noopener">Ingressos ↗</a>`:""}${src?`<a class="btn ghost" style="text-decoration:none" href="${esc(src)}" target="_blank" rel="noopener">Fonte ↗</a>`:""}${db&&!readOnly?`<button class="btn ghost" data-dismiss="${esc(c.id)}">Dispensar</button>`:""}</div></div>`}).join("")}</div>`:`<div class="empty">Nada nessa categoria por enquanto. A próxima pesquisa automática pode trazer novidades.</div>`}</section>`;
+    return `<div class="card" style="--c:var(--${c.tipo==="bar"?"orange":c.tipo==="ensaio"||c.tipo==="axe"?"pink":c.tipo==="arlivre"||c.tipo==="passeio"?"sea":"verm"})">${novo(c)?'<span class="tag tk">Novo</span> ':""}<span class="tag">${esc(TIPOS[c.tipo]||"Evento")}</span><h3 style="margin-top:6px">${esc(c.nome)}</h3><p><b>${esc(quando)}</b>${c.inicio?" · "+esc(c.inicio):""}${c.local?`<br>📍 ${esc(c.local)}`:""}</p>${c.atracoes?`<p>🎤 ${esc(c.atracoes)}</p>`:""}${c.valor?`<p>💲 ${esc(c.valor)}</p>`:""}${c.obs?`<p>${esc(c.obs)}</p>`:""}${clash.length?`<p class="note">Mesmo dia de: ${esc(clash.join(", "))}</p>`:c.data&&[0,6].includes(pd(c.data).getDay())?'<p class="note">Cai num dia livre seu</p>':""}<div class="row">${readOnly?"":`<button class="btn" data-city="${esc(c.id)}">Adicionar</button>`}${tix?`<a class="btn ghost" style="text-decoration:none" href="${esc(tix)}" target="_blank" rel="noopener">Ingressos ↗</a>`:""}${src?`<a class="btn ghost" style="text-decoration:none" href="${esc(src)}" target="_blank" rel="noopener">Fonte ↗</a>`:""}${db&&!readOnly?`<button class="btn ghost" data-dismiss="${esc(c.id)}">Dispensar</button>`:""}</div></div>`}).join("")}</div>`:`<div class="empty">${q?"Nada encontrado com essa busca.":"Nada nessa categoria por enquanto."} A próxima pesquisa automática pode trazer novidades.</div>`;
+}
+function renderCidade(){
+  let h="";
+  h+=`<section><h2>Acontecendo em Salvador</h2><p class="note">${meta&&meta.ultima?`Pesquisa automática toda segunda e sexta · última em ${esc(ddmm(String(meta.ultima)))}${meta.resumo?" · "+esc(meta.resumo):""}`:"Pesquisa automática toda segunda e sexta. Confira a fonte antes de comprar."}</p>
+  <div class="nfil" role="search"><select id="ctipo" aria-label="Filtrar por categoria"><option value="todos">Tudo</option>${Object.entries(TIPOS).map(([k,v])=>`<option value="${k}"${fTipo===k?" selected":""}>${esc(v)}</option>`).join("")}</select><input id="cq" type="search" placeholder="Buscar evento, bairro…" value="${esc(cQ)}" aria-label="Buscar na agenda da cidade"></div>
+  <div id="ctlist">${cityList()}</div></section>`;
   const mes=["dezembro 2026","janeiro 2027","fevereiro 2027"],mm=+TODAY.slice(5,7);
   h+=`<section><h2>Pesquisar eventos</h2><div class="search" style="grid-template-columns:minmax(0,1fr)">
-    <div><label>O que procurar</label><div class="bar" style="margin:6px 0 0">${Object.entries(TIPOS).map(([k,v])=>`<button class="chip" data-qt="${k}" aria-pressed="${qT.has(k)}">${v}</button>`).join("")}</div></div>
+    <div><label for="q-tipo">O que procurar</label><select id="q-tipo"><option value="padrao"${qT.size===4&&["ensaio","axe","pagode","samba"].every(k=>qT.has(k))?" selected":""}>Ensaios, axé, pagode e samba</option><option value="todos"${qT.size===Object.keys(TIPOS).length?" selected":""}>Tudo</option>${Object.entries(TIPOS).map(([k,v])=>`<option value="${k}"${qT.size===1&&qT.has(k)?" selected":""}>${esc(v)}</option>`).join("")}</select></div>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:10px;align-items:end">
     <div><label for="q-mes">Quando</label><select id="q-mes"><option value="esta semana">Esta semana</option><option value="fim de semana">Próximo fim de semana</option>${mes.map((m,i)=>`<option${(mm===12&&i===0)||(mm===1&&i===1)||(mm===2&&i===2)?" selected":""}>${m}</option>`).join("")}</select></div>
     <div><label for="q-extra">Bairro ou palavra-chave</label><input id="q-extra" placeholder="ex.: Rio Vermelho, Barra"></div>
@@ -698,8 +702,8 @@ document.addEventListener("click",async ev=>{
   if(t.dataset.newday){openForm(null,{data:t.dataset.newday});return}
   if(t.dataset.day){selDay=t.dataset.day;document.querySelectorAll(".day.sel").forEach(b=>b.classList.remove("sel"));t.classList.add("sel");openDay(t.dataset.day);return}
 });
-document.addEventListener("input",ev=>{if(ev.target.id==="nq"){nQ=ev.target.value;const l=$("#nwlist");if(l)l.innerHTML=newsList()}});
-document.addEventListener("change",ev=>{if(ev.target.id==="ntag"){nTag=ev.target.value;const l=$("#nwlist");if(l)l.innerHTML=newsList();return}if(ev.target.id==="fst"){fSt=ev.target.value;render()}});
+document.addEventListener("input",ev=>{if(ev.target.id==="nq"){nQ=ev.target.value;const l=$("#nwlist");if(l)l.innerHTML=newsList()}if(ev.target.id==="cq"){cQ=ev.target.value;const l=$("#ctlist");if(l)l.innerHTML=cityList()}});
+document.addEventListener("change",ev=>{if(ev.target.id==="ntag"){nTag=ev.target.value;const l=$("#nwlist");if(l)l.innerHTML=newsList();return}if(ev.target.id==="ctipo"){fTipo=ev.target.value;const l=$("#ctlist");if(l)l.innerHTML=cityList();return}if(ev.target.id==="q-tipo"){const v=ev.target.value;qT=new Set(v==="padrao"?["ensaio","axe","pagode","samba"]:v==="todos"?Object.keys(TIPOS):[v]);const l=$("#links");if(l)l.innerHTML="";return}if(ev.target.id==="fst"){fSt=ev.target.value;render()}});
 document.addEventListener("keydown",ev=>{
   if(ev.key==="Escape")closeForm();
   if((ev.key==="Enter"||ev.key===" ")&&ev.target.matches(".ev[data-open]")){ev.preventDefault();openEvent(events.find(x=>x.id===ev.target.dataset.open),ev.target.dataset.from||"")}
