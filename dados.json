@@ -787,6 +787,20 @@
    "id": "n-btca-osba-concerto-dancado"
   },
   {
+   "data": "2026-12-03",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/03/buja-ferreira-leva-musica-para-hospital-de-salvador-e-emociona-paciente-muda-o-nosso-dia/",
+   "ordem": 2,
+   "resumo": "Na terça (1º), o vocalista da Timbalada cantou em corredores, enfermarias e UTIs para pacientes e equipes; o projeto, criado por ele com dois parceiros, percorre hospitais da Bahia.",
+   "tags": [
+    "timbalada",
+    "cultura"
+   ],
+   "titulo": "Buja Ferreira leva o projeto Música Cura ao Hospital de Brotas",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-04",
+   "id": "n-buja-musica-cura"
+  },
+  {
    "data": "2026-11-27",
    "fonte": "https://aloalobahia.com/noticias/2026/11/27/de-shakira-ao-carnaval-prefeitura-de-salvador-divulga-calendario-de-festas-do-verao-2026-2027/",
    "ordem": 3,
@@ -828,6 +842,23 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-11-29",
    "id": "n-camarote-red-2027"
+  },
+  {
+   "data": "2026-12-04",
+   "fonte": "https://agorarn.com.br/servicos/carnatal-2026-guia-programacao-abadas-transito/",
+   "ordem": 1,
+   "resumo": "A micareta de Natal vai de 4 a 6 de dezembro na Arena das Dunas: Bell Marques puxa o Vumbora todos os dias, Claudia Leitte sai com o Largadinho no sábado, quando Durval toca no camarote, e Ivete fecha no domingo com o Euforia.",
+   "tags": [
+    "bell",
+    "ivete",
+    "claudia",
+    "durval",
+    "shows"
+   ],
+   "titulo": "Carnatal começa hoje com Bell nos três dias e Ivete no domingo",
+   "veiculo": "Agora RN",
+   "vistoEm": "2026-12-04",
+   "id": "n-carnatal-2026-baianos"
   },
   {
    "data": "2026-12-01",
@@ -1232,6 +1263,19 @@
   },
   {
    "data": "2026-12-03",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/03/mercado-de-santa-barbara-ganha-tres-novos-paineis-em-homenagem-a-santa-e-a-iansa/",
+   "ordem": 3,
+   "resumo": "Os painéis de Bigod, Tárcio V e Prisk foram inaugurados na quinta (3), véspera do dia da santa, com roda de samba na Baixa dos Sapateiros; é a segunda edição do projeto Fé e Festa.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Mercado de Santa Bárbara ganha três grafites para a santa e Iansã",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-04",
+   "id": "n-mercado-santa-barbara-paineis"
+  },
+  {
+   "data": "2026-12-03",
    "fonte": "https://aloalobahia.com/noticias/2026/12/03/museu-distribuira-400-acarajes-gratuitamente-em-celebracao-a-santa-barbara-e-iansa-em-salvador/",
    "ordem": 1,
    "resumo": "Nesta sexta (4), a partir das 10h, baianas da ABAM servem os acarajés na área externa do museu, na Rua das Vassouras, enquanto durar o estoque.",
@@ -1484,5 +1528,5 @@
    "id": "post-feira-agricultura-familiar"
   }
  ],
- "atualizado": "2026-12-04 10:22"
+ "atualizado": "2026-12-04 16:22"
 }
