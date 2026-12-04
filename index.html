@@ -30,6 +30,7 @@
 :root[data-esp=iemanja]{--g1:#1d5fd1;--g2:#4a9dff;--g3:#a9dcff;--g4:#f2fbff;--mar:#1d5fd1;--mar2:#7ec3ff;--sub:#0d2a5c;--band:#1d5fd1;--pink:#1d7fe0}
 :root[data-esp=carnaval]{--g1:#1e88e5;--g2:#a63dff;--g3:#ff2e7e;--g4:#ffd400;--mar:#0277bd;--mar2:#29b6f6;--sub:#fff;--band:#1b1033}
 :root[data-esp=bonfim]{--g1:#7cc4ff;--g2:#bfe3ff;--g3:#eaf6ff;--g4:#ffffff;--mar:#1d5fd1;--mar2:#7ec3ff;--sub:#0d2a5c;--band:#1d5fd1;--pink:#1d7fe0;--orange:#e0a000}
+:root[data-esp=barbara]{--g1:#5c000c;--g2:#9e0b1f;--g3:#d7192e;--g4:#ff5a3c;--mar:#6e0012;--mar2:#e0303f;--sub:#fff4e0;--band:#7a0010;--pink:#ffd400;--orange:#ffb000}
 :root[data-esp=ivete]{--g1:#3fa0f0;--g2:#8fd0ff;--g3:#ffe08a;--g4:#ffc23d;--mar:#0277bd;--mar2:#ffd34d;--sub:#4a2a00}
 
 /* ===== base (celular) ===== */
@@ -65,6 +66,9 @@ button{font-family:inherit}
 :root[data-per=noite] .top h1 .v{text-shadow:0 0 18px rgba(255,212,0,.45),4px 4px 0 #0b3d91}
 :root[data-esp=bonfim] .top h1 .v{color:#1d5fd1}
 :root[data-esp=bonfim] .top h1 .y{background:#ffd400;color:#1b1033;box-shadow:4px 4px 0 #1d5fd1}
+:root[data-esp=barbara] .top h1 .v{color:#fff;-webkit-text-stroke:3px #5c000c;text-shadow:4px 4px 0 #ffb000}
+:root[data-esp=barbara] .top h1 .y{background:#ffd400;color:#7a0010;box-shadow:4px 4px 0 #5c000c}
+:root[data-esp=barbara] .kick{font-size:14px;background:#ffd400;color:#7a0010;border:2px solid #fff}
 :root[data-esp=bonfim] .kick{font-size:14px;background:#fff;color:#1d5fd1;border:2px solid #1d5fd1}
 .top p.sub{margin:4px 0 12px;font-weight:800;font-size:14px;color:var(--sub);padding-right:110px}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
@@ -375,6 +379,7 @@ tarde:[["Sorte Grande","Ivete Sangalo","Sol a pino e a Bahia inteira pulando jun
 por:[["O Canto da Cidade","Daniela Mercury","O sol mergulha atrás do Farol e Salvador canta junto."],["Cadê Dalila","Ivete Sangalo","Pôr do sol pedindo Ivete no volume máximo."],["Madagascar Olodum","Banda Reflexu's","Céu laranja, tambor no peito e saudade do Pelô."],["Elegibô","Margareth Menezes","Fim de tarde com axé de raiz e brisa da Baía."],["Beija-Flor","Timbalada","O dia se despede devagar, no compasso do Candeal."],["Rapunzel","Daniela Mercury","Hora dourada: cabelo ao vento no Porto da Barra."]],
 noite:[["Levada Louca","Ivete Sangalo","A noite chegou e a pista é toda sua."],["Abalou","Ivete Sangalo","Hoje a cidade treme: é Ivete, é verão, é Bahia."],["Acelera Aê","Ivete Sangalo","Acelera que a noite é curta e o verão é longo."],["Faraó, Divindade do Egito","Olodum","Noite de tambor ecoando pelas ladeiras."],["Fricote","Luiz Caldas","Axé das antigas pra lembrar como tudo começou."],["Selva Branca","Chiclete com Banana","Bell chamou, a noite respondeu."],["Dança do Vampiro","Asa de Águia","Durval no trio e você de vampirinho na pista."],["Lepo Lepo","Psirico","Quando bate o Psirico, ninguém segura."]]};
 const EVSONG=[[/iemanj/i,["Dois de Fevereiro","Dorival Caymmi","Flores no mar e presente pra Rainha no Rio Vermelho."],"Dia de Iemanjá"],[/bonfim/i,["Baianidade Nagô","Banda Mel","Fita no pulso e fé no passo até a Colina Sagrada."],"Dia de Bonfim"],[/timbalada/i,["Água Mineral","Timbalada","Hoje o Candeal vira o centro do mundo."],"Dia de ensaio da Timbalada"],[/sarau|brown/i,["Beija-Flor","Timbalada","Domingo de Candeal, Brown no comando e tarde sem fim."],"Dia de Sarau du Brown"],[/p[oô]r do som|dani/i,["O Canto da Cidade","Daniela Mercury","Hoje a Rainha canta e a cidade responde."],"Dia de Daniela Mercury"],[/saudade/i,["Arerê","Banda Eva","Noite de axé dos anos 90: volta no tempo sem sair do lugar."],"Dia de Alô Saudade!"],[/clareou|ivete/i,["Sorte Grande","Ivete Sangalo","Dia de Veveta: não tem como dar errado."],"Dia de Ivete"],[/carnaval/i,["Festa","Ivete Sangalo","É Carnaval: Salvador vira a maior festa do planeta."],"É Carnaval!"],[/furdun|fuzu/i,["Faraó, Divindade do Egito","Olodum","Esquenta oficial: a folia já tomou a orla."],"Pré-Carnaval"],[/r[ée]veillon/i,["Tempo de Alegria","Ivete Sangalo","Ano novo com axé pra abrir os caminhos."],"Virada do ano"]];
+const IANSA=[["Oyá por Nós","Daniela Mercury e Margareth Menezes","Eparrei! Hoje o vento é vermelho e a cidade é de Iansã."],["Iansã","Maria Bethânia","A senhora dos ventos e dos raios abrindo os caminhos."]];
 const ARTISTS=[
 {re:/ivete|veveta|clareou/i,nome:"Ivete Sangalo",autores:["Ivete Sangalo","Banda Eva"],extra:[]},
 {re:/daniela|p[oô]r do som|\bdani\b/i,nome:"Daniela Mercury",autores:["Daniela Mercury"],extra:[]},
@@ -394,11 +399,11 @@ let selDay=null,perOverride=null,readOnly=true;
 const perNow=()=>{const hr=new Date().getHours();return hr>=5&&hr<12?"manha":hr<17?"tarde":hr<19?"por":"noite"};
 const curPer=()=>perOverride||perNow();
 const PERLAB={manha:"☀️ Manhã em Salvador",tarde:"🔥 Tarde de sol",por:"🌅 Pôr do sol no Farol",noite:"🌙 Noite de verão"};
-function especial(){const t=onDay(TODAY);if(t.some(e=>/lavagem do bonfim/i.test(e.nome)))return"bonfim";if(t.some(e=>/carnaval/i.test(e.nome)))return"carnaval";if(t.some(e=>/iemanj/i.test(e.nome)))return"iemanja";if(t.some(e=>/ivete|clareou/i.test((e.nome||"")+" "+(e.atracoes||""))))return"ivete";return""}
+function especial(){const t=onDay(TODAY);if(t.some(e=>/santa b[aá]rbara/i.test(e.nome)))return"barbara";if(t.some(e=>/lavagem do bonfim/i.test(e.nome)))return"bonfim";if(t.some(e=>/carnaval/i.test(e.nome)))return"carnaval";if(t.some(e=>/iemanj/i.test(e.nome)))return"iemanja";if(t.some(e=>/ivete|clareou/i.test((e.nome||"")+" "+(e.atracoes||""))))return"ivete";return""}
 function applyTheme(){
   const p=curPer(),esp=especial(),r=document.documentElement;
   r.dataset.per=p;if(esp)r.dataset.esp=esp;else delete r.dataset.esp;
-  $("#kick").textContent=esp==="bonfim"?"🙏 Quem tem fé vai a pé":esp==="carnaval"?"🎉 É Carnaval em Salvador!":esp==="iemanja"?"🌊 Dia de Iemanjá · Odoyá!":esp==="ivete"?"✨ Dia de Ivete":PERLAB[p];
+  $("#kick").textContent=esp==="bonfim"?"🙏 Quem tem fé vai a pé":esp==="barbara"?"⚡ Dia de Santa Bárbara · Eparrei, Oyá!":esp==="carnaval"?"🎉 É Carnaval em Salvador!":esp==="iemanja"?"🌊 Dia de Iemanjá · Odoyá!":esp==="ivete"?"✨ Dia de Ivete":PERLAB[p];
   document.querySelectorAll("#peri button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.per===(perOverride||"auto"))));
 }
 function pickSongs(){
@@ -407,6 +412,7 @@ function pickSongs(){
   const base=SONGS[per[0]];let seed=0;for(const c of TODAY)seed=(seed*31+c.charCodeAt(0))%9973;
   songPool=base.slice(seed%base.length).concat(base.slice(0,seed%base.length));songWhy=per[1];songIdx=0;
   const today=onDay(TODAY);
+  if(today.some(e=>/santa b[aá]rbara/i.test(e.nome))){songPool=IANSA.concat(songPool);songWhy="Dia de Santa Bárbara · Iansã";return}
   const txt=today.map(e=>(e.nome||"")+" "+(e.atracoes||"")).join(" | ");
   const art=today.length?ARTISTS.find(a=>a.re.test(txt)):null;
   if(art){const mine=artistSongs(art);let sd=seed%mine.length;const rot=mine.slice(sd).concat(mine.slice(0,sd));songPool=rot.concat(songPool.filter(x=>!rot.some(y=>y[0]===x[0])));songWhy="Dia de show: "+art.nome;return}
@@ -695,7 +701,8 @@ render();applyTheme();pickSongs();renderSong();
 setInterval(()=>{if(perOverride)return;const p=perNow();if(document.documentElement.dataset.per!==p){applyTheme();pickSongs();renderSong()}},60000);
 {const c=$("#confete"),W=1000,H=400;c.setAttribute("viewBox",`0 0 ${W} ${H}`);const cols=["#ffd400","#ff7a00","#ffffff","#00e0c6","#a63dff","#1ed760"];let r=7,g="";const rnd=()=>{r=(r*9301+49297)%233280;return r/233280};
 for(let i=0;i<(especial()==="carnaval"?110:46);i++){const x=rnd()*W,y=rnd()*H*.9,cl=cols[i%cols.length],a=Math.round(rnd()*180);g+=i%3?`<rect x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="10" height="5" rx="1.5" fill="${cl}" opacity=".8" transform="rotate(${a} ${x.toFixed(0)} ${y.toFixed(0)})"/>`:`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="4" fill="${cl}" opacity=".75"/>`}
-if(especial()==="bonfim"){const fc=["#ffd400","#1d5fd1","#e0362c","#1b9a5a","#ff2e7e","#a63dff","#ff7a00","#ffffff"];g="";for(let i=0;i<14;i++){const x=30+i*70+rnd()*20;g+=`<path d="M${x.toFixed(0)} -10 C${(x+30).toFixed(0)} 80 ${(x-30).toFixed(0)} 160 ${(x+15).toFixed(0)} 250" fill="none" stroke="${fc[i%fc.length]}" stroke-width="7" stroke-linecap="round" opacity=".85"/>`}}
+if(especial()==="barbara"){g="";const BW=Math.max(300,Math.round(H*(c.clientWidth||1000)/(c.clientHeight||400)));c.setAttribute("viewBox",`0 0 ${BW} ${H}`);c.setAttribute("preserveAspectRatio","xMidYMid meet");const sy=[["raio",.06,.05],["eruexim",.93,.42],["espada",.95,.12],["vento",.62,.03],["raio",.97,.7],["espada",.04,.55],["eruexim",.05,.85],["vento",.55,.97],["raio",.75,.6]].map(([k,fx,fy])=>[k,Math.round(fx*BW),Math.round(fy*H)]);const D={raio:(x,y)=>`<path d="M${x+8} ${y-34} L${x-12} ${y+4} L${x+2} ${y+4} L${x-8} ${y+34} L${x+16} ${y-6} L${x+2} ${y-6} Z" fill="#ffd400" stroke="#5c000c" stroke-width="2.5" stroke-linejoin="round"/>`,espada:(x,y)=>`<g transform="rotate(-30 ${x} ${y})"><path d="M${x} ${y-44} L${x+6} ${y-34} L${x+6} ${y+18} L${x-6} ${y+18} L${x-6} ${y-34} Z" fill="#fff" stroke="#5c000c" stroke-width="2"/><rect x="${x-18}" y="${y+18}" width="36" height="7" rx="3" fill="#ffb000" stroke="#5c000c" stroke-width="2"/><rect x="${x-4}" y="${y+25}" width="8" height="18" rx="3" fill="#ffd400" stroke="#5c000c" stroke-width="2"/></g>`,eruexim:(x,y)=>`<g transform="rotate(20 ${x} ${y})" stroke-linecap="round"><rect x="${x-5}" y="${y+6}" width="10" height="30" rx="4" fill="#ffd400" stroke="#5c000c" stroke-width="2"/>${[-16,-9,-3,3,9,16].map(d=>`<path d="M${x} ${y+8} C${x+d*.6} ${y-10} ${x+d} ${y-22} ${x+d*1.3} ${y-42}" fill="none" stroke="#fff" stroke-width="3" opacity=".9"/>`).join("")}</g>`,vento:(x,y)=>`<path d="M${x-50} ${y} C${x-10} ${y-20} ${x+30} ${y+18} ${x+50} ${y-6} M${x-40} ${y+18} C${x} ${y+4} ${x+20} ${y+26} ${x+44} ${y+14}" fill="none" stroke="#ffd400" stroke-width="5" stroke-linecap="round" opacity=".8"/>`};for(const[k,x,y]of sy)g+=`<g opacity=".85">${D[k](x,y)}</g>`;for(let i=0;i<30;i++){const x=rnd()*BW,y=rnd()*H*.95;g+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(2+rnd()*3).toFixed(1)}" fill="${i%2?"#ffd400":"#ffffff"}" opacity=".6"/>`}}
+else if(especial()==="bonfim"){const fc=["#ffd400","#1d5fd1","#e0362c","#1b9a5a","#ff2e7e","#a63dff","#ff7a00","#ffffff"];g="";for(let i=0;i<14;i++){const x=30+i*70+rnd()*20;g+=`<path d="M${x.toFixed(0)} -10 C${(x+30).toFixed(0)} 80 ${(x-30).toFixed(0)} 160 ${(x+15).toFixed(0)} 250" fill="none" stroke="${fc[i%fc.length]}" stroke-width="7" stroke-linecap="round" opacity=".85"/>`}}
 else g+=`<path d="M-10 60 C80 10 140 120 230 60 S380 20 440 80" fill="none" stroke="#ffd400" stroke-width="5" stroke-linecap="round" opacity=".7"/><path d="M560 380 C620 300 700 360 760 300" fill="none" stroke="#a63dff" stroke-width="5" stroke-linecap="round" opacity=".5"/><path d="M380 20 C420 70 470 30 520 70" fill="none" stroke="#00a9c4" stroke-width="5" stroke-linecap="round" opacity=".6"/>`;c.innerHTML=g}
 (async()=>{
   return;
