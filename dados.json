@@ -84,6 +84,33 @@
    "id": "dunadoons"
   },
   {
+   "cat": "lil",
+   "data": "2026-12-04",
+   "inicio": "17:00",
+   "local": "Parque Costa Azul (Stiep)",
+   "nome": "Feira no Stiep com Mami Poderosa ♡",
+   "obs": "Depois de Santa Bárbara. 17ª Feira Baiana da Agricultura Familiar, entrada gratuita, aberta até 22h",
+   "quem": "Mami Poderosa",
+   "status": "confirmado",
+   "id": "feiramami"
+  },
+  {
+   "cat": "azul",
+   "data": "2027-01-23",
+   "nome": "Bye, bye férias",
+   "obs": "Fim das férias",
+   "status": "confirmado",
+   "id": "feriasfim"
+  },
+  {
+   "cat": "azul",
+   "data": "2026-12-21",
+   "nome": "Oi, oi, férias!",
+   "obs": "Início das férias",
+   "status": "confirmado",
+   "id": "feriasinicio"
+  },
+  {
    "cat": "verm",
    "data": "2027-01-30",
    "inicio": "14:00",
@@ -145,6 +172,13 @@
   },
   {
    "cat": "lil",
+   "data": "2026-12-03",
+   "nome": "Niver de Cle!",
+   "status": "confirmado",
+   "id": "nivercle"
+  },
+  {
+   "cat": "lil",
    "data": "2026-12-20",
    "inicio": "11:00",
    "local": "Casa de Ganem",
@@ -188,6 +222,13 @@
   },
   {
    "cat": "lil",
+   "data": "2026-12-01",
+   "nome": "Resenha (folga)",
+   "status": "confirmado",
+   "id": "resenha0212"
+  },
+  {
+   "cat": "lil",
    "data": "2026-12-03",
    "inicio": "15:00",
    "nome": "Reunião Geral",
@@ -205,11 +246,11 @@
   {
    "cat": "azul",
    "data": "2026-12-04",
+   "inicio": "11:30",
    "local": "Centro Histórico",
    "nome": "Festa de Santa Bárbara",
    "status": "confirmado",
-   "id": "santabarbara",
-   "inicio": "11:30"
+   "id": "santabarbara"
   },
   {
    "atracoes": "Carlinhos Brown; convidados ainda não divulgados",
@@ -259,50 +300,23 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
-  },
-  {
-   "id": "resenha0212",
-   "cat": "lil",
-   "data": "2026-12-01",
-   "nome": "Resenha (folga)",
-   "status": "confirmado"
-  },
-  {
-   "id": "nivercle",
-   "cat": "lil",
-   "data": "2026-12-03",
-   "nome": "Niver de Cle!",
-   "status": "confirmado"
-  },
-  {
-   "id": "feiramami",
-   "cat": "lil",
-   "data": "2026-12-04",
-   "nome": "Feira no Stiep com Mami Poderosa ♡",
-   "quem": "Mami Poderosa",
-   "status": "confirmado",
-   "inicio": "17:00",
-   "local": "Parque Costa Azul (Stiep)",
-   "obs": "Depois de Santa Bárbara. 17ª Feira Baiana da Agricultura Familiar, entrada gratuita, aberta até 22h"
-  },
-  {
-   "id": "feriasinicio",
-   "cat": "azul",
-   "data": "2026-12-21",
-   "nome": "Oi, oi, férias!",
-   "obs": "Início das férias",
-   "status": "confirmado"
-  },
-  {
-   "id": "feriasfim",
-   "cat": "azul",
-   "data": "2027-01-23",
-   "nome": "Bye, bye férias",
-   "obs": "Fim das férias",
-   "status": "confirmado"
   }
  ],
  "sugestoes": [
+  {
+   "adicionadoEm": "2026-12-04",
+   "atracoes": "Alice Caymmi, em tributo a Nana Caymmi",
+   "data": "2026-12-04",
+   "dataFim": "2026-12-06",
+   "fonte": "https://aratuon.com.br/entretenimento/festa-de-santa-barbara-e-muito-mais-saiba-o-que-fazer-em-salvador-neste-fim-de-semana/",
+   "local": "CAIXA Cultural Salvador, Rua Carlos Gomes, Centro",
+   "nome": "Alice Caymmi – \"Para Minha Tia Nana\"",
+   "obs": "Ingressos pelo Sympla",
+   "quando": "Sex 20h; sáb 17h e 20h; dom 19h",
+   "tipo": "musica",
+   "valor": "A partir de R$ 15",
+   "id": "alice-caymmi-nana"
+  },
   {
    "adicionadoEm": "2026-11-30",
    "atracoes": "Olodum",
@@ -384,6 +398,28 @@
    "id": "c7"
   },
   {
+   "adicionadoEm": "2026-12-04",
+   "atracoes": "Rachel Reis",
+   "data": "2027-01-09",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "inicio": "17:00",
+   "local": "Porto Salvador, Comércio",
+   "nome": "Canto da Sereiona",
+   "tipo": "musica",
+   "id": "canto-da-sereiona"
+  },
+  {
+   "adicionadoEm": "2026-12-04",
+   "data": "2026-12-08",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "local": "Basílica de N. Sra. da Conceição da Praia, Comércio",
+   "nome": "Festa de Nossa Senhora da Conceição da Praia",
+   "obs": "Festa popular ao longo do dia",
+   "tipo": "arlivre",
+   "valor": "Aberto ao público",
+   "id": "conceicao-da-praia"
+  },
+  {
    "adicionadoEm": "2026-11-30",
    "atracoes": "Alex Maxx, Patrulha do Samba e Lu Costa",
    "data": "2026-12-18",
@@ -395,6 +431,56 @@
    "tipo": "arlivre",
    "valor": "Gratuito",
    "id": "ensaio-raizes"
+  },
+  {
+   "adicionadoEm": "2026-12-04",
+   "atracoes": "Tatau",
+   "data": "2026-12-18",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "inicio": "20:00",
+   "local": "Casa Rosa, Rio Vermelho",
+   "nome": "Ensaio de Tatau",
+   "tipo": "ensaio",
+   "id": "ensaio-tatau"
+  },
+  {
+   "adicionadoEm": "2026-12-04",
+   "data": "2026-12-02",
+   "dataFim": "2026-12-06",
+   "fonte": "https://www.correiodamanha.com.br/cultura/2026/11/338809-feira-baiana-tera-musica-em-tres-palcos.html",
+   "local": "Parque Costa Azul (Stiep/Costa Azul)",
+   "nome": "17ª Feira Baiana da Agricultura Familiar e Economia Solidária",
+   "obs": "Produtos da agricultura familiar de toda a Bahia, praças gastronômicas, artesanato e música ao vivo em três palcos",
+   "quando": "02 a 06/12 · dias 3 e 4: 12h–22h · dias 5 e 6: 10h–22h",
+   "tipo": "feira",
+   "valor": "Gratuito",
+   "id": "feira-agricultura-familiar-2026"
+  },
+  {
+   "adicionadoEm": "2026-12-04",
+   "atracoes": "Ana Mametto, Marcia Castro, Larissa Luz, Mãe Tai Macedo e Prettin D'Kingo; abertura com Yayá Muxima",
+   "data": "2026-12-04",
+   "fonte": "https://aratuon.com.br/entretenimento/festa-de-santa-barbara-e-muito-mais-saiba-o-que-fazer-em-salvador-neste-fim-de-semana/",
+   "inicio": "17:00",
+   "local": "Casa Rosa, Rio Vermelho",
+   "nome": "Festa de Iansã na Casa Rosa",
+   "obs": "Das 17h às 22h; ingressos pelo Sympla",
+   "tipo": "musica",
+   "id": "festa-iansa-casa-rosa"
+  },
+  {
+   "adicionadoEm": "2026-12-04",
+   "atracoes": "Feira com mais de 20 artistas, discotecagem de vinil, acarajé, tarot e roda de bordado",
+   "data": "2026-12-12",
+   "dataFim": "2026-12-13",
+   "fonte": "https://atarde.com.br/cultura/festival-gratuito-reune-arte-musica-e-criatividade-em-salvador-1411312",
+   "inicio": "15:00",
+   "local": "Ativa Atelier Livre, Rua Tupinambás, 423, Rio Vermelho",
+   "nome": "Festiva – Feira de Arte e Afins (8ª edição)",
+   "obs": "Das 15h às 21h nos dois dias",
+   "tipo": "passeio",
+   "valor": "Gratuito",
+   "id": "festiva-feira-arte"
   },
   {
    "adicionadoEm": "2026-11-30",
@@ -432,6 +518,31 @@
    "id": "jau-40-concha"
   },
   {
+   "adicionadoEm": "2026-12-04",
+   "atracoes": "Liniker",
+   "data": "2026-12-18",
+   "fonte": "https://www.salvadordabahia.com/eventos/liniker-apresenta-bye-bye-caju-turne-de-despedida/",
+   "inicio": "20:00",
+   "link": "https://www.eventim.com.br/event/liniker-bye-bye-caju-casa-de-apostas-arena-fonte-nova-21117361/",
+   "local": "Casa de Apostas Arena Fonte Nova, Nazaré",
+   "nome": "Liniker – \"Bye Bye Caju\" (turnê de despedida)",
+   "tipo": "musica",
+   "id": "liniker-bye-bye-caju"
+  },
+  {
+   "adicionadoEm": "2026-12-04",
+   "atracoes": "Luiz Caldas",
+   "data": "2027-01-17",
+   "fonte": "https://www.salvadordabahia.com/eventos/luiz-caldas-apresenta-magia/",
+   "inicio": "16:00",
+   "link": "https://vendas.ticketmaker.com.br/evento/luiz-caldas-magia/29746-177",
+   "local": "MAM Bahia, Comércio",
+   "nome": "Luiz Caldas – \"Magia\"",
+   "obs": "Axé das antigas; mesmo dia do ensaio da Timbalada",
+   "tipo": "axe",
+   "id": "luiz-caldas-magia"
+  },
+  {
    "adicionadoEm": "2026-11-30",
    "atracoes": "Márcia Freire",
    "data": "2026-12-13",
@@ -452,6 +563,27 @@
    "nome": "Maria Rita – Redescobrir Vol. 2",
    "tipo": "samba",
    "id": "maria-rita-concha"
+  },
+  {
+   "adicionadoEm": "2026-12-04",
+   "data": "2027-01-23",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "local": "Rio Vermelho",
+   "nome": "Desfile dos Palhaços do Rio Vermelho 2027",
+   "tipo": "arlivre",
+   "id": "palhacos-rio-vermelho"
+  },
+  {
+   "adicionadoEm": "2026-12-04",
+   "atracoes": "Jau, com Nando Reis",
+   "data": "2027-01-09",
+   "fonte": "https://www.salvadordabahia.com/eventos/por-do-jau-jau-e-nando-reis/",
+   "inicio": "15:00",
+   "link": "https://vendas.ticketmaker.com.br/evento/por-do-jau-verao-salvador/29771-239",
+   "local": "Shopping da Bahia, Caminho das Árvores",
+   "nome": "Pôr do Jau com Nando Reis",
+   "tipo": "axe",
+   "id": "por-do-jau-nando-reis"
   },
   {
    "adicionadoEm": "2026-11-30",
@@ -504,6 +636,30 @@
    "id": "som-de-jorge"
   },
   {
+   "adicionadoEm": "2026-12-04",
+   "atracoes": "Timbalada, com Denny Denan e Buja Ferreira",
+   "data": "2027-01-03",
+   "fonte": "https://atarde.com.br/verao/ensaios-de-verao-em-salvador-veja-datas-e-atracoes-confirmadas-1408585",
+   "inicio": "16:00",
+   "local": "Candyall Guetho Square, Candeal",
+   "nome": "Ensaio da Timbalada",
+   "obs": "Mesmo dia do show de Dani na Virada",
+   "tipo": "ensaio",
+   "id": "timbalada-0301"
+  },
+  {
+   "adicionadoEm": "2026-12-04",
+   "atracoes": "Samba Trator, Orisun e Omo Obá",
+   "data": "2026-12-11",
+   "fonte": "https://www.salvadordabahia.com/eventos/viva-o-samba-samba-trator-orisun-e-omo-oba/",
+   "inicio": "19:00",
+   "local": "Praça das Artes Mestre Neguinho do Samba, Pelourinho",
+   "nome": "Viva o Samba",
+   "tipo": "samba",
+   "valor": "Gratuito",
+   "id": "viva-o-samba"
+  },
+  {
    "adicionadoEm": "2026-11-30",
    "atracoes": "Xande de Pilares e Jau",
    "data": "2027-01-23",
@@ -514,19 +670,6 @@
    "nome": "Xande & Jau",
    "tipo": "samba",
    "id": "xande-jau"
-  },
-  {
-   "id": "feira-agricultura-familiar-2026",
-   "adicionadoEm": "2026-12-04",
-   "data": "2026-12-02",
-   "dataFim": "2026-12-06",
-   "nome": "17ª Feira Baiana da Agricultura Familiar e Economia Solidária",
-   "local": "Parque Costa Azul (Stiep/Costa Azul)",
-   "quando": "02 a 06/12 · dias 3 e 4: 12h–22h · dias 5 e 6: 10h–22h",
-   "valor": "Gratuito",
-   "obs": "Produtos da agricultura familiar de toda a Bahia, praças gastronômicas, artesanato e música ao vivo em três palcos",
-   "fonte": "https://www.correiodamanha.com.br/cultura/2026/11/338809-feira-baiana-tera-musica-em-tres-palcos.html",
-   "tipo": "feira"
   }
  ],
  "news": [
@@ -840,6 +983,19 @@
    "id": "n-dida-copa-feminina"
   },
   {
+   "data": "2026-12-03",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86445-emicida-traz-turne-em-homenagem-a-racionais-mcs-para-salvador-em-maio-de-2027-saiba-mais",
+   "ordem": 4,
+   "resumo": "O show, de quase três horas, será em 15 de maio de 2027 na Arena A Tarde; as vendas são pela Bilheteria Digital.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Emicida traz tributo aos Racionais para Salvador em maio",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-04",
+   "id": "n-emicida-racionais-salvador"
+  },
+  {
    "data": "2026-11-06",
    "fonte": "https://atarde.com.br/verao/ensaios-de-verao-em-salvador-veja-datas-e-atracoes-confirmadas-1408585",
    "ordem": 11,
@@ -878,6 +1034,20 @@
    "veiculo": "A Tarde",
    "vistoEm": "2026-11-29",
    "id": "n-frenesi-tatau"
+  },
+  {
+   "data": "2026-12-03",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/03/carnaval-de-salvador-e-eleito-melhor-festa-do-ano-por-usuarios-de-aplicativo-de-relacionamento-lgbtqia/",
+   "ordem": 3,
+   "resumo": "Na retrospectiva anual do app, usuários brasileiros elegeram a folia soteropolitana a festa do ano; o bloco Coruja, de Ivete, também apareceu em outra categoria.",
+   "tags": [
+    "carnaval",
+    "ivete"
+   ],
+   "titulo": "Carnaval de Salvador é eleito a melhor festa do ano no Grindr",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-04",
+   "id": "n-grindr-carnaval-ssa"
   },
   {
    "data": "2026-12-03",
@@ -1020,6 +1190,19 @@
    "id": "n-mangueira-santa-barbara"
   },
   {
+   "data": "2026-12-03",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/03/morro-de-sao-paulo-tera-festival-com-shows-gratuitos-de-vanessa-da-mata-tomate-e-marcia-freire/",
+   "ordem": 2,
+   "resumo": "A 10ª edição tem shows gratuitos na Segunda Praia de 4 a 6 de dezembro; Vanessa da Mata abre a sexta, e Márcia Freire e Tomate tocam no sábado (5).",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Márcia Freire e Tomate no Festival de Primavera de Morro de São Paulo",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-04",
+   "id": "n-marcia-freire-morro"
+  },
+  {
    "data": "2026-11-29",
    "fonte": "https://aloalobahia.com/noticias/2026/11/29/margareth-menezes-canta-ao-lado-de-lazzo-matumbi-durante-show-na-concha-acustica/",
    "ordem": 1,
@@ -1033,6 +1216,32 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-11-30",
    "id": "n-margareth-lazzo-concha"
+  },
+  {
+   "data": "2026-12-04",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/04/aos-8-anos-filha-de-ivete-sangalo-canta-hit-de-rihanna-em-espetaculo-musical-em-salvador-veja-video/",
+   "ordem": 5,
+   "resumo": "Marina, de 8 anos, cantou um sucesso da Rihanna em inglês num espetáculo de teatro musical na quinta (3), com Ivete e o irmão Marcelo na plateia.",
+   "tags": [
+    "ivete"
+   ],
+   "titulo": "Filha de Ivete brilha em musical escolar no Shopping Barra",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-04",
+   "id": "n-marina-filha-ivete-musical"
+  },
+  {
+   "data": "2026-12-03",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/03/museu-distribuira-400-acarajes-gratuitamente-em-celebracao-a-santa-barbara-e-iansa-em-salvador/",
+   "ordem": 1,
+   "resumo": "Nesta sexta (4), a partir das 10h, baianas da ABAM servem os acarajés na área externa do museu, na Rua das Vassouras, enquanto durar o estoque.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "MUNCAB distribui 400 acarajés grátis para Santa Bárbara e Iansã",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-04",
+   "id": "n-muncab-acaraje-santa-barbara"
   },
   {
    "data": "2026-12-01",
@@ -1262,18 +1471,18 @@
    "id": "n-virada-um-mes"
   },
   {
-   "id": "post-feira-agricultura-familiar",
-   "titulo": "Vem pra feira: 17ª Feira Baiana da Agricultura Familiar no Costa Azul",
-   "resumo": "Até domingo (6), o Parque Costa Azul, colado no Stiep, vira um pedaço do interior da Bahia: artesanato dos 27 territórios, queijos artesanais, chocolates de cacau baiano, cafés especiais e uma praça de alimentação para todos os gostos, da moqueca de ostra e da maniçoba ao bode e ao hambúrguer vegano de jaca. Tem ainda chopes de caju, cajá e umbu, cachaças premiadas e música em três palcos. Entrada gratuita; sexta das 12h às 22h, sábado e domingo das 10h às 22h. Hoje eu vou com Mami Poderosa depois de Santa Bárbara!",
-   "veiculo": "RafaNews",
    "data": "2026-12-04",
    "fonte": "https://www.correio24horas.com.br/salvador/de-buchada-a-hamburguer-vegano-de-jaca-feira-em-salvador-tera-sabores-de-toda-a-bahia-1126",
+   "img": "cards/feira-agricultura-familiar.jpg",
+   "ordem": 0,
+   "resumo": "Até domingo (6), o Parque Costa Azul, colado no Stiep, vira um pedaço do interior da Bahia: artesanato dos 27 territórios, queijos artesanais, chocolates de cacau baiano, cafés especiais e uma praça de alimentação para todos os gostos, da moqueca de ostra e da maniçoba ao bode e ao hambúrguer vegano de jaca. Tem ainda chopes de caju, cajá e umbu, cachaças premiadas e música em três palcos. Entrada gratuita; sexta das 12h às 22h, sábado e domingo das 10h às 22h. Hoje eu vou com Mami Poderosa depois de Santa Bárbara!",
    "tags": [
     "cultura"
    ],
-   "img": "cards/feira-agricultura-familiar.jpg",
-   "ordem": 0
+   "titulo": "Vem pra feira: 17ª Feira Baiana da Agricultura Familiar no Costa Azul",
+   "veiculo": "RafaNews",
+   "id": "post-feira-agricultura-familiar"
   }
  ],
- "atualizado": "2026-12-04 00:22"
+ "atualizado": "2026-12-04 10:22"
 }
