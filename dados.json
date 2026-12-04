@@ -208,7 +208,8 @@
    "local": "Centro Histórico",
    "nome": "Festa de Santa Bárbara",
    "status": "confirmado",
-   "id": "santabarbara"
+   "id": "santabarbara",
+   "inicio": "11:30"
   },
   {
    "atracoes": "Carlinhos Brown; convidados ainda não divulgados",
@@ -277,9 +278,12 @@
    "id": "feiramami",
    "cat": "lil",
    "data": "2026-12-04",
-   "nome": "Feira com Mami ♡",
-   "quem": "Mami",
-   "status": "confirmado"
+   "nome": "Feira no Stiep com Mami Poderosa ♡",
+   "quem": "Mami Poderosa",
+   "status": "confirmado",
+   "inicio": "17:00",
+   "local": "Parque Costa Azul (Stiep)",
+   "obs": "Depois de Santa Bárbara. 17ª Feira Baiana da Agricultura Familiar, entrada gratuita, aberta até 22h"
   },
   {
    "id": "feriasinicio",
@@ -510,6 +514,19 @@
    "nome": "Xande & Jau",
    "tipo": "samba",
    "id": "xande-jau"
+  },
+  {
+   "id": "feira-agricultura-familiar-2026",
+   "adicionadoEm": "2026-12-04",
+   "data": "2026-12-02",
+   "dataFim": "2026-12-06",
+   "nome": "17ª Feira Baiana da Agricultura Familiar e Economia Solidária",
+   "local": "Parque Costa Azul (Stiep/Costa Azul)",
+   "quando": "02 a 06/12 · dias 3 e 4: 12h–22h · dias 5 e 6: 10h–22h",
+   "valor": "Gratuito",
+   "obs": "Produtos da agricultura familiar de toda a Bahia, praças gastronômicas, artesanato e música ao vivo em três palcos",
+   "fonte": "https://www.correiodamanha.com.br/cultura/2026/11/338809-feira-baiana-tera-musica-em-tres-palcos.html",
+   "tipo": "feira"
   }
  ],
  "news": [
@@ -1245,5 +1262,5 @@
    "id": "n-virada-um-mes"
   }
  ],
- "atualizado": "2026-12-03 22:35"
+ "atualizado": "2026-12-04 00:06"
 }
