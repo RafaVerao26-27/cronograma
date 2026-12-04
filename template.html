@@ -187,6 +187,7 @@ section:nth-of-type(1) h2{--h:var(--orange)}section:nth-of-type(2) h2{--h:var(--
 .links a{background:var(--sea);color:#fff;text-decoration:none;font-weight:800;padding:10px 14px;border-radius:12px;font-size:14px}
 .links a:nth-child(2){background:var(--orange)}.links a:nth-child(3){background:var(--pink)}.links a:nth-child(4){background:var(--deep)}.links a:nth-child(5){background:var(--lil)}
 .nw{display:grid;gap:12px}
+.nc .ncimg{display:block;width:100%;max-width:520px;height:auto;border-radius:14px;margin:0 auto 10px}
 .nc{background:var(--card);border-radius:16px;padding:14px;border-left:6px solid var(--sea)}
 .nc h3{font-size:18px;font-weight:800;margin:6px 0}
 .nc p{margin:6px 0;font-size:15px}
@@ -433,7 +434,7 @@ function newsList(){
     .filter(n=>!q||fold([n.titulo,n.resumo,n.veiculo,(n.tags||[]).map(t=>NTAGS[t]||t).join(" ")].join(" ")).includes(q))
     .sort((a,b)=>nDate(b).localeCompare(nDate(a))||(a.ordem||99)-(b.ordem||99));
   if(!list.length)return `<div class="empty">Nenhuma notícia encontrada${q?" para “"+esc(nQ.trim())+"”":""}.</div>`;
-  return `<div class="nw">${list.map(n=>{const src=safeUrl(n.fonte),dt=n.data?String(n.data):"";return `<article class="nc"><div class="tags">${(n.tags||[]).map(t=>`<span class="tag">${esc(NTAGS[t]||t)}</span>`).join("")}</div><h3>${esc(n.titulo)}</h3>${n.resumo?`<p>${esc(n.resumo)}</p>`:""}<div class="src">${esc(n.veiculo||"")}${dt?" · "+esc(ddmm(dt))+"/"+esc(dt.slice(0,4)):""}${src?` · <a href="${esc(src)}" target="_blank" rel="noopener">Ler matéria ↗</a>`:""}</div></article>`}).join("")}</div>`;
+  return `<div class="nw">${list.map(n=>{const src=safeUrl(n.fonte),dt=n.data?String(n.data):"";return `<article class="nc">${n.img&&/^cards\/[\w.-]+$/.test(n.img)?`<img class="ncimg" src="${esc(n.img)}" alt="${esc(n.titulo)}" loading="lazy">`:""}<div class="tags">${(n.tags||[]).map(t=>`<span class="tag">${esc(NTAGS[t]||t)}</span>`).join("")}</div><h3>${esc(n.titulo)}</h3>${n.resumo?`<p>${esc(n.resumo)}</p>`:""}<div class="src">${esc(n.veiculo||"")}${dt?" · "+esc(ddmm(dt))+"/"+esc(dt.slice(0,4)):""}${src?` · <a href="${esc(src)}" target="_blank" rel="noopener">Ler matéria ↗</a>`:""}</div></article>`}).join("")}</div>`;
 }
 function renderNews(){
   const used=new Set(news.flatMap(n=>n.tags||[]));

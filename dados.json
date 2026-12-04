@@ -1260,7 +1260,20 @@
    "veiculo": "Notícias Cajazeiras",
    "vistoEm": "2026-11-30",
    "id": "n-virada-um-mes"
+  },
+  {
+   "id": "post-feira-agricultura-familiar",
+   "titulo": "Vem pra feira: 17ª Feira Baiana da Agricultura Familiar no Costa Azul",
+   "resumo": "Até domingo (6), o Parque Costa Azul, colado no Stiep, vira um pedaço do interior da Bahia: artesanato dos 27 territórios, queijos artesanais, chocolates de cacau baiano, cafés especiais e uma praça de alimentação para todos os gostos, da moqueca de ostra e da maniçoba ao bode e ao hambúrguer vegano de jaca. Tem ainda chopes de caju, cajá e umbu, cachaças premiadas e música em três palcos. Entrada gratuita; sexta das 12h às 22h, sábado e domingo das 10h às 22h. Hoje eu vou com Mami Poderosa depois de Santa Bárbara!",
+   "veiculo": "RafaNews",
+   "data": "2026-12-04",
+   "fonte": "https://www.correio24horas.com.br/salvador/de-buchada-a-hamburguer-vegano-de-jaca-feira-em-salvador-tera-sabores-de-toda-a-bahia-1126",
+   "tags": [
+    "cultura"
+   ],
+   "img": "cards/feira-agricultura-familiar.jpg",
+   "ordem": 0
   }
  ],
- "atualizado": "2026-12-04 00:06"
+ "atualizado": "2026-12-04 00:22"
 }
