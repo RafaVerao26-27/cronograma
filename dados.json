@@ -916,6 +916,19 @@
    "id": "n-chitaozinho-despedida-fonte-nova"
   },
   {
+   "data": "2026-12-04",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/04/circuito-gratuito-com-visitas-guiadas-celebra-legado-de-lina-bo-bardi-neste-sabado-no-centro-historico-de-salvador/",
+   "ordem": 4,
+   "resumo": "A 10ª edição percorre Barroquinha, Teatro Gregório de Mattos, Ladeira da Misericórdia, Coaty e Casa do Benin em duas sessões (9h e 14h), com inscrição pelo Instagram do Pivô.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Circuito Lina faz caminhada grátis pelo legado de Lina Bo Bardi hoje",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-circuito-lina-2026"
+  },
+  {
    "data": "2026-11-11",
    "fonte": "https://atarde.com.br/carnaval/claudia-leitte-anuncia-novo-album-com-homenagem-especial-a-netinho-1409137",
    "ordem": 8,
@@ -959,6 +972,19 @@
    "id": "n-claudia-reimaginario"
   },
   {
+   "data": "2026-12-05",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/05/festa-da-padroeira-da-bahia-tera-missas-e-tradicional-procissao-pelas-ruas-de-salvador-confira-programacao/",
+   "ordem": 2,
+   "resumo": "O novenário segue até segunda (7), às 18h; na terça, Dia da Padroeira da Bahia, a missa das 8h com Dom Sergio da Rocha é seguida da procissão pelas ruas do Comércio.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Conceição da Praia tem missa solene e procissão no Comércio em 8/12",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-conceicao-da-praia-2026"
+  },
+  {
    "data": "2026-11-30",
    "fonte": "https://www.correio24horas.com.br/em-alta/carla-cristina-e-anunciada-como-atracao-surpresa-do-crocodilo-no-carnaval-de-salvador-1126",
    "ordem": 1,
@@ -999,6 +1025,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-11-29",
    "id": "n-dani-mangueira"
+  },
+  {
+   "data": "2026-12-03",
+   "fonte": "https://atarde.com.br/carnaval/deusa-do-ebano-2027-inscricoes-para-concurso-encerram-neste-sabado-1411570",
+   "ordem": 3,
+   "resumo": "O concurso do Ilê Aiyê recebe candidatas de 18 a 35 anos pelo site do bloco; a primeira etapa é em 12/12 no Curuzu, e a final acontece na Noite da Beleza Negra, em 16 de janeiro.",
+   "tags": [
+    "carnaval",
+    "cultura"
+   ],
+   "titulo": "Inscrições para a Deusa do Ébano 2027 terminam neste sábado",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-05",
+   "id": "n-deusa-do-ebano-2027"
   },
   {
    "data": "2026-12-01",
@@ -1446,6 +1486,19 @@
    "id": "n-psirico-psi-gira"
   },
   {
+   "data": "2026-12-05",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/05/salvador-recebe-maior-feira-de-chocolate-do-mundo-na-proxima-semana-com-entrada-gratuita-confira-programacao/",
+   "ordem": 1,
+   "resumo": "A primeira edição completa do evento na América Latina terá aulas-show com chefs, desfile de roupas de cacau e uma escultura gigante de chocolate em homenagem a Salvador; a entrada é grátis com cadastro prévio no site do salão.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Salon du Chocolat traz feira gratuita ao Centro de Convenções de 10 a 13/12",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-salon-du-chocolat-ssa"
+  },
+  {
    "data": "2026-11-30",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1195-blog-do-marrom-o-samba-toma-conta-do-pelourinho-durante-dois-dias",
    "ordem": 3,
@@ -1588,5 +1641,5 @@
    "id": "post-feira-agricultura-familiar"
   }
  ],
- "atualizado": "2026-12-05 10:22"
+ "atualizado": "2026-12-05 16:22"
 }
