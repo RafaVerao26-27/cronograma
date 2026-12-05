@@ -674,6 +674,22 @@
  ],
  "news": [
   {
+   "data": "2026-12-04",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/04/matue-alexandre-pires-jau-e-festas-populares-confira-a-agenda-de-salvador-neste-fim-de-semana/",
+   "ordem": 3,
+   "resumo": "No domingo (6), a Timbalada ensaia no Candyall às 16h e Jau festeja 40 anos na Concha; no sábado, Alexandre Pires toca na Arena A Tarde e o Som dos Tribais acontece no Candeal.",
+   "tags": [
+    "timbalada",
+    "ensaios",
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Fim de semana tem ensaio da Timbalada, Jau na Concha e Alexandre Pires",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-agenda-fds-0412"
+  },
+  {
    "data": "2026-11-27",
    "fonte": "https://aloalobahia.com/noticias/2026/11/27/joao-gomes-mumuzinho-e-alpha-blondy-confira-os-shows-e-festas-do-fim-de-semana-em-salvador/",
    "ordem": 2,
@@ -985,20 +1001,6 @@
    "id": "n-dani-mangueira"
   },
   {
-   "data": "2026-11-04",
-   "fonte": "https://www.correio24horas.com.br/salvador/daniela-mercury-confirma-por-do-som-no-dia-1-de-janeiro-de-2027-no-farol-da-barra-1126",
-   "ordem": 5,
-   "resumo": "A 27ª edição será no Farol da Barra. No dia 3 ela volta ao Festival Virada Salvador, na Arena O Canto da Cidade, com um show de outro formato.",
-   "tags": [
-    "daniela",
-    "shows"
-   ],
-   "titulo": "Daniela confirma Pôr do Som em 1º de janeiro e show no dia 3",
-   "veiculo": "Correio",
-   "vistoEm": "2026-11-28",
-   "id": "n-dani-pordosom"
-  },
-  {
    "data": "2026-12-01",
    "fonte": "https://atarde.com.br/carnaval/tema-do-carnaval-da-banda-dida-vai-homenagear-a-copa-do-mundo-feminina-1411285",
    "ordem": 1,
@@ -1038,6 +1040,20 @@
    "veiculo": "A Tarde",
    "vistoEm": "2026-11-28",
    "id": "n-ensaios"
+  },
+  {
+   "data": "2026-12-04",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/04/depois-de-santa-barbara-confira-o-calendario-das-proximas-festas-de-largo-de-salvador/",
+   "ordem": 5,
+   "resumo": "A sequência segue com Conceição da Praia (8/12), Santa Luzia (13/12), Bom Jesus dos Navegantes (1/1), Lavagem do Bonfim (14/1), Itapuã (28/1) e Iemanjá (2/2), entre outras.",
+   "tags": [
+    "cultura",
+    "carnaval"
+   ],
+   "titulo": "Depois de Santa Bárbara, as próximas festas de largo de Salvador",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-festas-de-largo-calendario"
   },
   {
    "data": "2026-12-02",
@@ -1109,6 +1125,21 @@
    "id": "n-ivete-30"
   },
   {
+   "data": "2026-12-04",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/04/ivete-sangalo-propoe-criacao-do-circuito-de-mainha-antes-do-carnaval-de-salvador-veja-video/",
+   "ordem": 2,
+   "resumo": "A cantora propôs um dia de trio elétrico aberto ao público, durante o dia, como prévia do Carnaval, e sugeriu 10 de janeiro; a ideia ainda é uma proposta.",
+   "tags": [
+    "ivete",
+    "carnaval",
+    "shows"
+   ],
+   "titulo": "Ivete quer um “Circuito de Mainha” com trio grátis em janeiro",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-ivete-circuito-de-mainha"
+  },
+  {
    "data": "2026-11-27",
    "fonte": "https://aloalobahia.com/noticias/2026/11/27/ivete-sangalo-divulga-coreografia-de-nova-musica-para-o-carnaval-2027-veja-video/",
    "ordem": 2,
@@ -1176,6 +1207,21 @@
    "veiculo": "Francês News",
    "vistoEm": "2026-11-29",
    "id": "n-ivete-rebate-rumores"
+  },
+  {
+   "data": "2026-12-04",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/04/ivete-sangalo-apresenta-novas-musicas-para-o-carnaval-2027-em-onibus-panoramico-pelas-ruas-de-salvador-veja-video/",
+   "ordem": 1,
+   "resumo": "Num tour de teto aberto que passou pelo circuito Barra-Ondina na sexta (4), Ivete cantou três músicas novas para 2027 — “Salvador City”, “Carnaval com Você” e “Ombrinho pro Lado” — e revelou o tema “Geleia Elétrica”, inspirado na Tropicália.",
+   "tags": [
+    "ivete",
+    "lancamento",
+    "carnaval"
+   ],
+   "titulo": "Ivete apresenta “Salvador City” em ônibus pela cidade; lançamento em 11/12",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-ivete-salvador-city"
   },
   {
    "data": "2026-11-25",
@@ -1247,6 +1293,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-11-30",
    "id": "n-margareth-lazzo-concha"
+  },
+  {
+   "data": "2026-12-04",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/04/maria-rita-apresenta-novo-show-redescobrir-vol-2-em-salvador-ingressos-custam-a-partir-de-r-150/",
+   "ordem": 4,
+   "resumo": "O show é na sexta (11), às 19h, na Concha Acústica do TCA; ingressos a partir de R$ 150 (meia) pelo Sympla e na bilheteria, com opção solidária mediante 1 kg de alimento.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Maria Rita traz “Redescobrir Vol. 2” à Concha em 11/12",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-maria-rita-concha"
   },
   {
    "data": "2026-12-04",
@@ -1528,5 +1588,5 @@
    "id": "post-feira-agricultura-familiar"
   }
  ],
- "atualizado": "2026-12-04 16:22"
+ "atualizado": "2026-12-05 10:22"
 }
