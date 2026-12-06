@@ -833,6 +833,20 @@
    "id": "n-calendario-verao"
   },
   {
+   "data": "2026-12-06",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/06/salvador-prepara-medidas-para-enfrentar-calor-intenso-durante-festas-de-verao/",
+   "ordem": 3,
+   "resumo": "A Codesal planeja pontos de hidratação, microaspersores acionados conforme a temperatura, alertas meteorológicos e equipes de emergência em eventos como o Festival Virada.",
+   "tags": [
+    "cultura",
+    "shows"
+   ],
+   "titulo": "Salvador terá microaspersores e hidratação contra o calor nas festas de verão",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-06",
+   "id": "n-calor-festas-verao"
+  },
+  {
    "data": "2026-12-03",
    "fonte": "https://aloalobahia.com/noticias/2026/12/03/camarote-baiano-tera-carnaval-inspirado-em-veneza-e-seis-dias-de-atracoes-na-barra-confira-a-programacao/",
    "ordem": 2,
@@ -1053,6 +1067,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-11-29",
    "id": "n-dani-mangueira"
+  },
+  {
+   "data": "2026-12-04",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86456-daniela-mercury-recebe-titulo-de-madrinha-dos-festejos-de-santa-barbara",
+   "ordem": 2,
+   "resumo": "A Irmandade dos Homens Pretos concedeu o título à cantora, que ajudou a financiar as atividades no Mercado de Santa Bárbara e acompanhou a missa de 4/12 com a esposa.",
+   "tags": [
+    "daniela",
+    "cultura"
+   ],
+   "titulo": "Daniela Mercury é a madrinha da Festa de Santa Bárbara",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-06",
+   "id": "n-daniela-madrinha-santa-barbara"
   },
   {
    "data": "2026-12-03",
@@ -1432,6 +1460,19 @@
   },
   {
    "data": "2026-12-03",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86446-governanca-do-carnaval-de-salvador-valida-masterplan-para-a-folia-de-2027",
+   "ordem": 4,
+   "resumo": "O planejamento digital reúne mapas e levantamentos sobre mobilidade, segurança, limpeza, infraestrutura e circulação dos trios, e foi validado pelos órgãos que operam a festa.",
+   "tags": [
+    "carnaval"
+   ],
+   "titulo": "Saltur apresenta o Masterplan do Carnaval 2027",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-06",
+   "id": "n-masterplan-carnaval-2027"
+  },
+  {
+   "data": "2026-12-03",
    "fonte": "https://aloalobahia.com/noticias/2026/12/03/mercado-de-santa-barbara-ganha-tres-novos-paineis-em-homenagem-a-santa-e-a-iansa/",
    "ordem": 3,
    "resumo": "Os painéis de Bigod, Tárcio V e Prisk foram inaugurados na quinta (3), véspera do dia da santa, com roda de samba na Baixa dos Sapateiros; é a segunda edição do projeto Fé e Festa.",
@@ -1649,6 +1690,21 @@
    "id": "n-tatau-ensaio-verao"
   },
   {
+   "data": "2026-12-06",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/06/com-ingressos-esgotados-timbalada-movimenta-o-candeal-com-ensaio-de-verao-neste-domingo/",
+   "ordem": 1,
+   "resumo": "Denny Denan e Buja Ferreira comandam o ensaio deste domingo (6), às 16h, com participações especiais. A temporada festeja os 35 anos da banda e segue em 20/12, 3/1, 17/1 e 14/2.",
+   "tags": [
+    "timbalada",
+    "ensaios",
+    "shows"
+   ],
+   "titulo": "Timbalada esgota ensaio de hoje no Candyall e celebra 35 anos",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-06",
+   "id": "n-timbalada-35-anos-esgotado"
+  },
+  {
    "data": "2026-11-15",
    "fonte": "https://www.bahianoticias.com.br/bnhall/noticia/11337-timbalada-abre-temporada-de-ensaios-de-verao-com-candyall-lotado-e-participacao-de-carlinhos-brown",
    "ordem": 4,
@@ -1723,5 +1779,5 @@
    "id": "post-feira-agricultura-familiar"
   }
  ],
- "atualizado": "2026-12-06 10:23"
+ "atualizado": "2026-12-06 16:22"
 }
