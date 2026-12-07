@@ -331,6 +331,30 @@
    "id": "bencao-olodum"
   },
   {
+   "adicionadoEm": "2026-12-07",
+   "data": "2027-01-30",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "inicio": "10:00",
+   "local": "Largo de Santo Antônio Além do Carmo",
+   "nome": "Bloco De Hoje a 8",
+   "obs": "Mesmo dia do Furdunço (que é à noite)",
+   "tipo": "arlivre",
+   "id": "bloco-dhja8-2027"
+  },
+  {
+   "adicionadoEm": "2026-12-07",
+   "atracoes": "Grupo Botequim, Nelson Rufino",
+   "data": "2026-12-11",
+   "fonte": "https://www.salvadordabahia.com/eventos/grupo-botequim-convida-nelson-rufino/",
+   "inicio": "21:00",
+   "link": "https://www.sympla.com.br/evento/roda-de-samba-do-grupo-botequim-ultima-do-ano/3664291",
+   "local": "Pátio da Igreja de Santo Antônio Além do Carmo",
+   "nome": "Grupo Botequim convida Nelson Rufino",
+   "obs": "Última roda do ano do Botequim",
+   "tipo": "samba",
+   "id": "botequim-nelson-rufino"
+  },
+  {
    "adicionadoEm": "2026-11-28",
    "data": "2026-12-06",
    "fonte": "https://atarde.com.br/verao/timbalada-divulga-datas-dos-ensaios-de-verao-em-salvador-confira-1405477",
@@ -409,6 +433,19 @@
    "id": "canto-da-sereiona"
   },
   {
+   "adicionadoEm": "2026-12-07",
+   "atracoes": "Babado Novo, DJ Diego Baez, Mari Butti",
+   "data": "2026-12-07",
+   "fonte": "https://atarde.com.br/verao/alexandre-pires-jau-e-timbalada-movimentam-a-programacao-de-salvador-1411687",
+   "inicio": "19:00",
+   "local": "Pátio da Ordem Terceira, Pelourinho",
+   "nome": "Chá de Carnaval com Babado Novo",
+   "obs": "Ingressos na TicketMaker; vai até 23h59",
+   "tipo": "axe",
+   "valor": "R$ 60 (1º lote) + R$ 6",
+   "id": "cha-de-carnaval-babado"
+  },
+  {
    "adicionadoEm": "2026-12-04",
    "data": "2026-12-08",
    "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
@@ -444,6 +481,19 @@
    "id": "ensaio-tatau"
   },
   {
+   "adicionadoEm": "2026-12-07",
+   "atracoes": "Carlinhos Brown e convidados",
+   "data": "2027-02-02",
+   "fonte": "https://www.salvadordabahia.com/eventos/enxaguada-de-yemanja-2027-carlinhos-brown-e-convidados/",
+   "inicio": "16:00",
+   "link": "https://www.meubilhete.com.br/enxaguada-de-yemanja",
+   "local": "Vila Caramuru, Rio Vermelho",
+   "nome": "Enxaguada de Yemanjá",
+   "obs": "Combina com a Festa de Iemanjá",
+   "tipo": "axe",
+   "id": "enxaguada-yemanja-2027"
+  },
+  {
    "adicionadoEm": "2026-12-04",
    "data": "2026-12-02",
    "dataFim": "2026-12-06",
@@ -455,18 +505,6 @@
    "tipo": "feira",
    "valor": "Gratuito",
    "id": "feira-agricultura-familiar-2026"
-  },
-  {
-   "adicionadoEm": "2026-12-04",
-   "atracoes": "Ana Mametto, Marcia Castro, Larissa Luz, Mãe Tai Macedo e Prettin D'Kingo; abertura com Yayá Muxima",
-   "data": "2026-12-04",
-   "fonte": "https://aratuon.com.br/entretenimento/festa-de-santa-barbara-e-muito-mais-saiba-o-que-fazer-em-salvador-neste-fim-de-semana/",
-   "inicio": "17:00",
-   "local": "Casa Rosa, Rio Vermelho",
-   "nome": "Festa de Iansã na Casa Rosa",
-   "obs": "Das 17h às 22h; ingressos pelo Sympla",
-   "tipo": "musica",
-   "id": "festa-iansa-casa-rosa"
   },
   {
    "adicionadoEm": "2026-12-04",
@@ -495,6 +533,17 @@
    "id": "forro-rio-vermelho"
   },
   {
+   "adicionadoEm": "2026-12-07",
+   "data": "2027-02-03",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "local": "Barra",
+   "nome": "Habeas Copos",
+   "obs": "Festa das fanfarras na véspera do Carnaval",
+   "tipo": "arlivre",
+   "valor": "Gratuito",
+   "id": "habeas-copos-2027"
+  },
+  {
    "adicionadoEm": "2026-11-30",
    "atracoes": "Ivete Sangalo e Orquestra Sinfônica da Bahia",
    "data": "2026-12-19",
@@ -516,6 +565,17 @@
    "nome": "Jau na Concha – 40 anos de carreira",
    "tipo": "axe",
    "id": "jau-40-concha"
+  },
+  {
+   "adicionadoEm": "2026-12-07",
+   "data": "2027-01-28",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "local": "Igreja de N. Sra. da Conceição de Itapuã",
+   "nome": "Lavagem de Itapuã",
+   "obs": "Festa de largo ao longo do dia",
+   "tipo": "arlivre",
+   "valor": "Gratuito",
+   "id": "lavagem-itapua-2027"
   },
   {
    "adicionadoEm": "2026-12-04",
@@ -565,6 +625,30 @@
    "id": "maria-rita-concha"
   },
   {
+   "adicionadoEm": "2026-12-07",
+   "atracoes": "Xanddy Harmonia",
+   "data": "2027-02-01",
+   "fonte": "https://atarde.com.br/verao/ensaios-de-verao-em-salvador-veja-datas-e-atracoes-confirmadas-1408585",
+   "local": "Circuito Orlando Tapajós (Ondina–Barra)",
+   "nome": "Melhor Segunda-feira do Mundo no trio",
+   "obs": "Trio elétrico na rua",
+   "tipo": "arlivre",
+   "valor": "Gratuito",
+   "id": "melhor-segunda-trio-0102"
+  },
+  {
+   "adicionadoEm": "2026-12-07",
+   "data": "2026-12-31",
+   "dataFim": "2027-01-01",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "local": "Boa Viagem, Cidade Baixa",
+   "nome": "Festa de Bom Jesus dos Navegantes",
+   "obs": "Festa tradicional aberta ao público",
+   "tipo": "arlivre",
+   "valor": "Gratuito",
+   "id": "navegantes-boa-viagem"
+  },
+  {
    "adicionadoEm": "2026-12-04",
    "data": "2027-01-23",
    "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
@@ -584,6 +668,19 @@
    "nome": "Pôr do Jau com Nando Reis",
    "tipo": "axe",
    "id": "por-do-jau-nando-reis"
+  },
+  {
+   "adicionadoEm": "2026-12-07",
+   "atracoes": "Psirico (Márcio Victor)",
+   "data": "2026-12-18",
+   "fonte": "https://www.salvadordabahia.com/eventos/psirico-apresenta-psi-gira-ensaio-de-verao/",
+   "inicio": "19:00",
+   "link": "https://www.meubilhete.com.br/ensaio-do-psi",
+   "local": "Praça das Artes Mestre Neguinho do Samba, Pelourinho",
+   "nome": "Psi Gira – Ensaio de Verão do Psirico",
+   "obs": "Ensaio de verão do Psirico",
+   "tipo": "pagode",
+   "id": "psi-gira-1812"
   },
   {
    "adicionadoEm": "2026-11-30",
@@ -623,6 +720,31 @@
    "id": "samba-do-loro"
   },
   {
+   "adicionadoEm": "2026-12-07",
+   "atracoes": "Sambaiana",
+   "data": "2026-12-12",
+   "fonte": "https://www.salvadordabahia.com/eventos/sambaiana-celebra-7-anos/",
+   "inicio": "22:00",
+   "link": "https://bileto.sympla.com.br/event/130339/d/429613/s/2773045",
+   "local": "Pátio Viração da Casa Rosa, Rio Vermelho",
+   "nome": "Sambaiana celebra 7 anos",
+   "tipo": "samba",
+   "id": "sambaiana-7-anos"
+  },
+  {
+   "adicionadoEm": "2026-12-07",
+   "atracoes": "Shakira",
+   "data": "2027-01-06",
+   "fonte": "https://atarde.com.br/musica/ingressos-para-shakira-em-salvador-sao-liberados-confira-valores-1410773",
+   "link": "https://feverup.com/pt/salvador",
+   "local": "Arena Fonte Nova, Nazaré",
+   "nome": "Shakira – Las Mujeres Ya No Lloran",
+   "obs": "Alguns setores já esgotaram",
+   "tipo": "musica",
+   "valor": "R$ 295 (meia) a R$ 2.600",
+   "id": "shakira-fonte-nova"
+  },
+  {
    "adicionadoEm": "2026-11-30",
    "atracoes": "Filhos de Jorge, com Arthur Ramos, Dan Vasco e Papito Gomes",
    "data": "2026-12-25",
@@ -634,6 +756,20 @@
    "tipo": "ensaio",
    "valor": "A partir de R$ 70",
    "id": "som-de-jorge"
+  },
+  {
+   "adicionadoEm": "2026-12-07",
+   "atracoes": "12/12: Márcia Castro com Didá e Márcia Short; 13/12: Josyara",
+   "data": "2026-12-12",
+   "dataFim": "2026-12-13",
+   "fonte": "https://www.salvadordabahia.com/eventos/6a-edicao-do-festival-ssa-mapping-confira-programacao/",
+   "inicio": "16:00",
+   "local": "Praça Maria Felipa, Comércio (projeções no Mercado Modelo)",
+   "nome": "Festival SSA Mapping (6ª edição)",
+   "obs": "Videomapping 19h, shows 21h",
+   "tipo": "arlivre",
+   "valor": "Gratuito",
+   "id": "ssa-mapping-2026"
   },
   {
    "adicionadoEm": "2026-12-04",
@@ -1125,19 +1261,6 @@
    "id": "n-emicida-racionais-salvador"
   },
   {
-   "data": "2026-11-06",
-   "fonte": "https://atarde.com.br/verao/ensaios-de-verao-em-salvador-veja-datas-e-atracoes-confirmadas-1408585",
-   "ordem": 11,
-   "resumo": "Timbalada, Carlinhos Brown, Xanddy Harmonia e Filhos de Jorge estão entre os confirmados da temporada.",
-   "tags": [
-    "ensaios"
-   ],
-   "titulo": "Ensaios de verão 2026/2027: datas e atrações",
-   "veiculo": "A Tarde",
-   "vistoEm": "2026-11-28",
-   "id": "n-ensaios"
-  },
-  {
    "data": "2026-12-04",
    "fonte": "https://aloalobahia.com/noticias/2026/12/04/depois-de-santa-barbara-confira-o-calendario-das-proximas-festas-de-largo-de-salvador/",
    "ordem": 5,
@@ -1246,6 +1369,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-06",
    "id": "n-ivete-caderninho-astrid"
+  },
+  {
+   "data": "2026-12-06",
+   "fonte": "https://www.bnewsrn.com.br/noticias/entretenimento/ivete-sangalo-recebe-titulo-de-cidada-natalense-no-encerramento-do-carnatal-em-natal.html",
+   "ordem": 1,
+   "resumo": "A Câmara Municipal de Natal entregou o título à cantora na concentração da Arena das Dunas, no domingo (6), pouco antes de ela puxar o último dia da micareta ao lado de Bell Marques e Grafith.",
+   "tags": [
+    "ivete",
+    "bell",
+    "shows"
+   ],
+   "titulo": "Ivete vira cidadã natalense no encerramento do Carnatal",
+   "veiculo": "BNews RN",
+   "vistoEm": "2026-12-07",
+   "id": "n-ivete-cidada-natalense"
   },
   {
    "data": "2026-12-04",
@@ -1388,6 +1526,33 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-03",
    "id": "n-jau-40-anos-concha"
+  },
+  {
+   "data": "2026-12-06",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/06/jau-lota-a-concha-acustica-do-tca-com-show-para-comemorar-40-anos-de-carreira-veja-video/",
+   "ordem": 2,
+   "resumo": "No domingo (6), o cantor passeou por axé, samba-reggae e ijexá num show com participações de Olodum, Tatau, Edson Gomes, Rachel Reis e Pierre Onassis.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Jau lota a Concha na festa dos 40 anos de carreira",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-07",
+   "id": "n-jau-concha-lotada"
+  },
+  {
+   "data": "2026-12-06",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86468-karol-ramos-ex-locutora-da-bahia-fm-morre-aos-41-anos-em-salvador",
+   "ordem": 3,
+   "resumo": "A ex-locutora, que participou da inauguração da rádio em 2006 e apresentou programas como “Toque Coração”, morreu aos 41 anos em Salvador na sexta (4); ela também atuava como psicóloga.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Morre Karol Ramos, primeira voz feminina da Bahia FM",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-07",
+   "id": "n-karol-ramos-bahia-fm"
   },
   {
    "data": "2026-12-03",
@@ -1779,5 +1944,5 @@
    "id": "post-feira-agricultura-familiar"
   }
  ],
- "atualizado": "2026-12-06 16:22"
+ "atualizado": "2026-12-07 10:22"
 }
