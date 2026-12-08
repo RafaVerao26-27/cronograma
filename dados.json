@@ -300,6 +300,13 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
+  },
+  {
+   "id": "bregaadois",
+   "cat": "verm",
+   "data": "2026-12-26",
+   "nome": "Brega a Dois – Saideira 2026",
+   "status": "confirmado"
   }
  ],
  "sugestoes": [
@@ -1998,5 +2005,5 @@
    "id": "post-feira-agricultura-familiar"
   }
  ],
- "atualizado": "2026-12-07 16:22"
+ "atualizado": "2026-12-08 06:05"
 }
