@@ -27,6 +27,15 @@
    "id": "bonfimagradecer"
   },
   {
+   "cat": "verm",
+   "data": "2026-12-26",
+   "inicio": "21:00",
+   "local": "A Casinha, Santo Antônio Além do Carmo",
+   "nome": "Brega a Dois – Saideira 2026",
+   "status": "confirmado",
+   "id": "bregaadois"
+  },
+  {
    "cat": "lil",
    "data": "2026-12-01",
    "nome": "Cantinho da Jô/ BDP",
@@ -42,6 +51,17 @@
    "obs": "Abertura oficial em 04/02; Arrastão da Quarta-feira de Cinzas em 10/02",
    "status": "confirmado",
    "id": "carnaval"
+  },
+  {
+   "cat": "lil",
+   "data": "2026-12-19",
+   "inicio": "15:00",
+   "local": "Livraria Terra Libris · Cine Glauber Rocha",
+   "nome": "Lançamento de “Cartografia Profana” (Vitor Marques)",
+   "obs": "Livro “Cartografia Profana: uma geografia escolar absurda” (série PPGE, EDUFBA). Conversas, mapeamentos, cafés e autógrafos. Convite pede para confirmar presença respondendo a mensagem.",
+   "quem": "Vitor Marques",
+   "status": "confirmado",
+   "id": "cartografiaprofana"
   },
   {
    "cat": "azul",
@@ -300,26 +320,6 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
-  },
-  {
-   "id": "bregaadois",
-   "cat": "verm",
-   "data": "2026-12-26",
-   "nome": "Brega a Dois – Saideira 2026",
-   "status": "confirmado",
-   "inicio": "21:00",
-   "local": "A Casinha, Santo Antônio Além do Carmo"
-  },
-  {
-   "id": "cartografiaprofana",
-   "cat": "lil",
-   "data": "2026-12-19",
-   "inicio": "15:00",
-   "nome": "Lançamento de “Cartografia Profana” (Vitor Marques)",
-   "local": "Livraria Terra Libris · Cine Glauber Rocha",
-   "quem": "Vitor Marques",
-   "obs": "Livro “Cartografia Profana: uma geografia escolar absurda” (série PPGE, EDUFBA). Conversas, mapeamentos, cafés e autógrafos. Convite pede para confirmar presença respondendo a mensagem.",
-   "status": "confirmado"
   }
  ],
  "sugestoes": [
@@ -931,6 +931,20 @@
    "id": "n-bell-blocos-precos"
   },
   {
+   "data": "2026-12-08",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/08/em-dia-de-feriado-bell-marques-reune-multidao-em-retorno-da-corrida-100-voce-a-salvador/",
+   "ordem": 1,
+   "resumo": "A corrida idealizada por Bell Marques voltou à cidade nesta terça (8), com largada às 5h15 no Centro de Convenções, na Boca do Rio, e percursos de 5 e 10 km. Bell correu com a esposa e os filhos Rafa e Pipo; a temporada termina em 20/12, em São Paulo.",
+   "tags": [
+    "bell",
+    "cultura"
+   ],
+   "titulo": "Bell leva multidão à Corrida 100% Você no feriado em Salvador",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-08",
+   "id": "n-bell-corrida-100-voce"
+  },
+  {
    "data": "2026-11-25",
    "fonte": "https://bahianoticias.com.br/holofote/noticia/86352-carlinhos-brown-lanca-single-triplo-em-homenagem-a-salvador-nesta-sexta-feira-27",
    "ordem": 3,
@@ -1110,6 +1124,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-05",
    "id": "n-circuito-lina-2026"
+  },
+  {
+   "data": "2026-12-07",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/07/pre-carnaval-de-salvador-tera-novo-circuito-prefeitura-de-salvador-inicia-tratativas/",
+   "ordem": 2,
+   "resumo": "Bruno Reis recebeu bem a ideia da cantora, e a Saltur vai negociar com a produção dela um desfile de pré-Carnaval no Comércio, a princípio em 10 de janeiro; a realização ainda não está confirmada.",
+   "tags": [
+    "ivete",
+    "carnaval",
+    "shows"
+   ],
+   "titulo": "Prefeitura abre conversa para o “Circuito Mainha” de Ivete no Comércio",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-08",
+   "id": "n-circuito-mainha-prefeitura"
   },
   {
    "data": "2026-12-05",
@@ -1403,20 +1432,6 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-03",
    "id": "n-ile-festival-musica-negra"
-  },
-  {
-   "data": "2026-11-07",
-   "fonte": "https://atarde.com.br/carnaval/ivete-sangalo-em-30-carnavais-relembre-a-trajetoria-da-cantora-em-salvador-1408513",
-   "ordem": 1,
-   "resumo": "A Tarde relembra a trajetória da cantora na folia de Salvador: em 2027 ela completa três décadas puxando trio elétrico.",
-   "tags": [
-    "ivete",
-    "carnaval"
-   ],
-   "titulo": "Ivete chega a 30 Carnavais no comando de trio em 2027",
-   "veiculo": "A Tarde",
-   "vistoEm": "2026-11-28",
-   "id": "n-ivete-30"
   },
   {
    "data": "2026-12-05",
@@ -1805,6 +1820,20 @@
    "id": "n-olodum-novembro-negro"
   },
   {
+   "data": "2026-12-07",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/07/mayra-andrade-abre-festival-com-show-gratuito-nesta-quinta-10/",
+   "ordem": 4,
+   "resumo": "A 8ª edição homenageia o artista Babalu e abre na quinta, às 20h, com Mayra Andrade e a Orquestra Afrosinfônica; a grade tem ainda Virgínia Rodrigues, Gerônimo Santana, Márcia Short e Cortejo Afro, além de oficinas e exposições.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Festival Paisagem Sonora ocupa o MUNCAB de graça de 10 a 13/12",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-08",
+   "id": "n-paisagem-sonora-2026"
+  },
+  {
    "data": "2026-11-30",
    "fonte": "https://aloalobahia.com/noticias/2026/11/30/desfile-dos-palhacos-do-rio-vermelho-anuncia-data-e-homenagem-especial-para-2027/",
    "ordem": 3,
@@ -1831,6 +1860,20 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-02",
    "id": "n-peixe-tudo-vira-bahia"
+  },
+  {
+   "data": "2026-12-07",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/07/ludmilla-anuncia-parceria-com-psirico-em-aposta-para-o-verao/",
+   "ordem": 3,
+   "resumo": "A parceria, produzida pelo duo Hitmaker e já testada em shows, chega às plataformas às 21h de 10/12 como aposta para o verão.",
+   "tags": [
+    "psirico",
+    "lancamento"
+   ],
+   "titulo": "Psirico e Ludmilla lançam “Joga Água” na quinta (10)",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-08",
+   "id": "n-psirico-ludmilla-joga-agua"
   },
   {
    "data": "2026-12-03",
@@ -2018,5 +2061,5 @@
    "id": "post-feira-agricultura-familiar"
   }
  ],
- "atualizado": "2026-12-08 09:41"
+ "atualizado": "2026-12-08 10:22"
 }
