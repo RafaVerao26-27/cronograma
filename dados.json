@@ -306,7 +306,9 @@
    "cat": "verm",
    "data": "2026-12-26",
    "nome": "Brega a Dois – Saideira 2026",
-   "status": "confirmado"
+   "status": "confirmado",
+   "inicio": "21:00",
+   "local": "A Casinha, Santo Antônio Além do Carmo"
   }
  ],
  "sugestoes": [
@@ -2005,5 +2007,5 @@
    "id": "post-feira-agricultura-familiar"
   }
  ],
- "atualizado": "2026-12-08 06:05"
+ "atualizado": "2026-12-08 06:06"
 }
