@@ -1003,6 +1003,19 @@
    "id": "n-calendario-verao"
   },
   {
+   "data": "2026-12-08",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/08/verao-batendo-na-porta-salvador-registra-calor-de-ate-355oc-nesta-terca-feira/",
+   "ordem": 3,
+   "resumo": "Segundo a Codesal, a máxima foi registrada na Ilha de Bom Jesus dos Passos nesta terça (8), sem chuva nas últimas 24 horas; o verão começa oficialmente em 21/12.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Salvador bate 35,5°C no feriado, a duas semanas do verão",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-08",
+   "id": "n-calor-35-graus"
+  },
+  {
    "data": "2026-12-06",
    "fonte": "https://aloalobahia.com/noticias/2026/12/06/salvador-prepara-medidas-para-enfrentar-calor-intenso-durante-festas-de-verao/",
    "ordem": 3,
@@ -1212,6 +1225,19 @@
    "id": "n-conceicao-da-praia-2026"
   },
   {
+   "data": "2026-12-08",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/08/milhares-de-fieis-celebram-nossa-senhora-da-conceicao-da-praia-em-salvador-em-tradicao-que-atravessa-seculos/",
+   "ordem": 2,
+   "resumo": "Na terça (8), Dom Sergio da Rocha presidiu a missa em frente à basílica, seguida de procissão pelas ruas do Comércio; o templo celebra 80 anos como Basílica Menor.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Fiéis lotam o Comércio na festa da Conceição da Praia",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-08",
+   "id": "n-conceicao-da-praia-fieis"
+  },
+  {
    "data": "2026-11-30",
    "fonte": "https://www.correio24horas.com.br/em-alta/carla-cristina-e-anunciada-como-atracao-surpresa-do-crocodilo-no-carnaval-de-salvador-1126",
    "ordem": 1,
@@ -1349,6 +1375,20 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-02",
    "id": "n-festival-do-parque-2027"
+  },
+  {
+   "data": "2026-12-07",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86476-apos-boatos-djavan-e-anunciado-como-atracao-do-festival-de-verao-2027-em-salvador",
+   "ordem": 1,
+   "resumo": "O festival ocupa a Arena Festival, na Paralela, em 23 e 24 de janeiro; Maria Bethânia, BaianaSystem com IZA, Gilsons e Saulo também estão na grade. Ingressos de R$ 90 a R$ 290 pelo Sympla.",
+   "tags": [
+    "timbalada",
+    "shows"
+   ],
+   "titulo": "Festival de Verão 2027 confirma Djavan e Timbalada & Olodum",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-08",
+   "id": "n-festival-verao-2027-grade"
   },
   {
    "data": "2026-12-06",
@@ -2061,5 +2101,5 @@
    "id": "post-feira-agricultura-familiar"
   }
  ],
- "atualizado": "2026-12-08 10:22"
+ "atualizado": "2026-12-08 16:22"
 }
