@@ -273,17 +273,6 @@
    "id": "santabarbara"
   },
   {
-   "atracoes": "Carlinhos Brown; convidados ainda não divulgados",
-   "cat": "verm",
-   "data": "2027-01-10",
-   "inicio": "16:00",
-   "local": "Candyall Guetho Square, Rua Paulo Afonso, 411, Candeal",
-   "nome": "Sarau du Brown",
-   "obs": "Ingressos costumam sair pela Sympla e pela Bora Tickets",
-   "status": "confirmado",
-   "id": "sarau"
-  },
-  {
    "atracoes": "É o Tchan e Cheiro de Amor, com participações de Patrícia Gomes, Tatau, Tuca Fernandes e Pierre Onassis",
    "cat": "verm",
    "data": "2026-12-08",
@@ -320,6 +309,18 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
+  },
+  {
+   "id": "circuitomainha",
+   "cat": "verm",
+   "data": "2027-01-10",
+   "nome": "⭐ Circuito de Mainha",
+   "atracoes": "Ivete Sangalo",
+   "local": "Ruas do Comércio (Cidade Baixa)",
+   "obs": "PRIORIDADE ALTA. Prévia carnavalesca gratuita com trio elétrico, durante o dia. Proposta por Ivete em 04/12 e apoiada pela Prefeitura; data ainda a confirmar oficialmente.",
+   "valor": "Gratuito",
+   "prioridade": "alta",
+   "status": "confirmado"
   }
  ],
  "sugestoes": [
@@ -2101,5 +2102,5 @@
    "id": "post-feira-agricultura-familiar"
   }
  ],
- "atualizado": "2026-12-08 16:22"
+ "atualizado": "2026-12-09 07:34"
 }
