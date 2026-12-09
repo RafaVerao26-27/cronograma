@@ -73,6 +73,18 @@
   {
    "atracoes": "Ivete Sangalo",
    "cat": "verm",
+   "data": "2027-01-10",
+   "local": "Ruas do Comércio (Cidade Baixa)",
+   "nome": "⭐ Circuito de Mainha",
+   "obs": "PRIORIDADE ALTA. Prévia carnavalesca gratuita com trio elétrico, durante o dia. Proposta por Ivete em 04/12 e apoiada pela Prefeitura; data ainda a confirmar oficialmente.",
+   "prioridade": "alta",
+   "status": "confirmado",
+   "valor": "Gratuito",
+   "id": "circuitomainha"
+  },
+  {
+   "atracoes": "Ivete Sangalo",
+   "cat": "verm",
    "data": "2026-11-14",
    "nome": "Clareou",
    "obs": "Festa de samba, do fim da tarde à noite",
@@ -309,18 +321,6 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
-  },
-  {
-   "id": "circuitomainha",
-   "cat": "verm",
-   "data": "2027-01-10",
-   "nome": "⭐ Circuito de Mainha",
-   "atracoes": "Ivete Sangalo",
-   "local": "Ruas do Comércio (Cidade Baixa)",
-   "obs": "PRIORIDADE ALTA. Prévia carnavalesca gratuita com trio elétrico, durante o dia. Proposta por Ivete em 04/12 e apoiada pela Prefeitura; data ainda a confirmar oficialmente.",
-   "valor": "Gratuito",
-   "prioridade": "alta",
-   "status": "confirmado"
   }
  ],
  "sugestoes": [
@@ -918,6 +918,21 @@
    "id": "n-baiana-manu-chao"
   },
   {
+   "data": "2026-12-08",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1234-blog-do-marrom-bailinho-de-quinta-na-caixa-cultural-da-carlos-gomes",
+   "ordem": 3,
+   "resumo": "Graco, Juliana Leite e Thiago Trad comandam o baile de marchinhas dos anos 1920 a 1970 nesta quarta (9) e em 21 e 22 de janeiro, às 20h, na unidade da Carlos Gomes; ingressos pelo Sympla.",
+   "tags": [
+    "carnaval",
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Bailinho de Quinta revive marchinhas na Caixa Cultural",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-09",
+   "id": "n-bailinho-de-quinta-caixa"
+  },
+  {
    "data": "2026-11-24",
    "fonte": "https://aloalobahia.com/noticias/2026/11/24/quanto-custa-sair-nos-blocos-de-bell-marques-no-carnaval-de-salvador-2027/",
    "ordem": 4,
@@ -944,6 +959,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-08",
    "id": "n-bell-corrida-100-voce"
+  },
+  {
+   "data": "2026-12-08",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86477-carlinhos-brown-se-pronuncia-apos-pedido-de-anulacao-de-marca-de-mano-brown-por-semelhanca-alguem-errou-feio",
+   "ordem": 2,
+   "resumo": "A empresa do cantor pediu ao INPI a anulação do registro do rapper alegando conflito com o nome “Brown”; Carlinhos afirmou admirar Mano Brown, disse que a iniciativa não partiu dele e que vai apurar o caso.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Carlinhos Brown diz que pedido contra a marca “Mano Brown” foi um erro",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-09",
+   "id": "n-brown-marca-mano-brown"
   },
   {
    "data": "2026-11-25",
@@ -1138,6 +1166,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-05",
    "id": "n-circuito-lina-2026"
+  },
+  {
+   "data": "2026-12-08",
+   "fonte": "https://atarde.com.br/carnaval/bruno-reis-confirma-pre-carnaval-de-ivete-sangalo-no-comercio-1412033",
+   "ordem": 1,
+   "resumo": "O desfile diurno de trio sai à tarde em frente à Basílica da Conceição da Praia, no Comércio, com apoio institucional da Prefeitura; virar circuito oficial fica para o futuro.",
+   "tags": [
+    "ivete",
+    "carnaval",
+    "shows"
+   ],
+   "titulo": "Bruno Reis confirma o “Circuito de Mainha” de Ivete em 10 de janeiro",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-09",
+   "id": "n-circuito-mainha-confirmado"
   },
   {
    "data": "2026-12-07",
@@ -1672,6 +1715,21 @@
    "id": "n-karol-ramos-bahia-fm"
   },
   {
+   "data": "2026-12-08",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1232-livro-escrito-por-jota-veloso-vai-contar-a-historia-dos-25-anos-da-lavagem-de-la-madeleine",
+   "ordem": 5,
+   "resumo": "Encomendada por Robertinho Chaves, a obra traz fotos e a história da festa parisiense inspirada na lavagem de Santo Amaro, que já recebeu Daniela, Margareth, Brown, Gil e Caetano.",
+   "tags": [
+    "daniela",
+    "margareth",
+    "cultura"
+   ],
+   "titulo": "Jota Velloso escreve livro sobre os 25 anos da Lavagem da Madeleine",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-09",
+   "id": "n-livro-lavagem-madeleine"
+  },
+  {
    "data": "2026-12-06",
    "fonte": "https://aloalobahia.com/noticias/2026/12/06/ludmilla-anuncia-corrida-de-5-km-na-orla-de-salvador-veja-data-e-horario/",
    "ordem": 3,
@@ -1932,6 +1990,19 @@
    "id": "n-psirico-psi-gira"
   },
   {
+   "data": "2026-12-08",
+   "fonte": "https://www.correio24horas.com.br/em-alta/cantora-acusada-de-apropriacao-musical-por-rachel-reis-se-pronuncia-a-semelhanca-pode-carregar-um-peso-1226",
+   "ordem": 4,
+   "resumo": "Rachel Reis apontou semelhanças entre seu trabalho e o álbum “Suingue e Maresia”; Sofia reconheceu o peso da comparação, elogiou a baiana e prometeu citar quem abriu caminhos.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Sofia Pitta responde a Rachel Reis após acusação de apropriação",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-09",
+   "id": "n-rachel-reis-sofia-pitta"
+  },
+  {
    "data": "2026-12-05",
    "fonte": "https://aloalobahia.com/noticias/2026/12/05/salvador-recebe-maior-feira-de-chocolate-do-mundo-na-proxima-semana-com-entrada-gratuita-confira-programacao/",
    "ordem": 1,
@@ -2102,5 +2173,5 @@
    "id": "post-feira-agricultura-familiar"
   }
  ],
- "atualizado": "2026-12-09 07:34"
+ "atualizado": "2026-12-09 10:22"
 }
