@@ -1674,6 +1674,19 @@
    "id": "n-ivete-shakira-salvador"
   },
   {
+   "data": "2026-12-08",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/08/escritora-que-vive-em-salvador-vence-premio-jabuti-2026-com-seu-primeiro-livro/",
+   "ordem": 4,
+   "resumo": "Juliana Cajives, goiana que vive na cidade há dez anos, levou a categoria Escritor Estreante em Poesia com “História a que ninguém deu nome”, lançado pela Mormaço Editorial.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Poeta radicada em Salvador vence o Jabuti como estreante",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-09",
+   "id": "n-jabuti-juliana-cajives"
+  },
+  {
    "data": "2026-12-03",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1211-blog-do-marrom-cercado-de-amigos-jau-comemora-40-anos-de-carreira",
    "ordem": 3,
@@ -1755,6 +1768,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-03",
    "id": "n-mangueira-santa-barbara"
+  },
+  {
+   "data": "2026-12-08",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/08/aos-17-anos-marcelo-sangalo-e-anunciado-como-dj-em-tradicional-festa-eletronica-em-salvador/",
+   "ordem": 2,
+   "resumo": "O jovem de 17 anos está na grade da primeira edição soteropolitana da festa eletrônica, em 9 de janeiro, no Alto do Andu; ingressos a partir de R$ 70 pela Ticketei.",
+   "tags": [
+    "ivete",
+    "shows"
+   ],
+   "titulo": "Marcelo Sangalo, filho de Ivete, toca como DJ no Baile Lotadão",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-09",
+   "id": "n-marcelo-sangalo-dj"
   },
   {
    "data": "2026-12-03",
@@ -1849,6 +1876,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-04",
    "id": "n-muncab-acaraje-santa-barbara"
+  },
+  {
+   "data": "2026-12-08",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/08/salvador-ganha-novos-murais-dedicados-a-oxum-e-nossa-senhora-da-conceicao-da-praia/",
+   "ordem": 3,
+   "resumo": "Prisk, com o argentino Pablo Faundez, pintou a santa e TarcioV fez Oxum, na segunda ação do projeto Fé e Festa nesta temporada, depois dos painéis do Mercado de Santa Bárbara.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Comércio ganha murais para Oxum e Conceição da Praia",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-09",
+   "id": "n-murais-oxum-conceicao"
   },
   {
    "data": "2026-12-01",
@@ -2057,6 +2097,20 @@
    "id": "n-sarau"
   },
   {
+   "data": "2026-12-08",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/08/com-classico-e-musica-nova-saulo-grava-audiovisual-em-paripe-video/",
+   "ordem": 1,
+   "resumo": "Na terça (8), o cantor registrou o novo projeto no Subúrbio Ferroviário, com produção da Macaco Gordo; o repertório mistura música nova e uma regravação de “Visceral”, clássico do Bragadá.",
+   "tags": [
+    "lancamento",
+    "cultura"
+   ],
+   "titulo": "Saulo grava audiovisual em Paripe com Tatau como convidado",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-09",
+   "id": "n-saulo-audiovisual-paripe"
+  },
+  {
    "data": "2026-12-01",
    "fonte": "https://aloalobahia.com/noticias/2026/12/01/elevador-lacerda-e-mercado-modelo-receberao-espetaculo-de-luzes-em-festival-gratuito-em-salvador/",
    "ordem": 1,
@@ -2173,5 +2227,5 @@
    "id": "post-feira-agricultura-familiar"
   }
  ],
- "atualizado": "2026-12-09 10:22"
+ "atualizado": "2026-12-09 16:22"
 }
