@@ -321,6 +321,17 @@
    "obs": "Abre a celebração dos 40 anos de carreira de Margareth. Repertório com Faraó, Dandalunda, Toté de Maiangá, Elegíbô e Alegria da Cidade. Horário e preços ainda não divulgados.",
    "valor": "Ingressos no Sympla",
    "status": "confirmado"
+  },
+  {
+   "id": "furdunco",
+   "cat": "verm",
+   "data": "2027-01-30",
+   "inicio": "14:00",
+   "local": "Circuito Orlando Tapajós (Ondina–Barra)",
+   "nome": "Furdunço",
+   "obs": "Só vou se tiver Daniela. Sábado do pré-Carnaval: Pipoco na sexta (29/01) e Fuzuê no domingo (31/01). Horário baseado na edição anterior. Mesmo dia do Maga Convida.",
+   "status": "talvez",
+   "valor": "Gratuito"
   }
  ],
  "sugestoes": [
@@ -2241,5 +2252,5 @@
    "ordem": 0
   }
  ],
- "atualizado": "2026-12-10 09:17"
+ "atualizado": "2026-12-10 09:19"
 }
