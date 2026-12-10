@@ -143,6 +143,17 @@
    "id": "feriasinicio"
   },
   {
+   "cat": "verm",
+   "data": "2027-01-30",
+   "inicio": "14:00",
+   "local": "Circuito Orlando Tapajós (Ondina–Barra)",
+   "nome": "Furdunço",
+   "obs": "Só vou se tiver Daniela. Sábado do pré-Carnaval: Pipoco na sexta (29/01) e Fuzuê no domingo (31/01). Horário baseado na edição anterior. Mesmo dia do Maga Convida.",
+   "status": "talvez",
+   "valor": "Gratuito",
+   "id": "furdunco"
+  },
+  {
    "cat": "azul",
    "data": "2027-02-02",
    "local": "Rio Vermelho",
@@ -183,6 +194,17 @@
    "status": "confirmado",
    "valor": "Gratuito",
    "id": "lavagem"
+  },
+  {
+   "atracoes": "Margareth Menezes; participações especiais a anunciar",
+   "cat": "verm",
+   "data": "2027-01-30",
+   "local": "Candyall Guetho Square, Rua Paulo Afonso, 411, Candeal",
+   "nome": "Maga Convida – 40 anos de Margareth",
+   "obs": "Abre a celebração dos 40 anos de carreira de Margareth. Repertório com Faraó, Dandalunda, Toté de Maiangá, Elegíbô e Alegria da Cidade. Horário e preços ainda não divulgados.",
+   "status": "confirmado",
+   "valor": "Ingressos no Sympla",
+   "id": "magaconvida"
   },
   {
    "cat": "azul",
@@ -310,28 +332,6 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
-  },
-  {
-   "id": "magaconvida",
-   "cat": "verm",
-   "data": "2027-01-30",
-   "nome": "Maga Convida – 40 anos de Margareth",
-   "atracoes": "Margareth Menezes; participações especiais a anunciar",
-   "local": "Candyall Guetho Square, Rua Paulo Afonso, 411, Candeal",
-   "obs": "Abre a celebração dos 40 anos de carreira de Margareth. Repertório com Faraó, Dandalunda, Toté de Maiangá, Elegíbô e Alegria da Cidade. Horário e preços ainda não divulgados.",
-   "valor": "Ingressos no Sympla",
-   "status": "confirmado"
-  },
-  {
-   "id": "furdunco",
-   "cat": "verm",
-   "data": "2027-01-30",
-   "inicio": "14:00",
-   "local": "Circuito Orlando Tapajós (Ondina–Barra)",
-   "nome": "Furdunço",
-   "obs": "Só vou se tiver Daniela. Sábado do pré-Carnaval: Pipoco na sexta (29/01) e Fuzuê no domingo (31/01). Horário baseado na edição anterior. Mesmo dia do Maga Convida.",
-   "status": "talvez",
-   "valor": "Gratuito"
   }
  ],
  "sugestoes": [
@@ -858,6 +858,22 @@
    "id": "n-agenda-fds-0412"
   },
   {
+   "data": "2026-12-10",
+   "fonte": "https://www.ibahia.com/agenda-cultural/nattan-sarau-du-brown-maria-rita-e-muito-mais-veja-a-agenda-cultural-de-salvador-e-rms-394295",
+   "ordem": 2,
+   "resumo": "De quinta a domingo, a cidade tem abertura do Natal de Salvador, Paulinho Boca de Cantor festejando 80 anos na Casa Rosa e, no domingo (13), o Super Bololô gratuito na Barra com Psirico e a estreia da temporada do Sarau du Brown no Candyall.",
+   "tags": [
+    "psirico",
+    "shows",
+    "ensaios",
+    "cultura"
+   ],
+   "titulo": "Agenda do fim de semana tem Sarau du Brown, Super Bololô e Maria Rita",
+   "veiculo": "iBahia",
+   "vistoEm": "2026-12-10",
+   "id": "n-agenda-fds-1012"
+  },
+  {
    "data": "2026-11-27",
    "fonte": "https://aloalobahia.com/noticias/2026/11/27/joao-gomes-mumuzinho-e-alpha-blondy-confira-os-shows-e-festas-do-fim-de-semana-em-salvador/",
    "ordem": 2,
@@ -1082,6 +1098,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-03",
    "id": "n-camarote-baiano-veneza"
+  },
+  {
+   "data": "2026-12-09",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86491-filhos-de-jorge-xande-de-pilares-e-marvvila-abrem-o-carnaval-do-camarote-glamour-em-2027",
+   "ordem": 4,
+   "resumo": "A primeira noite do espaço no circuito Barra-Ondina, na sexta, 5 de fevereiro, também terá Marvvila; os abadás já estão à venda em pontos físicos e sites de ingressos.",
+   "tags": [
+    "carnaval"
+   ],
+   "titulo": "Camarote Glamour abre o Carnaval 2027 com Filhos de Jorge e Xande de Pilares",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-10",
+   "id": "n-camarote-glamour-abertura"
   },
   {
    "data": "2026-11-29",
@@ -1349,6 +1378,22 @@
    "id": "n-daniela-madrinha-santa-barbara"
   },
   {
+   "data": "2026-12-09",
+   "fonte": "https://www.correio24horas.com.br/em-alta/daniela-mercury-vence-categoria-axe-e-pagodao-do-ano-no-premio-multishow-2026-com-e-terreiro-1226",
+   "ordem": 1,
+   "resumo": "Na cerimônia de quarta (9), a cantora dividiu o troféu da categoria com Alcione; Ivete, Timbalada e BaianaSystem também estavam entre os indicados.",
+   "tags": [
+    "daniela",
+    "ivete",
+    "timbalada",
+    "cultura"
+   ],
+   "titulo": "Daniela Mercury leva o Multishow de Axé/Pagodão com “É Terreiro”",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-10",
+   "id": "n-daniela-multishow-2026"
+  },
+  {
    "data": "2026-12-03",
    "fonte": "https://atarde.com.br/carnaval/deusa-do-ebano-2027-inscricoes-para-concurso-encerram-neste-sabado-1411570",
    "ordem": 3,
@@ -1446,6 +1491,19 @@
    "id": "n-festival-verao-2027-grade"
   },
   {
+   "data": "2026-12-09",
+   "fonte": "https://www.bahianoticias.com.br/noticia/324478-fundacao-gregorio-de-mattos-registra-investimentos-em-editais-festivais-e-equipamentos-culturais-em-salvador-em-2026",
+   "ordem": 5,
+   "resumo": "No ano em que completa 40 anos, a fundação destaca mais de R$ 10,6 milhões da Lei Aldir Blanc para 198 projetos, 25 painéis de arte urbana nos pilares do metrô na Bonocô e cerca de 500 mil pessoas nas festas juninas.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Fundação Gregório de Mattos faz balanço da cultura em Salvador em 2026",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-10",
+   "id": "n-fgm-balanco-2026"
+  },
+  {
    "data": "2026-12-06",
    "fonte": "https://aloalobahia.com/noticias/2026/12/06/filho-de-wagner-moura-bem-moura-aparece-em-novos-registros-de-filme-sobre-glauber-rocha-em-salvador/",
    "ordem": 4,
@@ -1499,6 +1557,19 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-06",
    "id": "n-gil-caetano-chico-capinan"
+  },
+  {
+   "data": "2026-12-09",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86492-gilberto-gil-recebe-titulo-de-doutor-honoris-causa-da-usp-e-defende-educacao-e-reparacao",
+   "ordem": 3,
+   "resumo": "Aos 84 anos, Gil foi homenageado na quarta (9) por proposta da Escola de Comunicações e Artes e, no discurso, defendeu a educação pública e o combate ao racismo; a Orquestra de Câmara da USP tocou três canções dele.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Gilberto Gil recebe título de doutor honoris causa da USP",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-10",
+   "id": "n-gil-honoris-causa-usp"
   },
   {
    "data": "2026-12-03",
@@ -2238,19 +2309,19 @@
    "id": "post-feira-agricultura-familiar"
   },
   {
-   "id": "post-maga-convida-2027",
-   "titulo": "Maga Convida abre os 40 anos de carreira de Margareth Menezes",
-   "resumo": "Em 30 de janeiro, sábado, Margareth Menezes sobe ao palco do Candyall Guetho Square, no Candeal, para a edição especial do Maga Convida, o primeiro capítulo da celebração dos seus 40 anos de carreira, que segue pelo Carnaval e pelo resto do ano. No repertório, clássicos como Faraó, Dandalunda, Toté de Maiangá, Elegíbô e Alegria da Cidade. As participações especiais ainda vão ser anunciadas, e os ingressos já estão no Sympla. Na minha agenda, já está marcado!",
-   "veiculo": "RafaNews",
    "data": "2026-12-10",
    "fonte": "https://anotabahia.com/margareth-menezes-abre-celebracao-de-40-anos-de-carreira-com-maga-convida-especial-em-salvador/",
+   "img": "cards/maga-convida.jpg",
+   "ordem": 0,
+   "resumo": "Em 30 de janeiro, sábado, Margareth Menezes sobe ao palco do Candyall Guetho Square, no Candeal, para a edição especial do Maga Convida, o primeiro capítulo da celebração dos seus 40 anos de carreira, que segue pelo Carnaval e pelo resto do ano. No repertório, clássicos como Faraó, Dandalunda, Toté de Maiangá, Elegíbô e Alegria da Cidade. As participações especiais ainda vão ser anunciadas, e os ingressos já estão no Sympla. Na minha agenda, já está marcado!",
    "tags": [
     "margareth",
     "shows"
    ],
-   "img": "cards/maga-convida.jpg",
-   "ordem": 0
+   "titulo": "Maga Convida abre os 40 anos de carreira de Margareth Menezes",
+   "veiculo": "RafaNews",
+   "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-10 09:19"
+ "atualizado": "2026-12-10 10:22"
 }
