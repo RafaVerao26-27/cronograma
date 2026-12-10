@@ -143,17 +143,6 @@
    "id": "feriasinicio"
   },
   {
-   "cat": "verm",
-   "data": "2027-01-30",
-   "inicio": "14:00",
-   "local": "Circuito Orlando Tapajós (Ondina–Barra)",
-   "nome": "Furdunço",
-   "obs": "Sábado do pré-Carnaval: Pipoco na sexta (29/01) e Fuzuê no domingo (31/01). Horário baseado na edição anterior.",
-   "status": "confirmado",
-   "valor": "Gratuito",
-   "id": "furdunco"
-  },
-  {
    "cat": "azul",
    "data": "2027-02-02",
    "local": "Rio Vermelho",
@@ -321,6 +310,17 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
+  },
+  {
+   "id": "magaconvida",
+   "cat": "verm",
+   "data": "2027-01-30",
+   "nome": "Maga Convida – 40 anos de Margareth",
+   "atracoes": "Margareth Menezes; participações especiais a anunciar",
+   "local": "Candyall Guetho Square, Rua Paulo Afonso, 411, Candeal",
+   "obs": "Abre a celebração dos 40 anos de carreira de Margareth. Repertório com Faraó, Dandalunda, Toté de Maiangá, Elegíbô e Alegria da Cidade. Horário e preços ainda não divulgados.",
+   "valor": "Ingressos no Sympla",
+   "status": "confirmado"
   }
  ],
  "sugestoes": [
@@ -2225,7 +2225,21 @@
    "titulo": "Vem pra feira: 17ª Feira Baiana da Agricultura Familiar no Costa Azul",
    "veiculo": "RafaNews",
    "id": "post-feira-agricultura-familiar"
+  },
+  {
+   "id": "post-maga-convida-2027",
+   "titulo": "Maga Convida abre os 40 anos de carreira de Margareth Menezes",
+   "resumo": "Em 30 de janeiro, sábado, Margareth Menezes sobe ao palco do Candyall Guetho Square, no Candeal, para a edição especial do Maga Convida, o primeiro capítulo da celebração dos seus 40 anos de carreira, que segue pelo Carnaval e pelo resto do ano. No repertório, clássicos como Faraó, Dandalunda, Toté de Maiangá, Elegíbô e Alegria da Cidade. As participações especiais ainda vão ser anunciadas, e os ingressos já estão no Sympla. Na minha agenda, já está marcado!",
+   "veiculo": "RafaNews",
+   "data": "2026-12-10",
+   "fonte": "https://anotabahia.com/margareth-menezes-abre-celebracao-de-40-anos-de-carreira-com-maga-convida-especial-em-salvador/",
+   "tags": [
+    "margareth",
+    "shows"
+   ],
+   "img": "cards/maga-convida.jpg",
+   "ordem": 0
   }
  ],
- "atualizado": "2026-12-09 16:22"
+ "atualizado": "2026-12-10 09:17"
 }
