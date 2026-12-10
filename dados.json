@@ -107,6 +107,16 @@
   },
   {
    "cat": "lil",
+   "data": "2026-12-18",
+   "inicio": "17:00",
+   "local": "Baiano Churrasqueiro, Pituba",
+   "nome": "Confra 30+ (mais de 10 anos de amizade)",
+   "quem": "Sesianos",
+   "status": "confirmado",
+   "id": "confrasesianos"
+  },
+  {
+   "cat": "lil",
    "data": "2026-12-16",
    "fim": "22:00",
    "inicio": "14:00",
@@ -332,16 +342,6 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
-  },
-  {
-   "id": "confrasesianos",
-   "cat": "lil",
-   "data": "2026-12-18",
-   "inicio": "17:00",
-   "nome": "Confra 30+ (mais de 10 anos de amizade)",
-   "local": "Baiano Churrasqueiro, Pituba",
-   "status": "confirmado",
-   "quem": "Sesianos"
   }
  ],
  "sugestoes": [
@@ -1446,6 +1446,20 @@
    "id": "n-durval-69-anos"
   },
   {
+   "data": "2026-12-09",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1238-blog-do-marrom-show-eletroacustico-de-luiz-caldas-e-durval-lelys-estreia-nas-plataformas-digitais",
+   "ordem": 1,
+   "resumo": "Gravado em Belo Horizonte, o show dos dois nomes do axé chega às plataformas digitais na sexta (11), com pré-save aberto; uma apresentação em Salvador, possivelmente no TCA, é estudada, mas não está confirmada.",
+   "tags": [
+    "durval",
+    "lancamento"
+   ],
+   "titulo": "Durval e Luiz Caldas lançam show eletroacústico nas plataformas",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-10",
+   "id": "n-durval-luiz-caldas-eletroacustico"
+  },
+  {
    "data": "2026-12-03",
    "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86445-emicida-traz-turne-em-homenagem-a-racionais-mcs-para-salvador-em-maio-de-2027-saiba-mais",
    "ordem": 4,
@@ -1525,6 +1539,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-07",
    "id": "n-filme-glauber-salvador"
+  },
+  {
+   "data": "2026-12-10",
+   "fonte": "https://www.bnews.com.br/noticias/entretenimento/com-shows-gratuitos-homenagens-a-luiz-gonzaga-movimentam-salvador-no-final-de-semana.html",
+   "ordem": 6,
+   "resumo": "Rio Vermelho, Santo Antônio Além do Carmo e Pelourinho recebem shows gratuitos no sábado (12) e domingo (13), véspera e Dia Nacional do Forró.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Fim de semana tem forró grátis em homenagem a Luiz Gonzaga",
+   "veiculo": "BNews",
+   "vistoEm": "2026-12-10",
+   "id": "n-forro-luiz-gonzaga-fds"
   },
   {
    "data": "2026-11-27",
@@ -1608,6 +1636,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-03",
    "id": "n-ile-festival-musica-negra"
+  },
+  {
+   "data": "2026-12-10",
+   "fonte": "https://atarde.com.br/musica/ile-aiye-escolhe-musicas-para-o-carnaval-2027-em-festival-neste-domingo-1412224",
+   "ordem": 3,
+   "resumo": "A final do 52º Festival de Música Negra, no domingo (13), às 16h, na Senzala do Barro Preto, tem 18 composições na disputa sobre o tema Togo e as comerciantes Nana Benz; ingressos de R$ 25 a R$ 160 pelo Meu Bilhete.",
+   "tags": [
+    "carnaval",
+    "cultura",
+    "shows"
+   ],
+   "titulo": "Ilê Aiyê define no domingo as músicas do Carnaval 2027",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-10",
+   "id": "n-ile-final-festival-2027"
   },
   {
    "data": "2026-12-05",
@@ -1876,6 +1919,20 @@
    "id": "n-marcelo-sangalo-dj"
   },
   {
+   "data": "2026-12-10",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/10/marcia-castro-comanda-show-gratuito-em-frente-ao-mercado-modelo-neste-sabado-12/",
+   "ordem": 2,
+   "resumo": "No sábado (12), a partir das 21h, na Praça Maria Felipa, dentro do Festival SSA Mapping, a cantora recebe a banda Didá, Márcia Short e Mayra Andrade, com projeções na fachada do Mercado.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Marcia Castro faz roda de samba-reggae grátis em frente ao Mercado Modelo",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-10",
+   "id": "n-marcia-castro-mercado-modelo"
+  },
+  {
    "data": "2026-12-03",
    "fonte": "https://aloalobahia.com/noticias/2026/12/03/morro-de-sao-paulo-tera-festival-com-shows-gratuitos-de-vanessa-da-mata-tomate-e-marcia-freire/",
    "ordem": 2,
@@ -1968,6 +2025,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-04",
    "id": "n-muncab-acaraje-santa-barbara"
+  },
+  {
+   "data": "2026-12-10",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/10/muncab-recebe-65-obras-de-babalu-por-50-anos-e-lanca-programa-de-incentivo-ao-colecionismo-em-salvador/",
+   "ordem": 7,
+   "resumo": "O museu do Centro Histórico passa a abrigar as obras do artista por 50 anos e anunciou um programa de incentivo ao colecionismo em Salvador.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "MUNCAB recebe 65 obras de Babalu e lança programa para colecionadores",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-10",
+   "id": "n-muncab-obras-babalu"
   },
   {
    "data": "2026-12-08",
@@ -2079,6 +2149,21 @@
    "id": "n-palhacos-mestre-bimba"
   },
   {
+   "data": "2026-12-08",
+   "fonte": "https://atarde.com.br/musica/paulinho-boca-de-cantor-comemora-80-anos-e-ja-faz-planos-para-o-carnaval-1412060",
+   "ordem": 4,
+   "resumo": "O show com convidados é nesta sexta (11), às 21h, no Rio Vermelho, com clássicos dos Novos Baianos e da carreira solo; ingressos de R$ 100 e R$ 200 pelo Sympla.",
+   "tags": [
+    "shows",
+    "cultura",
+    "carnaval"
+   ],
+   "titulo": "Paulinho Boca de Cantor festeja 80 anos na Casa Rosa e promete mais um Carnaval",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-10",
+   "id": "n-paulinho-boca-80-anos"
+  },
+  {
    "data": "2026-12-02",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1208-blog-do-marrom-alexandre-peixe-comemora-agenda-cheia-no-verao-que-se-aproxima",
    "ordem": 2,
@@ -2133,6 +2218,21 @@
    "veiculo": "Correio",
    "vistoEm": "2026-12-09",
    "id": "n-rachel-reis-sofia-pitta"
+  },
+  {
+   "data": "2026-12-09",
+   "fonte": "https://www.bnews.com.br/noticias/entretenimento/reveillon-2027-confira-a-agenda-de-festas-em-salvador-e-regiao-metropolitana.html",
+   "ordem": 5,
+   "resumo": "Além do Festival Virada, gratuito na Boca do Rio, há festas pagas com Jau, Filhos de Jorge, Carla Visi, Alinne Rosa e Cortejo Afro, entre outros; a Timbalada ensaia no Candeal em 3 de janeiro.",
+   "tags": [
+    "shows",
+    "timbalada",
+    "ensaios"
+   ],
+   "titulo": "Réveillon 2027: as festas de Salvador e da Região Metropolitana",
+   "veiculo": "BNews",
+   "vistoEm": "2026-12-10",
+   "id": "n-reveillon-2027-agenda"
   },
   {
    "data": "2026-12-05",
@@ -2333,5 +2433,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-10 14:37"
+ "atualizado": "2026-12-10 16:22"
 }
