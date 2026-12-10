@@ -342,6 +342,16 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
+  },
+  {
+   "id": "baianoheleninha",
+   "cat": "lil",
+   "data": "2026-12-11",
+   "nome": "Baiano Churrasqueiro com Heleninha",
+   "local": "Baiano Churrasqueiro",
+   "quem": "Heleninha",
+   "atracoes": "Axé com participação de Márcia Freire",
+   "status": "confirmado"
   }
  ],
  "sugestoes": [
@@ -2433,5 +2443,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-10 16:22"
+ "atualizado": "2026-12-10 16:34"
 }
