@@ -332,6 +332,15 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
+  },
+  {
+   "id": "confrasesianos",
+   "cat": "lil",
+   "data": "2026-12-18",
+   "inicio": "17:00",
+   "nome": "Confra com sesianos",
+   "local": "Baiano Churrasqueiro, Pituba",
+   "status": "confirmado"
   }
  ],
  "sugestoes": [
@@ -2323,5 +2332,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-10 10:22"
+ "atualizado": "2026-12-10 14:35"
 }
