@@ -17,6 +17,16 @@
    "id": "baiano"
   },
   {
+   "atracoes": "Axé com participação de Márcia Freire",
+   "cat": "lil",
+   "data": "2026-12-11",
+   "local": "Baiano Churrasqueiro",
+   "nome": "Baiano Churrasqueiro com Heleninha",
+   "quem": "Heleninha",
+   "status": "confirmado",
+   "id": "baianoheleninha"
+  },
+  {
    "cat": "lil",
    "data": "2026-12-20",
    "inicio": "06:00",
@@ -342,32 +352,21 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
-  },
-  {
-   "id": "baianoheleninha",
-   "cat": "lil",
-   "data": "2026-12-11",
-   "nome": "Baiano Churrasqueiro com Heleninha",
-   "local": "Baiano Churrasqueiro",
-   "quem": "Heleninha",
-   "atracoes": "Axé com participação de Márcia Freire",
-   "status": "confirmado"
   }
  ],
  "sugestoes": [
   {
-   "adicionadoEm": "2026-12-04",
-   "atracoes": "Alice Caymmi, em tributo a Nana Caymmi",
-   "data": "2026-12-04",
-   "dataFim": "2026-12-06",
-   "fonte": "https://aratuon.com.br/entretenimento/festa-de-santa-barbara-e-muito-mais-saiba-o-que-fazer-em-salvador-neste-fim-de-semana/",
-   "local": "CAIXA Cultural Salvador, Rua Carlos Gomes, Centro",
-   "nome": "Alice Caymmi – \"Para Minha Tia Nana\"",
-   "obs": "Ingressos pelo Sympla",
+   "adicionadoEm": "2026-12-11",
+   "data": "2026-12-11",
+   "dataFim": "2026-12-13",
+   "fonte": "https://www.metro1.com.br/noticias/cultura/192677,maria-rita-nattan-carlinhos-brown-e-mais-confira-a-agenda-cultural-deste-fim-de-semana-em-salvador",
+   "link": "https://bileto.sympla.com.br/event/130692",
+   "local": "CAIXA Cultural, Rua Carlos Gomes",
+   "nome": "Assucena e Catto",
    "quando": "Sex 20h; sáb 17h e 20h; dom 19h",
    "tipo": "musica",
    "valor": "A partir de R$ 15",
-   "id": "alice-caymmi-nana"
+   "id": "assucena-catto"
   },
   {
    "adicionadoEm": "2026-11-30",
@@ -405,15 +404,6 @@
    "obs": "Última roda do ano do Botequim",
    "tipo": "samba",
    "id": "botequim-nelson-rufino"
-  },
-  {
-   "adicionadoEm": "2026-11-28",
-   "data": "2026-12-06",
-   "fonte": "https://atarde.com.br/verao/timbalada-divulga-datas-dos-ensaios-de-verao-em-salvador-confira-1405477",
-   "local": "Candyall Guetho Square",
-   "nome": "Ensaio da Timbalada",
-   "tipo": "ensaio",
-   "id": "c0"
   },
   {
    "adicionadoEm": "2026-11-28",
@@ -485,28 +475,18 @@
    "id": "canto-da-sereiona"
   },
   {
-   "adicionadoEm": "2026-12-07",
-   "atracoes": "Babado Novo, DJ Diego Baez, Mari Butti",
-   "data": "2026-12-07",
-   "fonte": "https://atarde.com.br/verao/alexandre-pires-jau-e-timbalada-movimentam-a-programacao-de-salvador-1411687",
-   "inicio": "19:00",
-   "local": "Pátio da Ordem Terceira, Pelourinho",
-   "nome": "Chá de Carnaval com Babado Novo",
-   "obs": "Ingressos na TicketMaker; vai até 23h59",
-   "tipo": "axe",
-   "valor": "R$ 60 (1º lote) + R$ 6",
-   "id": "cha-de-carnaval-babado"
-  },
-  {
-   "adicionadoEm": "2026-12-04",
-   "data": "2026-12-08",
-   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
-   "local": "Basílica de N. Sra. da Conceição da Praia, Comércio",
-   "nome": "Festa de Nossa Senhora da Conceição da Praia",
-   "obs": "Festa popular ao longo do dia",
-   "tipo": "arlivre",
-   "valor": "Aberto ao público",
-   "id": "conceicao-da-praia"
+   "adicionadoEm": "2026-12-11",
+   "atracoes": "Juliana Ribeiro e convidados",
+   "data": "2026-12-13",
+   "fonte": "https://www.metro1.com.br/noticias/cultura/192677,maria-rita-nattan-carlinhos-brown-e-mais-confira-a-agenda-cultural-deste-fim-de-semana-em-salvador",
+   "inicio": "12:30",
+   "link": "https://www.sympla.com.br/evento/culinaria-musical-13-dez-com-juliana-ribeiro-taian-riachao-e-lazzo-matumbi/3665049",
+   "local": "Casa Rosa, Rio Vermelho",
+   "nome": "Culinária Musical com Juliana Ribeiro",
+   "obs": "Última edição de 2026",
+   "tipo": "samba",
+   "valor": "R$ 40",
+   "id": "culinaria-musical-juliana"
   },
   {
    "adicionadoEm": "2026-11-30",
@@ -547,19 +527,6 @@
   },
   {
    "adicionadoEm": "2026-12-04",
-   "data": "2026-12-02",
-   "dataFim": "2026-12-06",
-   "fonte": "https://www.correiodamanha.com.br/cultura/2026/11/338809-feira-baiana-tera-musica-em-tres-palcos.html",
-   "local": "Parque Costa Azul (Stiep/Costa Azul)",
-   "nome": "17ª Feira Baiana da Agricultura Familiar e Economia Solidária",
-   "obs": "Produtos da agricultura familiar de toda a Bahia, praças gastronômicas, artesanato e música ao vivo em três palcos",
-   "quando": "02 a 06/12 · dias 3 e 4: 12h–22h · dias 5 e 6: 10h–22h",
-   "tipo": "feira",
-   "valor": "Gratuito",
-   "id": "feira-agricultura-familiar-2026"
-  },
-  {
-   "adicionadoEm": "2026-12-04",
    "atracoes": "Feira com mais de 20 artistas, discotecagem de vinil, acarajé, tarot e roda de bordado",
    "data": "2026-12-12",
    "dataFim": "2026-12-13",
@@ -596,6 +563,30 @@
    "id": "habeas-copos-2027"
   },
   {
+   "adicionadoEm": "2026-12-11",
+   "fonte": "https://aloalobahia.com/noticias/2026/10/01/amado-salvador-lanca-happy-hour-de-segunda-a-sexta-no-salvador-shopping/",
+   "local": "Amado Salvador – Salvador Shopping",
+   "nome": "Happy Amado (happy hour)",
+   "quando": "Seg a sex, 16h às 19h",
+   "tipo": "bar",
+   "valor": "20% off nos pratos + drinque autoral em dobro",
+   "id": "happy-amado"
+  },
+  {
+   "adicionadoEm": "2026-12-11",
+   "atracoes": "Band'Aiyê e convidados",
+   "data": "2026-12-13",
+   "fonte": "https://www.metro1.com.br/noticias/cultura/192677,maria-rita-nattan-carlinhos-brown-e-mais-confira-a-agenda-cultural-deste-fim-de-semana-em-salvador",
+   "inicio": "16:00",
+   "link": "https://meubilhete.com.br/52-festival-de-musica-negra-do-ile-aiye",
+   "local": "Senzala do Barro Preto, Curuzu (Liberdade)",
+   "nome": "52º Festival de Música Negra do Ilê Aiyê – Final",
+   "obs": "Portões às 15h30",
+   "tipo": "musica",
+   "valor": "A partir de R$ 25",
+   "id": "ile-festival-musica-negra"
+  },
+  {
    "adicionadoEm": "2026-11-30",
    "atracoes": "Ivete Sangalo e Orquestra Sinfônica da Bahia",
    "data": "2026-12-19",
@@ -606,17 +597,6 @@
    "obs": "Beneficente (Martagão Gesteira). Ingressos no Sympla e bilheteria do TCA",
    "tipo": "axe",
    "id": "ivete-natal-estrelas"
-  },
-  {
-   "adicionadoEm": "2026-11-30",
-   "atracoes": "Jau, com Rachel Reis, Edson Gomes, Tatau, Pierre Onassis e Olodum",
-   "data": "2026-12-06",
-   "fonte": "https://aloalobahia.com/noticias/2026/11/25/salvador-tera-shows-de-ivete-sangalo-liniker-e-maria-rita-em-dezembro-veja-programacao/",
-   "inicio": "17:00",
-   "local": "Concha Acústica do TCA, Campo Grande",
-   "nome": "Jau na Concha – 40 anos de carreira",
-   "tipo": "axe",
-   "id": "jau-40-concha"
   },
   {
    "adicionadoEm": "2026-12-07",
@@ -689,6 +669,18 @@
    "id": "melhor-segunda-trio-0102"
   },
   {
+   "adicionadoEm": "2026-12-11",
+   "atracoes": "Desfiles, shows, vilas temáticas",
+   "data": "2026-12-10",
+   "dataFim": "2027-01-06",
+   "fonte": "https://bnews.com.br/noticias/cultura/bnews-cult-maria-rita-nattan-leo-santana-e-carlinhos-brown-agitam-o-fim-de-semana-em-salvador.html",
+   "local": "Centro Histórico (Praça Castro Alves ao Pelourinho)",
+   "nome": "Natal de Salvador 2026",
+   "tipo": "passeio",
+   "valor": "Gratuito",
+   "id": "natal-salvador-2026"
+  },
+  {
    "adicionadoEm": "2026-12-07",
    "data": "2026-12-31",
    "dataFim": "2027-01-01",
@@ -701,6 +693,18 @@
    "id": "navegantes-boa-viagem"
   },
   {
+   "adicionadoEm": "2026-12-11",
+   "atracoes": "Orquestra Afrosinfônica, Mateus Aleluia, Mayra Andrade, Alessandra Leão, Gerônimo Santana, Márcia Short, Sapopemba",
+   "data": "2026-12-10",
+   "dataFim": "2026-12-13",
+   "fonte": "https://bnews.com.br/noticias/cultura/bnews-cult-maria-rita-nattan-leo-santana-e-carlinhos-brown-agitam-o-fim-de-semana-em-salvador.html",
+   "local": "MUNCAB, Centro Histórico",
+   "nome": "Festival Paisagem Sonora 2026",
+   "tipo": "musica",
+   "valor": "Gratuito",
+   "id": "paisagem-sonora-2026"
+  },
+  {
    "adicionadoEm": "2026-12-04",
    "data": "2027-01-23",
    "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
@@ -708,6 +712,19 @@
    "nome": "Desfile dos Palhaços do Rio Vermelho 2027",
    "tipo": "arlivre",
    "id": "palhacos-rio-vermelho"
+  },
+  {
+   "adicionadoEm": "2026-12-11",
+   "atracoes": "Paulinho Boca de Cantor e convidados",
+   "data": "2026-12-11",
+   "fonte": "https://www.metro1.com.br/noticias/cultura/192677,maria-rita-nattan-carlinhos-brown-e-mais-confira-a-agenda-cultural-deste-fim-de-semana-em-salvador",
+   "inicio": "20:00",
+   "link": "https://bileto.sympla.com.br/event/130423",
+   "local": "Casa Rosa, Rio Vermelho",
+   "nome": "Paulinho Boca de Cantor – 80 anos",
+   "tipo": "musica",
+   "valor": "A partir de R$ 100",
+   "id": "paulinho-boca-80"
   },
   {
    "adicionadoEm": "2026-12-04",
@@ -760,16 +777,16 @@
    "id": "reveillon-guarajuba"
   },
   {
-   "adicionadoEm": "2026-11-30",
-   "data": "2026-12-05",
-   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
-   "inicio": "17:00",
-   "link": "https://vendas.ticketmaker.com.br/evento/samba-do-loro/29750-182",
-   "local": "Barraca do Lôro, Pedra do Sal",
-   "nome": "Samba do Lôro",
-   "obs": "Samba em barraca de praia",
-   "tipo": "bar",
-   "id": "samba-do-loro"
+   "adicionadoEm": "2026-12-11",
+   "atracoes": "Márcia Castro, Didá, Márcia Short, Mayra Andrade",
+   "data": "2026-12-12",
+   "fonte": "https://www.metro1.com.br/noticias/cultura/192677,maria-rita-nattan-carlinhos-brown-e-mais-confira-a-agenda-cultural-deste-fim-de-semana-em-salvador",
+   "local": "Praça Maria Felipa (em frente ao Mercado Modelo), Comércio",
+   "nome": "Márcia Castro – Roda de Samba Reggae",
+   "obs": "Horário a confirmar",
+   "tipo": "arlivre",
+   "valor": "Gratuito",
+   "id": "samba-reggae-marcia-castro"
   },
   {
    "adicionadoEm": "2026-12-07",
@@ -782,6 +799,18 @@
    "nome": "Sambaiana celebra 7 anos",
    "tipo": "samba",
    "id": "sambaiana-7-anos"
+  },
+  {
+   "adicionadoEm": "2026-12-11",
+   "atracoes": "Carlinhos Brown; convidados Os Garotin",
+   "data": "2027-01-10",
+   "fonte": "https://atarde.com.br/verao/ensaios-de-verao-em-salvador-veja-datas-e-atracoes-confirmadas-1408585",
+   "inicio": "16:00",
+   "local": "Candyall Guetho Square, Candeal",
+   "nome": "Sarau du Brown",
+   "obs": "Ingressos na Sympla; mesmo dia do Circuito de Mainha",
+   "tipo": "ensaio",
+   "id": "sarau-brown-1001"
   },
   {
    "adicionadoEm": "2026-12-07",
@@ -822,6 +851,19 @@
    "tipo": "arlivre",
    "valor": "Gratuito",
    "id": "ssa-mapping-2026"
+  },
+  {
+   "adicionadoEm": "2026-12-11",
+   "atracoes": "Psirico, Alinne Rosa, Filhos de Jorge, Igor Kannário, Milsinho Toque Dez, Samba Trator, Selakuatro, Soteropolitano, Léo Santana",
+   "data": "2026-12-13",
+   "fonte": "https://www.correio24horas.com.br/salvador/leo-santana-kannario-e-psirico-vao-comandar-festa-gratuita-na-barra-1226",
+   "inicio": "13:00",
+   "local": "Circuito Barra–Ondina (Farol da Barra → Clube Espanhol)",
+   "nome": "Super Bololô 2026 (6 anos da Salvador FM)",
+   "obs": "Trios na orla com Psirico; mesmo dia da Lancha",
+   "tipo": "arlivre",
+   "valor": "Gratuito",
+   "id": "super-bololo-2026"
   },
   {
    "adicionadoEm": "2026-12-04",
@@ -906,6 +948,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-11-29",
    "id": "n-agenda-fds-2711"
+  },
+  {
+   "data": "2026-12-10",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/10/leo-santana-xanddy-harmonia-e-timbalada-artistas-movimentam-agenda-de-verao-em-salvador/",
+   "ordem": 4,
+   "resumo": "A Bênção do Olodum volta ao Pelourinho em 5, 12 e 19/1, a Timbalada segue no Candyall em 20/12, 3/1, 17/1 e 14/2, e Xanddy Harmonia faz trio grátis em 1º/2, véspera de Iemanjá, entre Ondina e Barra.",
+   "tags": [
+    "timbalada",
+    "ensaios",
+    "shows"
+   ],
+   "titulo": "Ensaios de verão: Timbalada, Olodum, Brown e Xanddy movimentam a agenda",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-11",
+   "id": "n-agenda-verao-ensaios-1012"
   },
   {
    "data": "2026-11-29",
@@ -1006,6 +1063,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-08",
    "id": "n-bell-corrida-100-voce"
+  },
+  {
+   "data": "2026-12-10",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86505-equipe-de-carlinhos-brown-desiste-de-acao-contra-registro-da-marca-mano-brown",
+   "ordem": 5,
+   "resumo": "A empresa do cantor protocolou no INPI, na quarta (9), a desistência do pedido de anulação do registro do rapper, dias depois de Brown dizer que a iniciativa não tinha partido dele.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Equipe de Carlinhos Brown desiste da ação contra a marca “Mano Brown”",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-11",
+   "id": "n-brown-desiste-acao-mano-brown"
   },
   {
    "data": "2026-12-08",
@@ -1176,6 +1246,19 @@
    "id": "n-carnaval-cadastro-veiculos"
   },
   {
+   "data": "2026-12-10",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/10/casarao-onde-michael-jackson-gravou-clipe-no-pelourinho-esta-a-venda-veja-por-dentro-e-saiba-o-valor/",
+   "ordem": 7,
+   "resumo": "O imóvel de três andares no Largo do Pelourinho, antigo cartório onde o astro gravou em 1996, é anunciado por R$ 2,3 milhões e segue regras de preservação do Iphan; a visitação está suspensa.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Casarão do clipe de Michael Jackson no Pelourinho está à venda",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-11",
+   "id": "n-casarao-michael-jackson-venda"
+  },
+  {
    "data": "2026-11-23",
    "fonte": "https://atarde.com.br/carnaval/bloco-cheiro-revela-data-de-desfile-no-carnaval-de-salvador-2027-1410412",
    "ordem": 5,
@@ -1340,6 +1423,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-08",
    "id": "n-conceicao-da-praia-fieis"
+  },
+  {
+   "data": "2026-12-11",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/11/bell-marques-thiaguinho-e-ludmilla-corrida-vira-novo-negocio-de-artistas-e-transforma-salvador-em-palco-de-eventos-que-unem-esporte-e-musica/",
+   "ordem": 3,
+   "resumo": "A matéria mostra como a Corrida 100% Você, que reuniu 9 mil pessoas na terça (8), a Tardezinha (16 de maio) e a corrida de Ludmilla (17 de janeiro) unem esporte e show numa cidade com dezenas de provas por ano.",
+   "tags": [
+    "bell",
+    "cultura"
+   ],
+   "titulo": "Corridas de Bell, Thiaguinho e Ludmilla viram negócio em Salvador",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-11",
+   "id": "n-corridas-de-artistas-salvador"
   },
   {
    "data": "2026-11-30",
@@ -2313,6 +2410,19 @@
    "id": "n-saulo-audiovisual-paripe"
   },
   {
+   "data": "2026-12-10",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1244-blog-do-marrom-da-suecia-para-salvador-simone-moreno-vem-passar-uma-breve-temporada-no-verao-que-se-aproxima",
+   "ordem": 6,
+   "resumo": "Cantora soteropolitana dos primeiros anos do axé, ex-integrante dos Novos Bárbaros e lembrada como “Musa da Copa”, ela vem passar uma breve temporada na cidade.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Simone Moreno deixa a Suécia para uma temporada de verão em Salvador",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-11",
+   "id": "n-simone-moreno-verao"
+  },
+  {
    "data": "2026-12-01",
    "fonte": "https://aloalobahia.com/noticias/2026/12/01/elevador-lacerda-e-mercado-modelo-receberao-espetaculo-de-luzes-em-festival-gratuito-em-salvador/",
    "ordem": 1,
@@ -2369,6 +2479,21 @@
    "id": "n-timbalada-ensaio"
   },
   {
+   "data": "2026-12-10",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/10/em-salvador-ze-felipe-grava-clipe-com-timbalada-e-escandurras-e-avisa-o-hit-do-carnaval-chegou/",
+   "ordem": 1,
+   "resumo": "Na quinta (10), o cantor gravou no Candeal o clipe da aposta de verão da banda, com Escandurras, um dos compositores, e direção de Chico Kertész; a música já toca nos ensaios, mas a data de lançamento não foi informada.",
+   "tags": [
+    "timbalada",
+    "lancamento",
+    "ensaios"
+   ],
+   "titulo": "Zé Felipe grava clipe de “Esqueça” com a Timbalada no Candyall",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-11",
+   "id": "n-timbalada-ze-felipe-esqueca"
+  },
+  {
    "data": "2026-12-03",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1214-blog-do-marrom-patricia-gomes-recebe-buja-ferreira-e-alexandre-guedes-no-som-dos-tribais",
    "ordem": 6,
@@ -2416,6 +2541,20 @@
    "id": "n-virada-um-mes"
   },
   {
+   "data": "2026-12-10",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1245-blog-do-marrom-alem-de-bell-marques-festa-viva-bonfim-tera-a-presenca-de-tuca-fernandes",
+   "ordem": 2,
+   "resumo": "No dia de Nosso Senhor do Bonfim, Bell comanda a festa na Bahia Marina a partir das 16h, e Tuca entra com sucessos da carreira e clássicos da música baiana; ingressos pela Ticketmaker.",
+   "tags": [
+    "bell",
+    "shows"
+   ],
+   "titulo": "Bell Marques e Tuca Fernandes na festa Viva Bonfim, em 14 de janeiro",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-11",
+   "id": "n-viva-bonfim-bell-tuca"
+  },
+  {
    "data": "2026-12-04",
    "fonte": "https://www.correio24horas.com.br/salvador/de-buchada-a-hamburguer-vegano-de-jaca-feira-em-salvador-tera-sabores-de-toda-a-bahia-1126",
    "img": "cards/feira-agricultura-familiar.jpg",
@@ -2443,5 +2582,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-10 16:34"
+ "atualizado": "2026-12-11 10:22"
 }
