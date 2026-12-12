@@ -1370,20 +1370,6 @@
    "id": "n-claudia-abelha-carnatal"
   },
   {
-   "data": "2026-11-11",
-   "fonte": "https://atarde.com.br/carnaval/claudia-leitte-anuncia-novo-album-com-homenagem-especial-a-netinho-1409137",
-   "ordem": 8,
-   "resumo": "O disco guia o Carnaval da cantora, que diz preferir contar sua história em álbuns a apostar numa única música da folia.",
-   "tags": [
-    "claudia",
-    "lancamento"
-   ],
-   "titulo": "Claudia Leitte anuncia álbum novo com homenagem a Netinho",
-   "veiculo": "A Tarde",
-   "vistoEm": "2026-11-28",
-   "id": "n-claudia-album"
-  },
-  {
    "data": "2026-11-27",
    "fonte": "https://bahianoticias.com.br/holofote/noticia/86375-bruno-reis-explica-ausencia-de-claudia-leitte-no-festival-virada-salvador-e-promete-artista-no-carnaval",
    "ordem": 2,
@@ -1649,6 +1635,20 @@
    "id": "n-fgm-balanco-2026"
   },
   {
+   "data": "2026-12-11",
+   "fonte": "https://atarde.com.br/carnaval/filhas-de-gandhy-reunem-marisqueiras-e-chef-em-acao-pre-carnaval-1412379",
+   "ordem": 3,
+   "resumo": "O afoxé fez uma vivência em Salinas da Margarida com marisqueiras e o chef Fabrício Lemos, dentro do enredo “O Reino de Ajé Olokun”; os desfiles estão marcados para 6/2 no Circuito Batatinha e 8/2 na Barra-Ondina.",
+   "tags": [
+    "carnaval",
+    "cultura"
+   ],
+   "titulo": "Filhas de Gandhy terão ala de marisqueiras no Carnaval 2027",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-12",
+   "id": "n-filhas-gandhy-marisqueiras"
+  },
+  {
    "data": "2026-12-06",
    "fonte": "https://aloalobahia.com/noticias/2026/12/06/filho-de-wagner-moura-bem-moura-aparece-em-novos-registros-de-filme-sobre-glauber-rocha-em-salvador/",
    "ordem": 4,
@@ -1743,6 +1743,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-04",
    "id": "n-grindr-carnaval-ssa"
+  },
+  {
+   "data": "2026-12-11",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/11/ile-aiye-define-finalistas-do-concurso-que-vai-eleger-a-proxima-deusa-do-ebano/",
+   "ordem": 2,
+   "resumo": "A seletiva deste sábado (12), a partir das 9h, na Senzala do Barro Preto, reduz as 160 inscritas a 15 finalistas, com a dança como critério principal; a final é em 16 de janeiro.",
+   "tags": [
+    "carnaval",
+    "cultura"
+   ],
+   "titulo": "Ilê Aiyê escolhe hoje as 15 finalistas da Deusa do Ébano",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-12",
+   "id": "n-ile-deusa-ebano-seletiva"
   },
   {
    "data": "2026-12-03",
@@ -2097,6 +2111,20 @@
    "id": "n-margareth-lazzo-concha"
   },
   {
+   "data": "2026-12-11",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/11/maria-rita-lota-concha-acustica-durante-show-em-salvador/",
+   "ordem": 4,
+   "resumo": "Na noite de sexta (11), a cantora apresentou no TCA o show que revisita clássicos da música brasileira, com concepção visual dela e de Batman Zavareze.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Maria Rita lota a Concha com “Redescobrir Vol. 2”",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-12",
+   "id": "n-maria-rita-concha-lotada"
+  },
+  {
    "data": "2026-12-04",
    "fonte": "https://aloalobahia.com/noticias/2026/12/04/maria-rita-apresenta-novo-show-redescobrir-vol-2-em-salvador-ingressos-custam-a-partir-de-r-150/",
    "ordem": 4,
@@ -2329,6 +2357,20 @@
    "id": "n-peixe-tudo-vira-bahia"
   },
   {
+   "data": "2026-12-11",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/11/psirico-grava-clipe-de-aposta-do-verao-com-xand-aviao-no-morro-do-cristo-em-salvador/",
+   "ordem": 1,
+   "resumo": "Na sexta (11), a banda gravou o clipe da aposta de verão com Xand Avião e Escandurras, um dos compositores; as cenas saíram do Porto da Barra por causa de um tiroteio nas proximidades. A data de lançamento não foi divulgada.",
+   "tags": [
+    "psirico",
+    "lancamento"
+   ],
+   "titulo": "Psirico grava clipe de “Lá Ele” com Xand Avião no Morro do Cristo",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-12",
+   "id": "n-psirico-la-ele-clipe"
+  },
+  {
    "data": "2026-12-07",
    "fonte": "https://aloalobahia.com/noticias/2026/12/07/ludmilla-anuncia-parceria-com-psirico-em-aposta-para-o-verao/",
    "ordem": 3,
@@ -2424,20 +2466,6 @@
    "veiculo": "Correio",
    "vistoEm": "2026-12-02",
    "id": "n-santa-barbara-caruru"
-  },
-  {
-   "data": "2026-11-11",
-   "fonte": "https://muitainformacao.com.br/cultura/carlinhos-brown-anuncia-xand-aviao-para-a-abertura-do-sarau-du-brown-em-salvador/",
-   "ordem": 10,
-   "resumo": "A temporada 2026/2027 abre no Candyall Guetho Square às 16h. A segunda edição já está marcada para 10 de janeiro.",
-   "tags": [
-    "ensaios",
-    "shows"
-   ],
-   "titulo": "Sarau du Brown estreia em 13/12 com Xand Avião e Os Garotin",
-   "veiculo": "Portal M!",
-   "vistoEm": "2026-11-28",
-   "id": "n-sarau"
   },
   {
    "data": "2026-12-08",
@@ -2626,5 +2654,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-11 16:22"
+ "atualizado": "2026-12-12 10:22"
 }
