@@ -1580,6 +1580,20 @@
    "id": "n-emicida-racionais-salvador"
   },
   {
+   "data": "2026-12-12",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/12/escultura-de-150-kg-de-chocolate-homenageia-a-musica-baiana-em-evento-internacional-em-salvador/",
+   "ordem": 4,
+   "resumo": "A escultura maciça de Léo Vilela, inspirada em blocos como Timbalada e Olodum, fica no Salon du Chocolat até este domingo (13); depois o chocolate será doado a instituições de caridade.",
+   "tags": [
+    "timbalada",
+    "cultura"
+   ],
+   "titulo": "Percussionista de 150 kg de chocolate homenageia a música baiana",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-13",
+   "id": "n-escultura-chocolate-percussionista"
+  },
+  {
    "data": "2026-12-04",
    "fonte": "https://aloalobahia.com/noticias/2026/12/04/depois-de-santa-barbara-confira-o-calendario-das-proximas-festas-de-largo-de-salvador/",
    "ordem": 5,
@@ -1831,6 +1845,20 @@
    "id": "n-ivete-circuito-de-mainha"
   },
   {
+   "data": "2026-12-12",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/12/ivete-sangalo-faz-ultima-apresentacao-do-ano-do-ivete-clareou-em-campinas-confira/",
+   "ordem": 2,
+   "resumo": "O show de samba no sábado (12), na Fazenda Santa Margarida, foi a última data de 2026 da turnê, que neste ano passou por Salvador, Recife, Rio, BH, Fortaleza e Cascais, em Portugal.",
+   "tags": [
+    "ivete",
+    "shows"
+   ],
+   "titulo": "Ivete fecha o ano do Clareou em Campinas com Diogo Nogueira",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-13",
+   "id": "n-ivete-clareou-campinas"
+  },
+  {
    "data": "2026-11-27",
    "fonte": "https://aloalobahia.com/noticias/2026/11/27/ivete-sangalo-divulga-coreografia-de-nova-musica-para-o-carnaval-2027-veja-video/",
    "ordem": 2,
@@ -1898,6 +1926,20 @@
    "veiculo": "Francês News",
    "vistoEm": "2026-11-29",
    "id": "n-ivete-rebate-rumores"
+  },
+  {
+   "data": "2026-12-12",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/12/adorei-lhe-ver-meu-amor-ivete-sangalo-reencontra-bell-marques-em-sao-paulo/",
+   "ordem": 1,
+   "resumo": "Os dois baianos se cruzaram no sábado (12) durante agendas em São Paulo: Ivete levava o Clareou a Campinas, e Bell tinha tocado na quinta (10) em Itaquaquecetuba e prepara a Corrida 100% Você no Ibirapuera em 20/12.",
+   "tags": [
+    "ivete",
+    "bell"
+   ],
+   "titulo": "Ivete e Bell se reencontram em hotel de São Paulo",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-13",
+   "id": "n-ivete-reencontra-bell-sp"
   },
   {
    "data": "2026-12-11",
@@ -2244,6 +2286,20 @@
    "id": "n-musical-gil-salvador"
   },
   {
+   "data": "2026-12-12",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/12/natal-de-salvador-tera-desfile-e-baile-gratuito-com-orquestra-no-centro-historico-neste-sabado-12/",
+   "ordem": 5,
+   "resumo": "No sábado (12), a Praça da Cruz Caída recebeu baile gratuito com a Orquestra Sergio Benutti e concurso de dança, e o cortejo “Estrelas Guias” desceu da Rua Chile ao Terreiro; a programação segue até 6 de janeiro.",
+   "tags": [
+    "cultura",
+    "shows"
+   ],
+   "titulo": "Natal de Salvador teve baile com orquestra e cortejo no Centro Histórico",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-13",
+   "id": "n-natal-baile-cruz-caida"
+  },
+  {
    "data": "2026-11-28",
    "fonte": "https://www.portalsalvadorfm.com.br/salvador/confira-a-programacao-completa-do-natal-do-salvador-2026-em-salvador/",
    "ordem": 2,
@@ -2482,6 +2538,20 @@
    "id": "n-santa-barbara-caruru"
   },
   {
+   "data": "2026-12-12",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1255-blog-do-marrom-sarajane-gravou-com-o-olodum",
+   "ordem": 3,
+   "resumo": "A cantora, autora da música com Tiago da Bahia, gravou a faixa com o bloco sob direção musical de Pugah; a proposta é revisitar a nostalgia dos amores de Carnaval. A data de lançamento não foi divulgada.",
+   "tags": [
+    "lancamento",
+    "carnaval"
+   ],
+   "titulo": "Sarajane grava “Amor de Carnaval” com o Olodum",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-13",
+   "id": "n-sarajane-olodum-amor-de-carnaval"
+  },
+  {
    "data": "2026-12-08",
    "fonte": "https://aloalobahia.com/noticias/2026/12/08/com-classico-e-musica-nova-saulo-grava-audiovisual-em-paripe-video/",
    "ordem": 1,
@@ -2681,5 +2751,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-12 16:23"
+ "atualizado": "2026-12-13 10:22"
 }
