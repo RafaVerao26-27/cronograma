@@ -352,6 +352,15 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
+  },
+  {
+   "id": "ensaiopsirico",
+   "cat": "verm",
+   "data": "2026-12-18",
+   "inicio": "19:00",
+   "nome": "Ensaio do Psirico com Ivete",
+   "atracoes": "Psirico, com participação de Ivete Sangalo",
+   "status": "confirmado"
   }
  ],
  "sugestoes": [
@@ -2950,5 +2959,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-14 10:22"
+ "atualizado": "2026-12-14 10:53"
 }
