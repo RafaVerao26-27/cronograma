@@ -136,6 +136,18 @@
    "id": "dunadoons"
   },
   {
+   "atracoes": "Psirico, com participação de Ivete Sangalo",
+   "cat": "verm",
+   "data": "2026-12-18",
+   "inicio": "19:00",
+   "local": "Praça das Artes, Pelourinho",
+   "nome": "Ensaio do Psirico “Psi Gira” com Ivete",
+   "obs": "Primeiro ensaio de verão da temporada do Psirico, com o tema “Psi Gira”: pagodão e samba celebrando as raízes da banda.",
+   "status": "confirmado",
+   "valor": "A partir de R$ 50 (Meu Bilhete)",
+   "id": "ensaiopsirico"
+  },
+  {
    "cat": "lil",
    "data": "2026-12-04",
    "inicio": "17:00",
@@ -352,18 +364,6 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
-  },
-  {
-   "id": "ensaiopsirico",
-   "cat": "verm",
-   "data": "2026-12-18",
-   "inicio": "19:00",
-   "nome": "Ensaio do Psirico “Psi Gira” com Ivete",
-   "atracoes": "Psirico, com participação de Ivete Sangalo",
-   "status": "confirmado",
-   "local": "Praça das Artes, Pelourinho",
-   "valor": "A partir de R$ 50 (Meu Bilhete)",
-   "obs": "Primeiro ensaio de verão da temporada do Psirico, com o tema “Psi Gira”: pagodão e samba celebrando as raízes da banda."
   }
  ],
  "sugestoes": [
@@ -1287,6 +1287,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-06",
    "id": "n-calor-festas-verao"
+  },
+  {
+   "data": "2026-12-14",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/14/camara-de-salvador-propoe-reuniao-com-a-prefeitura-para-discutir-o-carnaval-2027/",
+   "ordem": 4,
+   "resumo": "A Frente Parlamentar do Carnaval convidou o presidente da Saltur para apresentar o planejamento da festa na Câmara nesta terça (15), às 10h, e cobrou explicações do Comcar sobre seu regimento.",
+   "tags": [
+    "carnaval"
+   ],
+   "titulo": "Vereadores querem conhecer o Masterplan do Carnaval 2027",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-14",
+   "id": "n-camara-masterplan-carnaval"
   },
   {
    "data": "2026-12-03",
@@ -2470,6 +2483,20 @@
    "id": "n-natal-salvador-tunel-luz"
   },
   {
+   "data": "2026-12-14",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/14/neojiba-apresenta-concerto-especial-de-natal-nas-janelas-do-pelourinho/",
+   "ordem": 3,
+   "resumo": "Doze jovens da camerata do coro juvenil se apresentam de graça em 15/12, às 18h30, nas janelas do prédio do CCPI, no Largo do Pelourinho, dentro da programação de Natal do Centro Histórico.",
+   "tags": [
+    "cultura",
+    "shows"
+   ],
+   "titulo": "Neojiba canta o Natal das janelas do Pelourinho nesta terça",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-14",
+   "id": "n-neojiba-janelas-pelourinho"
+  },
+  {
    "data": "2026-12-11",
    "fonte": "https://aloalobahia.com/noticias/2026/12/11/olodum-apresenta-musica-do-carnaval-2027-durante-festival-no-pelourinho/",
    "ordem": 2,
@@ -2582,6 +2609,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-12",
    "id": "n-psirico-la-ele-clipe"
+  },
+  {
+   "data": "2026-12-13",
+   "fonte": "https://www.correio24horas.com.br/asteriscao/autor-de-lepo-lepo-recorre-a-duas-palavrinhas-que-todo-baiano-conhece-para-tentar-emplacar-o-hit-do-carnaval-2027-1226",
+   "ordem": 2,
+   "resumo": "Filipe Escandurras assina com Samir Trindade e Shylton Fernandes a música gravada pelo Psirico, que brinca com a expressão baiana “lá ele”, bairros e pratos típicos.",
+   "tags": [
+    "psirico",
+    "lancamento",
+    "carnaval"
+   ],
+   "titulo": "Autor de “Lepo Lepo” aposta em “Lá Ele Mil Vezes” para o Carnaval 2027",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-14",
+   "id": "n-psirico-la-ele-escandurras"
   },
   {
    "data": "2026-12-07",
@@ -2706,6 +2748,20 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-13",
    "id": "n-sarajane-olodum-amor-de-carnaval"
+  },
+  {
+   "data": "2026-12-14",
+   "fonte": "https://bahianoticias.com.br/bnhall/noticia/11535-carlinhos-brown-recebe-tiago-iorc-xand-aviao-e-os-garotin-na-abertura-do-sarau-du-brown",
+   "ordem": 1,
+   "resumo": "No domingo (13), no Candyall, Carlinhos Brown recebeu os convidados e passou por clássicos como “Magalenha” e “Uma Brasileira”; a próxima edição é em 10 de janeiro, ainda sem ingressos à venda.",
+   "tags": [
+    "ensaios",
+    "shows"
+   ],
+   "titulo": "Brown abre o Sarau du Brown com Tiago Iorc, Xand Avião e Os Garotin",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-14",
+   "id": "n-sarau-du-brown-abertura"
   },
   {
    "data": "2026-12-07",
@@ -2962,5 +3018,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-14 11:18"
+ "atualizado": "2026-12-14 16:22"
 }
