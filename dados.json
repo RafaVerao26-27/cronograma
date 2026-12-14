@@ -358,9 +358,12 @@
    "cat": "verm",
    "data": "2026-12-18",
    "inicio": "19:00",
-   "nome": "Ensaio do Psirico com Ivete",
+   "nome": "Ensaio do Psirico “Psi Gira” com Ivete",
    "atracoes": "Psirico, com participação de Ivete Sangalo",
-   "status": "confirmado"
+   "status": "confirmado",
+   "local": "Praça das Artes, Pelourinho",
+   "valor": "A partir de R$ 50 (Meu Bilhete)",
+   "obs": "Primeiro ensaio de verão da temporada do Psirico, com o tema “Psi Gira”: pagodão e samba celebrando as raízes da banda."
   }
  ],
  "sugestoes": [
@@ -2959,5 +2962,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-14 10:53"
+ "atualizado": "2026-12-14 11:18"
 }
