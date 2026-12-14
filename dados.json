@@ -356,6 +356,16 @@
  ],
  "sugestoes": [
   {
+   "adicionadoEm": "2026-12-14",
+   "atracoes": "Saulo e Timbalada",
+   "data": "2027-02-03",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86508-verao-em-salvador-contara-com-mais-de-60-eventos-entre-atracoes-gratuitas-festas-de-largo-e-shows-privados-confira-lista",
+   "nome": "Abre Alas",
+   "obs": "Local e horário a confirmar",
+   "tipo": "axe",
+   "id": "abre-alas-saulo-timbalada"
+  },
+  {
    "adicionadoEm": "2026-12-11",
    "data": "2026-12-11",
    "dataFim": "2026-12-13",
@@ -367,6 +377,30 @@
    "tipo": "musica",
    "valor": "A partir de R$ 15",
    "id": "assucena-catto"
+  },
+  {
+   "adicionadoEm": "2026-12-14",
+   "atracoes": "Bailinho de Quinta",
+   "data": "2027-01-21",
+   "dataFim": "2027-01-22",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86508-verao-em-salvador-contara-com-mais-de-60-eventos-entre-atracoes-gratuitas-festas-de-largo-e-shows-privados-confira-lista",
+   "inicio": "20:00",
+   "local": "CAIXA Cultural Salvador – Rua Carlos Gomes",
+   "nome": "Bailinho de Quinta",
+   "quando": "Qui 21 e sex 22/01, 20h",
+   "tipo": "musica",
+   "id": "bailinho-de-quinta-caixa"
+  },
+  {
+   "adicionadoEm": "2026-12-14",
+   "data": "2027-01-31",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "local": "Ladeira da Preguiça – Dois de Julho",
+   "nome": "Banho de Mar à Fantasia",
+   "obs": "Horário a confirmar; mesmo dia do Fuzuê",
+   "tipo": "arlivre",
+   "valor": "Gratuito",
+   "id": "banho-mar-fantasia-2027"
   },
   {
    "adicionadoEm": "2026-11-30",
@@ -391,19 +425,6 @@
    "obs": "Mesmo dia do Furdunço (que é à noite)",
    "tipo": "arlivre",
    "id": "bloco-dhja8-2027"
-  },
-  {
-   "adicionadoEm": "2026-12-07",
-   "atracoes": "Grupo Botequim, Nelson Rufino",
-   "data": "2026-12-11",
-   "fonte": "https://www.salvadordabahia.com/eventos/grupo-botequim-convida-nelson-rufino/",
-   "inicio": "21:00",
-   "link": "https://www.sympla.com.br/evento/roda-de-samba-do-grupo-botequim-ultima-do-ano/3664291",
-   "local": "Pátio da Igreja de Santo Antônio Além do Carmo",
-   "nome": "Grupo Botequim convida Nelson Rufino",
-   "obs": "Última roda do ano do Botequim",
-   "tipo": "samba",
-   "id": "botequim-nelson-rufino"
   },
   {
    "adicionadoEm": "2026-11-28",
@@ -489,6 +510,19 @@
    "id": "culinaria-musical-juliana"
   },
   {
+   "adicionadoEm": "2026-12-14",
+   "atracoes": "Banjo Novo, Diggo, Filhos de Jorge e DJ Belle",
+   "data": "2027-01-14",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86508-verao-em-salvador-contara-com-mais-de-60-eventos-entre-atracoes-gratuitas-festas-de-largo-e-shows-privados-confira-lista",
+   "inicio": "14:00",
+   "local": "MAM Bahia – Comércio",
+   "nome": "Depois da Fé",
+   "obs": "Pós-Lavagem do Bonfim",
+   "tipo": "samba",
+   "valor": "A partir de R$ 100",
+   "id": "depois-da-fe-2027"
+  },
+  {
    "adicionadoEm": "2026-11-30",
    "atracoes": "Alex Maxx, Patrulha do Samba e Lu Costa",
    "data": "2026-12-18",
@@ -540,6 +574,21 @@
    "id": "festiva-feira-arte"
   },
   {
+   "adicionadoEm": "2026-12-14",
+   "atracoes": "Samba da Amizade, Filhos de Jorge, Jau, Simone Morena, Uel e outros (varia por dia)",
+   "data": "2027-01-09",
+   "dataFim": "2027-01-24",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86508-verao-em-salvador-contara-com-mais-de-60-eventos-entre-atracoes-gratuitas-festas-de-largo-e-shows-privados-confira-lista",
+   "inicio": "10:00",
+   "local": "Parque da Cidade – Itaigara",
+   "nome": "Festival do Parque",
+   "obs": "Programação com muito conteúdo infantil; Jau no dom 17/01",
+   "quando": "Sábados e domingos de 09 a 24/01, 10h",
+   "tipo": "arlivre",
+   "valor": "Gratuito",
+   "id": "festival-do-parque-2027"
+  },
+  {
    "adicionadoEm": "2026-11-30",
    "atracoes": "Jairo Barboza, Roberta Leal e outros",
    "data": "2026-12-12",
@@ -571,6 +620,19 @@
    "tipo": "bar",
    "valor": "20% off nos pratos + drinque autoral em dobro",
    "id": "happy-amado"
+  },
+  {
+   "adicionadoEm": "2026-12-14",
+   "atracoes": "Noelson do Cavaco e convidados",
+   "data": "2026-12-25",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "inicio": "17:30",
+   "link": "https://ingressosimples.com.br/evento-1020-heranca-de-batuque",
+   "local": "Pátio da Ordem Terceira – Pelourinho",
+   "nome": "Herança de Batuque",
+   "obs": "Samba no dia de Natal",
+   "tipo": "samba",
+   "id": "heranca-de-batuque"
   },
   {
    "adicionadoEm": "2026-12-11",
@@ -646,17 +708,6 @@
    "id": "marcia-freire"
   },
   {
-   "adicionadoEm": "2026-11-30",
-   "atracoes": "Maria Rita",
-   "data": "2026-12-11",
-   "fonte": "https://aloalobahia.com/noticias/2026/11/25/salvador-tera-shows-de-ivete-sangalo-liniker-e-maria-rita-em-dezembro-veja-programacao/",
-   "inicio": "19:00",
-   "local": "Concha Acústica do TCA, Campo Grande",
-   "nome": "Maria Rita – Redescobrir Vol. 2",
-   "tipo": "samba",
-   "id": "maria-rita-concha"
-  },
-  {
    "adicionadoEm": "2026-12-07",
    "atracoes": "Xanddy Harmonia",
    "data": "2027-02-01",
@@ -667,6 +718,18 @@
    "tipo": "arlivre",
    "valor": "Gratuito",
    "id": "melhor-segunda-trio-0102"
+  },
+  {
+   "adicionadoEm": "2026-12-14",
+   "atracoes": "Zeca Baleiro e Orquestra Sinfônica da Bahia",
+   "data": "2026-12-20",
+   "fonte": "https://aloalobahia.com/noticias/2026/11/25/salvador-tera-shows-de-ivete-sangalo-liniker-e-maria-rita-em-dezembro-veja-programacao/",
+   "inicio": "19:00",
+   "local": "Teatro Castro Alves",
+   "nome": "Natal das Estrelas – OSBA recebe Zeca Baleiro",
+   "obs": "Beneficente (Hospital Martagão Gesteira)",
+   "tipo": "musica",
+   "id": "natal-estrelas-zeca-baleiro"
   },
   {
    "adicionadoEm": "2026-12-11",
@@ -714,19 +777,6 @@
    "id": "palhacos-rio-vermelho"
   },
   {
-   "adicionadoEm": "2026-12-11",
-   "atracoes": "Paulinho Boca de Cantor e convidados",
-   "data": "2026-12-11",
-   "fonte": "https://www.metro1.com.br/noticias/cultura/192677,maria-rita-nattan-carlinhos-brown-e-mais-confira-a-agenda-cultural-deste-fim-de-semana-em-salvador",
-   "inicio": "20:00",
-   "link": "https://bileto.sympla.com.br/event/130423",
-   "local": "Casa Rosa, Rio Vermelho",
-   "nome": "Paulinho Boca de Cantor – 80 anos",
-   "tipo": "musica",
-   "valor": "A partir de R$ 100",
-   "id": "paulinho-boca-80"
-  },
-  {
    "adicionadoEm": "2026-12-04",
    "atracoes": "Jau, com Nando Reis",
    "data": "2027-01-09",
@@ -766,6 +816,29 @@
    "id": "reveillon-ayo"
   },
   {
+   "adicionadoEm": "2026-12-14",
+   "atracoes": "Alinne Rosa, Bailinho de Quinta e Cortejo Afro",
+   "data": "2026-12-31",
+   "fonte": "https://atarde.com.br/verao/do-gratuito-ao-luxo-veja-festas-para-curtir-o-reveillon-em-salvador-1408667",
+   "inicio": "22:00",
+   "local": "Chácara Baluarte – Santo Antônio Além do Carmo",
+   "nome": "Réveillon Chácara Baluarte",
+   "obs": "Fontes divergem no preço (R$ 150 x R$ 310 + taxa)",
+   "tipo": "axe",
+   "id": "reveillon-baluarte"
+  },
+  {
+   "adicionadoEm": "2026-12-14",
+   "data": "2026-12-31",
+   "fonte": "https://atarde.com.br/verao/do-gratuito-ao-luxo-veja-festas-para-curtir-o-reveillon-em-salvador-1408667",
+   "local": "Orla do Farol da Barra",
+   "nome": "Réveillon na Barra",
+   "obs": "Festa gratuita na orla; atrações não divulgadas",
+   "tipo": "arlivre",
+   "valor": "Gratuito",
+   "id": "reveillon-barra-2027"
+  },
+  {
    "adicionadoEm": "2026-11-30",
    "atracoes": "31/12: Jau, Saulo e Durval Lelys (02/01: Xanddy Harmonia e Péricles)",
    "data": "2026-12-31",
@@ -787,6 +860,18 @@
    "tipo": "arlivre",
    "valor": "Gratuito",
    "id": "samba-reggae-marcia-castro"
+  },
+  {
+   "adicionadoEm": "2026-12-14",
+   "data": "2027-02-02",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86508-verao-em-salvador-contara-com-mais-de-60-eventos-entre-atracoes-gratuitas-festas-de-largo-e-shows-privados-confira-lista",
+   "inicio": "14:00",
+   "local": "Pátio 071 – Rio Vermelho",
+   "nome": "Samba Saboeiro no Yemanjá",
+   "obs": "No dia da Festa de Iemanjá",
+   "tipo": "samba",
+   "valor": "A partir de R$ 40",
+   "id": "samba-saboeiro-yemanja"
   },
   {
    "adicionadoEm": "2026-12-07",
@@ -878,16 +963,18 @@
    "id": "timbalada-0301"
   },
   {
-   "adicionadoEm": "2026-12-04",
-   "atracoes": "Samba Trator, Orisun e Omo Obá",
-   "data": "2026-12-11",
-   "fonte": "https://www.salvadordabahia.com/eventos/viva-o-samba-samba-trator-orisun-e-omo-oba/",
-   "inicio": "19:00",
-   "local": "Praça das Artes Mestre Neguinho do Samba, Pelourinho",
-   "nome": "Viva o Samba",
-   "tipo": "samba",
-   "valor": "Gratuito",
-   "id": "viva-o-samba"
+   "adicionadoEm": "2026-12-14",
+   "atracoes": "Bell Marques e Tuca Fernandes",
+   "data": "2027-01-14",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "inicio": "16:00",
+   "link": "https://vendas.ticketmaker.com.br/evento/viva-bonfim/29800-31",
+   "local": "Bahia Marina – Av. Contorno, Comércio",
+   "nome": "Viva Bonfim 2027",
+   "obs": "Dá pra emendar depois da Lavagem do Bonfim",
+   "tipo": "axe",
+   "valor": "A partir de R$ 310",
+   "id": "viva-bonfim-2027"
   },
   {
    "adicionadoEm": "2026-11-30",
@@ -1494,6 +1581,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-11-29",
    "id": "n-dani-mangueira"
+  },
+  {
+   "data": "2026-12-13",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/13/daniela-mercury-e-anitta-se-encontram-em-noite-especial-na-quadra-da-mangueira-veja-video",
+   "ordem": 1,
+   "resumo": "No sábado (12), na noite em que a Mangueira recebeu a Grande Rio, Daniela Mercury interpretou o samba-enredo de 2027 em homenagem a Oyá e trocou carinhos com Anitta, que ela comparou a Iansã nas redes.",
+   "tags": [
+    "daniela",
+    "carnaval",
+    "shows"
+   ],
+   "titulo": "Daniela canta o samba da Mangueira e encontra Anitta na quadra",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-14",
+   "id": "n-daniela-anitta-mangueira"
   },
   {
    "data": "2026-12-04",
@@ -2399,6 +2501,20 @@
    "id": "n-paisagem-sonora-2026"
   },
   {
+   "data": "2026-12-13",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/13/salvador-tera-shows-em-palco-flutuante-no-porto-da-barra-no-verao/",
+   "ordem": 2,
+   "resumo": "A Setur-BA anunciou em São Paulo um palco montado no mar do Porto da Barra para a temporada 2026/2027; datas, atrações e preços ainda não foram divulgados.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Porto da Barra vai ganhar palco flutuante para shows no verão",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-14",
+   "id": "n-palco-flutuante-porto-barra"
+  },
+  {
    "data": "2026-11-30",
    "fonte": "https://aloalobahia.com/noticias/2026/11/30/desfile-dos-palhacos-do-rio-vermelho-anuncia-data-e-homenagem-especial-para-2027/",
    "ordem": 3,
@@ -2553,6 +2669,19 @@
    "id": "n-santa-barbara-caruru"
   },
   {
+   "data": "2026-12-13",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/13/festa-de-santa-luzia-reune-multidao-de-fieis-em-procissao-pelo-bairro-do-comercio/",
+   "ordem": 5,
+   "resumo": "No domingo (13), o cortejo saiu da Igreja do Pilar, passou pela Praça Maria Felipa e pela Praça Riachuelo e voltou ao templo, fechando os festejos iniciados na quinta (10).",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Procissão de Santa Luzia leva multidão às ruas do Comércio",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-14",
+   "id": "n-santa-luzia-procissao"
+  },
+  {
    "data": "2026-12-12",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1255-blog-do-marrom-sarajane-gravou-com-o-olodum",
    "ordem": 3,
@@ -2608,6 +2737,20 @@
    "id": "n-shakira-vodka-figurinos"
   },
   {
+   "data": "2026-12-14",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/14/shakira-seun-kuti-alesso-veja-os-shows-internacionais-previstos-em-salvador-em-2027/",
+   "ordem": 3,
+   "resumo": "Shakira abre a lista na Fonte Nova em 6 de janeiro; o DJ Alesso toca no Camarote Salvador em 8 de fevereiro, e Seun Kuti & Egypt 80 dividem noite com Mayra Andrade em 12 de setembro, em local a definir.",
+   "tags": [
+    "shows",
+    "carnaval"
+   ],
+   "titulo": "Shakira, Alesso e Seun Kuti: os shows internacionais de 2027 em Salvador",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-14",
+   "id": "n-shows-internacionais-2027"
+  },
+  {
    "data": "2026-12-10",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1244-blog-do-marrom-da-suecia-para-salvador-simone-moreno-vem-passar-uma-breve-temporada-no-verao-que-se-aproxima",
    "ordem": 6,
@@ -2632,6 +2775,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-01",
    "id": "n-ssa-mapping-2026"
+  },
+  {
+   "data": "2026-12-13",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/13/festival-fez-projecoes-grandiosas-em-predios-iconicos-de-salvador-neste-fim-de-semana/",
+   "ordem": 4,
+   "resumo": "A 6ª edição, gratuita e centrada no protagonismo de mulheres negras, teve Márcia Castro com Didá e Márcia Short no sábado e show inédito de Josyara no domingo; deixa como legado nova iluminação no Elevador Lacerda e no Mercado.",
+   "tags": [
+    "cultura",
+    "shows"
+   ],
+   "titulo": "SSA Mapping iluminou o Mercado Modelo com samba-reggae e Josyara",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-14",
+   "id": "n-ssa-mapping-balanco"
   },
   {
    "data": "2026-11-30",
@@ -2720,6 +2877,19 @@
    "id": "n-tropicalia-tema"
   },
   {
+   "data": "2026-12-14",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/14/teatro-vila-velha-abre-inscricoes-para-oficinas-artisticas-de-janeiro-veja-a-programacao/",
+   "ordem": 6,
+   "resumo": "Em sua 30ª edição, as oficinas vão de 4 a 25 de janeiro, com teatro, canto, dança afro, percussão e atividades infantis, e mostra final no dia 25; inscrições pelo Sympla.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Teatro Vila Velha abre inscrições para as Oficinas Vila Verão",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-14",
+   "id": "n-vila-verao-30-anos"
+  },
+  {
    "data": "2026-11-30",
    "fonte": "https://cajaon.com.br/cajazeiras/faltam-30-dias-para-o-festival-virada-salvador-2027/",
    "ordem": 1,
@@ -2780,5 +2950,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-13 16:22"
+ "atualizado": "2026-12-14 10:22"
 }
