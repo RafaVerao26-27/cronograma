@@ -1003,6 +1003,19 @@
  ],
  "news": [
   {
+   "data": "2026-12-15",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1261-agora-e-oficial-pierrinho-onassis-assume-o-afrodisiaco",
+   "ordem": 4,
+   "resumo": "O filho de Pierre Onassis assume o grupo que já teve o pai nos vocais, conhecido por “Café com Pão” e “Já É”. A banda volta à cena com a música “Mais Cores”.",
+   "tags": [
+    "lancamento"
+   ],
+   "titulo": "Pierrinho Onássis é o novo vocalista do Afrodisíaco",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-15",
+   "id": "n-afrodisiaco-pierrinho"
+  },
+  {
    "data": "2026-12-04",
    "fonte": "https://aloalobahia.com/noticias/2026/12/04/matue-alexandre-pires-jau-e-festas-populares-confira-a-agenda-de-salvador-neste-fim-de-semana/",
    "ordem": 3,
@@ -1078,6 +1091,19 @@
    "id": "n-alice-caymmi-nana"
   },
   {
+   "data": "2026-12-15",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/15/anitta-tera-bloco-com-cordas-pela-primeira-vez-no-carnaval-de-salvador/",
+   "ordem": 5,
+   "resumo": "O desfile será na sexta de Carnaval, 5 de fevereiro, no circuito Barra-Ondina. A pré-venda para clientes de cartão Mercado Pago abre na quinta (17), ao meio-dia, e a venda geral na sexta (18).",
+   "tags": [
+    "carnaval"
+   ],
+   "titulo": "Bloco da Anitta terá cordas e abadá pela primeira vez em Salvador",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-15",
+   "id": "n-anitta-bloco-cordas"
+  },
+  {
    "data": "2026-12-01",
    "fonte": "https://aloalobahia.com/noticias/2026/12/01/prestes-a-completar-87-anos-arlete-soares-inaugura-espaco-com-acervo-de-70-mil-imagens-no-centro-historico-de-salvador/",
    "ordem": 2,
@@ -1149,6 +1175,20 @@
    "id": "n-banda-eva-pe-de-coqueiro"
   },
   {
+   "data": "2026-12-15",
+   "fonte": "https://www.bnews.com.br/noticias/entretenimento/e-uma-vergonha-ju-moraes-perde-a-paciencia-faz-ameaca-e-detona-festa-banho-de-mar-a-fantasia-apos-organizacao-admitir-divida.html",
+   "ordem": 6,
+   "resumo": "A organização atribuiu as dívidas com artistas e fornecedores a atrasos em repasses da Sufotur e manteve a edição de 31 de janeiro; a vocalista do Sambaiana rejeitou a justificativa.",
+   "tags": [
+    "carnaval",
+    "cultura"
+   ],
+   "titulo": "Banho de Mar à Fantasia admite pendências, e Ju Moraes volta a cobrar cachê",
+   "veiculo": "BNews",
+   "vistoEm": "2026-12-15",
+   "id": "n-banho-mar-divida-nota"
+  },
+  {
    "data": "2026-12-11",
    "fonte": "https://aloalobahia.com/noticias/2026/12/11/banho-de-mar-a-fantasia-2027-tradicional-festa-do-pre-carnaval-de-salvador-tem-data-confirmada/",
    "ordem": 3,
@@ -1215,6 +1255,20 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-09",
    "id": "n-brown-marca-mano-brown"
+  },
+  {
+   "data": "2026-12-15",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1263-blog-do-marrom-carlinhos-brown-fara-shows-exclusivos-no-seu-camarote",
+   "ordem": 2,
+   "resumo": "Depois de tocar nas ruas, o cantor se apresenta no Camarote Brown, na orla da Barra, revisitando o repertório; o tema do espaço no Carnaval é “A Bahia é o Mundo”.",
+   "tags": [
+    "carnaval",
+    "shows"
+   ],
+   "titulo": "Carlinhos Brown fará residência artística no próprio camarote",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-15",
+   "id": "n-brown-residencia-camarote"
   },
   {
    "data": "2026-11-25",
@@ -1383,6 +1437,19 @@
    "veiculo": "A Tarde",
    "vistoEm": "2026-12-03",
    "id": "n-carnaval-cadastro-veiculos"
+  },
+  {
+   "data": "2026-12-15",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/15/fundacao-casa-de-jorge-amado-amplia-horario-de-visitacao-em-salvador/",
+   "ordem": 8,
+   "resumo": "A partir desta quarta (16), abre de segunda a sexta, das 9h30 às 19h, e aos sábados, das 9h às 18h. A entrada custa R$ 20 (inteira) e é gratuita às quartas.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Casa de Jorge Amado amplia horário de visitação no Pelourinho",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-15",
+   "id": "n-casa-jorge-amado-horario"
   },
   {
    "data": "2026-12-10",
@@ -1707,6 +1774,19 @@
    "veiculo": "A Tarde",
    "vistoEm": "2026-12-03",
    "id": "n-dida-copa-feminina"
+  },
+  {
+   "data": "2026-12-15",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1260-blog-do-marrom-filme-documental-celebra-10-anos-do-projeto-mural-em-salvador",
+   "ordem": 7,
+   "resumo": "“Onde o concreto encontra a arte” será lançado na quinta (17), às 19h, na Saladearte Cinema do Museu, com depoimentos de artistas de várias gerações; ingressos gratuitos pelo Sympla, sujeitos à lotação.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Documentário grátis celebra 10 anos do Projeto MURAL em Salvador",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-15",
+   "id": "n-doc-projeto-mural-10-anos"
   },
   {
    "data": "2026-12-06",
@@ -2201,6 +2281,20 @@
    "id": "n-ivete-shakira-salvador"
   },
   {
+   "data": "2026-12-15",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/15/ivete-sangalo-estreia-webserie-sobre-os-bastidores-do-carnaval-2027-nesta-quarta-16/",
+   "ordem": 1,
+   "resumo": "“Carnaval da Veveta – Geléia Elétrica” terá seis episódios com ensaios, treinos, figurinos e bastidores; o primeiro sai nesta quarta (16), no canal da cantora no YouTube.",
+   "tags": [
+    "ivete",
+    "carnaval"
+   ],
+   "titulo": "Ivete estreia websérie sobre a preparação para o Carnaval 2027",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-15",
+   "id": "n-ivete-webserie-geleia"
+  },
+  {
    "data": "2026-12-08",
    "fonte": "https://aloalobahia.com/noticias/2026/12/08/escritora-que-vive-em-salvador-vence-premio-jabuti-2026-com-seu-primeiro-livro/",
    "ordem": 4,
@@ -2212,6 +2306,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-09",
    "id": "n-jabuti-juliana-cajives"
+  },
+  {
+   "data": "2026-12-15",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/15/jammil-anuncia-novidades-para-o-vamos-ver-o-por-do-sol-e-confirma-edicao-para-dezembro/",
+   "ordem": 3,
+   "resumo": "A edição de fim de ano, com Rafa Barreto à frente, convida o público a ir de branco. Em 2027 o projeto terá versões acústica, junina e sinfônica; horário e ingressos não foram informados na matéria.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Jammil faz “Vamos Ver o Pôr do Sol” na Ponta de Humaitá em 27/12",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-15",
+   "id": "n-jammil-por-do-sol-humaita"
   },
   {
    "data": "2026-12-03",
@@ -3130,5 +3237,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-15 10:22"
+ "atualizado": "2026-12-15 16:22"
 }
