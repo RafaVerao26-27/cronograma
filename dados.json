@@ -364,6 +364,16 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
+  },
+  {
+   "id": "escunaguisada",
+   "cat": "lil",
+   "data": "2026-12-29",
+   "inicio": "07:30",
+   "fim": "17:00",
+   "nome": "Escuna da Guisada",
+   "quem": "Guisada",
+   "status": "confirmado"
   }
  ],
  "sugestoes": [
@@ -3237,5 +3247,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-15 16:22"
+ "atualizado": "2026-12-15 18:44"
 }
