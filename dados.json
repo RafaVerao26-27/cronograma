@@ -373,7 +373,9 @@
    "fim": "17:00",
    "nome": "Escuna da Guisada",
    "quem": "Guisada",
-   "status": "confirmado"
+   "status": "confirmado",
+   "local": "Neves e Prainha",
+   "obs": "Roteiro: Neves e Prainha"
   }
  ],
  "sugestoes": [
