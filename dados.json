@@ -136,6 +136,17 @@
    "id": "dunadoons"
   },
   {
+   "atracoes": "Claudia Leitte",
+   "cat": "verm",
+   "data": "2027-01-16",
+   "inicio": "14:00",
+   "local": "Arena A TARDE, Av. Tancredo Neves",
+   "nome": "Ensaio de verão de Claudia Leitte (Reimaginário)",
+   "obs": "Mais de três horas de show, com músicas novas para o Carnaval 2027 e releituras de sucessos do axé. Ingressos ainda não divulgados.",
+   "status": "confirmado",
+   "id": "ensaioclaudia"
+  },
+  {
    "atracoes": "Psirico, com participação de Ivete Sangalo",
    "cat": "verm",
    "data": "2026-12-18",
@@ -146,6 +157,18 @@
    "status": "confirmado",
    "valor": "A partir de R$ 50 (Meu Bilhete)",
    "id": "ensaiopsirico"
+  },
+  {
+   "cat": "lil",
+   "data": "2026-12-29",
+   "fim": "17:00",
+   "inicio": "07:30",
+   "local": "Neves e Prainha",
+   "nome": "Escuna da Gayzada",
+   "obs": "Roteiro: Neves e Prainha",
+   "quem": "Gayzada",
+   "status": "confirmado",
+   "id": "escunaguisada"
   },
   {
    "cat": "lil",
@@ -364,29 +387,6 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
-  },
-  {
-   "id": "escunaguisada",
-   "cat": "lil",
-   "data": "2026-12-29",
-   "inicio": "07:30",
-   "fim": "17:00",
-   "nome": "Escuna da Gayzada",
-   "quem": "Gayzada",
-   "status": "confirmado",
-   "local": "Neves e Prainha",
-   "obs": "Roteiro: Neves e Prainha"
-  },
-  {
-   "id": "ensaioclaudia",
-   "cat": "verm",
-   "data": "2027-01-16",
-   "inicio": "14:00",
-   "nome": "Ensaio de verão de Claudia Leitte (Reimaginário)",
-   "atracoes": "Claudia Leitte",
-   "local": "Arena A TARDE, Av. Tancredo Neves",
-   "obs": "Mais de três horas de show, com músicas novas para o Carnaval 2027 e releituras de sucessos do axé. Ingressos ainda não divulgados.",
-   "status": "confirmado"
   }
  ],
  "sugestoes": [
@@ -1406,6 +1406,21 @@
    "id": "n-camarote-baiano-veneza"
   },
   {
+   "data": "2026-12-15",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/15/com-6-mil-m%c2%b2-camarote-club-aposta-em-arquitetura-e-tecnologia-para-o-carnaval-de-salvador-2027/",
+   "ordem": 3,
+   "resumo": "O espaço de 6 mil m² no Clube Espanhol, em Ondina, funciona de 4 a 9 de fevereiro, das 18h às 5h, com nova proposta de arquitetura e cenografia e arena de shows climatizada.",
+   "tags": [
+    "carnaval",
+    "claudia",
+    "timbalada"
+   ],
+   "titulo": "Camarote Club terá Claudia Leitte e Timbalada na grade de 2027",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-16",
+   "id": "n-camarote-club-2027"
+  },
+  {
    "data": "2026-12-09",
    "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86491-filhos-de-jorge-xande-de-pilares-e-marvvila-abrem-o-carnaval-do-camarote-glamour-em-2027",
    "ordem": 4,
@@ -1597,6 +1612,21 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-11-28",
    "id": "n-claudia-carnaval-prefeitura"
+  },
+  {
+   "data": "2026-12-15",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/15/claudia-leitte-anuncia-ensaio-de-verao-em-salvador-com-show-de-mais-de-tres-horas/",
+   "ordem": 1,
+   "resumo": "Será na Arena A Tarde, no Caminho das Árvores, a partir das 14h, com mais de três horas de show. As vendas abrem nesta quinta (17), ao meio-dia, pela Ingresse; os preços ainda não foram divulgados.",
+   "tags": [
+    "claudia",
+    "ensaios",
+    "shows"
+   ],
+   "titulo": "Claudia Leitte marca ensaio de verão em Salvador para 16 de janeiro",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-16",
+   "id": "n-claudia-ensaio-arena-a-tarde"
   },
   {
    "data": "2026-11-27",
@@ -1866,6 +1896,20 @@
    "id": "n-escultura-chocolate-percussionista"
   },
   {
+   "data": "2026-12-15",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/15/festa-preciosa-reune-sambaiana-alinne-rosa-e-sofia-pitta-nesta-sexta-18-no-pelourinho/",
+   "ordem": 4,
+   "resumo": "A edição de verão da festa, exclusiva para mulheres, é nesta sexta (18), a partir das 17h, no Largo da Tieta; os últimos ingressos estão no Sympla.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Festa Preciosa junta Sambaiana, Alinne Rosa e Sofia Pitta no Pelourinho",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-16",
+   "id": "n-festa-preciosa-pelourinho"
+  },
+  {
    "data": "2026-12-04",
    "fonte": "https://aloalobahia.com/noticias/2026/12/04/depois-de-santa-barbara-confira-o-calendario-das-proximas-festas-de-largo-de-salvador/",
    "ordem": 5,
@@ -1975,6 +2019,19 @@
    "veiculo": "BNews",
    "vistoEm": "2026-12-10",
    "id": "n-forro-luiz-gonzaga-fds"
+  },
+  {
+   "data": "2026-12-15",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/15/salvador-recebe-forum-sobre-patrimonio-cultural-e-identidade-brasileira/",
+   "ordem": 6,
+   "resumo": "O encontro acontece nesta quarta (16) e quinta (17) em espaços do Centro Histórico, como o Teatro Gregório de Mattos e o Espaço Cultural da Barroquinha, com atrações abertas ao público.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Fórum gratuito do Iphan discute patrimônio e brasilidades na Barroquinha",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-16",
+   "id": "n-forum-patrimonio-iphan"
   },
   {
    "data": "2026-11-27",
@@ -2630,6 +2687,20 @@
    "id": "n-natal-baile-cruz-caida"
   },
   {
+   "data": "2026-12-15",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/15/natal-salvador-2026-tem-desfiles-shows-e-atracoes-para-toda-a-familia-no-centro-historico-confira/",
+   "ordem": 5,
+   "resumo": "O desfile das Estrelas Guias sai em 18 e 20/12, a partir das 19h. Os corais cantam nas sacadas do Pelourinho até sábado (19), e a Casa do Papai Noel recebe visitas até 24/12.",
+   "tags": [
+    "cultura",
+    "shows"
+   ],
+   "titulo": "Cortejo de Natal faz as últimas saídas no Centro Histórico na sexta e no domingo",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-16",
+   "id": "n-natal-cortejo-ultimas"
+  },
+  {
    "data": "2026-11-28",
    "fonte": "https://www.portalsalvadorfm.com.br/salvador/confira-a-programacao-completa-do-natal-do-salvador-2026-em-salvador/",
    "ordem": 2,
@@ -3087,6 +3158,19 @@
    "id": "n-tatau-ensaio-verao"
   },
   {
+   "data": "2026-12-15",
+   "fonte": "https://www.correio24horas.com.br/em-alta/teto-lanca-album-gravado-em-salvador-com-anitta-carlinhos-brown-e-leo-santana-1226",
+   "ordem": 2,
+   "resumo": "O rapper de Jacobina mistura trap, afrobeats e percussão baiana em 12 faixas, todas com clipe, gravados em lugares como Ribeira, Gamboa e Candyall. Léo Santana também participa.",
+   "tags": [
+    "lancamento"
+   ],
+   "titulo": "Teto lança “Original”, álbum feito em Salvador com Carlinhos Brown e Anitta",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-16",
+   "id": "n-teto-original-brown"
+  },
+  {
    "data": "2026-12-06",
    "fonte": "https://aloalobahia.com/noticias/2026/12/06/com-ingressos-esgotados-timbalada-movimenta-o-candeal-com-ensaio-de-verao-neste-domingo/",
    "ordem": 1,
@@ -3100,20 +3184,6 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-06",
    "id": "n-timbalada-35-anos-esgotado"
-  },
-  {
-   "data": "2026-11-15",
-   "fonte": "https://www.bahianoticias.com.br/bnhall/noticia/11337-timbalada-abre-temporada-de-ensaios-de-verao-com-candyall-lotado-e-participacao-de-carlinhos-brown",
-   "ordem": 4,
-   "resumo": "A temporada começou com ingressos esgotados e participação de Carlinhos Brown. A banda apresentou a aposta para o Carnaval 2027, “Se Não For Timbalada, Esqueça”.",
-   "tags": [
-    "ensaios",
-    "lancamento"
-   ],
-   "titulo": "Timbalada abre ensaios com Candyall lotado e música nova",
-   "veiculo": "Bahia Notícias",
-   "vistoEm": "2026-11-28",
-   "id": "n-timbalada-ensaio"
   },
   {
    "data": "2026-12-10",
@@ -3260,5 +3330,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-16 07:34"
+ "atualizado": "2026-12-16 10:22"
 }
