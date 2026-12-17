@@ -119,7 +119,7 @@
    "cat": "lil",
    "data": "2026-12-18",
    "inicio": "17:00",
-   "local": "Baiano Churrasqueiro, Pituba",
+   "local": "Bar do Jorge, Pituba",
    "nome": "Confra 30+ (mais de 10 anos de amizade)",
    "quem": "Sesianos",
    "status": "confirmado",
@@ -1071,6 +1071,24 @@
    "id": "n-agenda-fds-1012"
   },
   {
+   "data": "2026-12-17",
+   "fonte": "https://www.ibahia.com/agenda-cultural/psirico-e-ivete-zeca-alcione-e-aragao-liniker-e-muito-mais-veja-a-agenda-cultural-de-salvador-e-rms-394592",
+   "ordem": 2,
+   "resumo": "Na sexta (18), o Psi Gira recebe Ivete no Pelourinho, Tatau ensaia na Casa Rosa e Liniker canta na Fonte Nova. No sábado (19), Ivete se junta à OSBA no TCA; no domingo (20), a Timbalada ensaia no Candyall com ingressos esgotados.",
+   "tags": [
+    "psirico",
+    "ivete",
+    "timbalada",
+    "ensaios",
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Fim de semana tem Psirico com Ivete, Tatau, Liniker e Natal das Estrelas",
+   "veiculo": "iBahia",
+   "vistoEm": "2026-12-17",
+   "id": "n-agenda-fds-1712"
+  },
+  {
    "data": "2026-11-27",
    "fonte": "https://aloalobahia.com/noticias/2026/11/27/joao-gomes-mumuzinho-e-alpha-blondy-confira-os-shows-e-festas-do-fim-de-semana-em-salvador/",
    "ordem": 2,
@@ -1726,6 +1744,20 @@
    "id": "n-coral-ecumenico-natal"
   },
   {
+   "data": "2026-12-16",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/16/corrida-100-voce-esgota-ingressos-para-estreia-em-sao-paulo/",
+   "ordem": 6,
+   "resumo": "A estreia paulistana da Corrida 100% Você é no domingo (20), no Ibirapuera, com gravação de um novo audiovisual de Rafa e Pipo Marques. Recife, Fortaleza, Vitória e Rio já estão garantidas na próxima temporada.",
+   "tags": [
+    "bell",
+    "shows"
+   ],
+   "titulo": "Corrida de Bell esgota em São Paulo e confirma quatro cidades para 2027",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-17",
+   "id": "n-corrida-100-voce-sp-esgotada"
+  },
+  {
    "data": "2026-12-11",
    "fonte": "https://aloalobahia.com/noticias/2026/12/11/bell-marques-thiaguinho-e-ludmilla-corrida-vira-novo-negocio-de-artistas-e-transforma-salvador-em-palco-de-eventos-que-unem-esporte-e-musica/",
    "ordem": 3,
@@ -1766,6 +1798,19 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-02",
    "id": "n-crocodilo-ordem-desfile"
+  },
+  {
+   "data": "2026-12-16",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/16/camara-de-salvador-aprova-projeto-que-reconhece-danca-afro-como-patrimonio-cultural-da-cidade/",
+   "ordem": 7,
+   "resumo": "O projeto do vereador Sílvio Humberto passou por unanimidade na terça (15) e prevê incentivo a eventos, oficinas, grupos e mestres. Ainda falta a sanção do prefeito.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Câmara aprova Dança Afro como patrimônio cultural de Salvador",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-17",
+   "id": "n-danca-afro-patrimonio"
   },
   {
    "data": "2026-11-17",
@@ -2299,6 +2344,34 @@
    "id": "n-ivete-natal-estrelas"
   },
   {
+   "data": "2026-12-16",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/16/ivete-sangalo-puxara-trio-pipoca-na-sexta-feira-de-carnaval-em-salvador/",
+   "ordem": 1,
+   "resumo": "O desfile gratuito será em 5 de fevereiro, no circuito Barra-Ondina, e foi anunciado na quarta (16) em coletiva do banco patrocinador. O horário ainda não foi divulgado.",
+   "tags": [
+    "ivete",
+    "carnaval"
+   ],
+   "titulo": "Ivete vai puxar trio sem cordas na sexta de Carnaval",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-17",
+   "id": "n-ivete-pipoca-sexta-2027"
+  },
+  {
+   "data": "2026-12-17",
+   "fonte": "https://www.ibahia.com/diversao/nem-te-conto/ivete-sangalo-revela-diagnostico-de-pneumonia-e-afastamento-dos-treinos-fiquei-15-dias-naquela-394631",
+   "ordem": 4,
+   "resumo": "No primeiro episódio da série sobre a preparação para o Carnaval, lançado na quarta (16), a cantora explicou por que se afastou dos treinos por um tempo. Segundo ela, foram cerca de 15 dias de cuidado.",
+   "tags": [
+    "ivete",
+    "carnaval"
+   ],
+   "titulo": "Ivete conta em websérie que teve pneumonia e já está recuperada",
+   "veiculo": "iBahia",
+   "vistoEm": "2026-12-17",
+   "id": "n-ivete-pneumonia-webserie"
+  },
+  {
    "data": "2026-11-19",
    "fonte": "https://www.correio24horas.com.br/em-alta/ivete-sangalo-libera-previa-de-musica-e-da-pistas-sobre-aposta-para-o-carnaval-de-2027-1126",
    "ordem": 2,
@@ -2536,6 +2609,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-07",
    "id": "n-ludmilla-corrida-patamares"
+  },
+  {
+   "data": "2026-12-17",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/17/samba-enredo-da-mangueira-com-daniela-mercury-e-maria-bethania-lidera-reproducoes-no-spotify/",
+   "ordem": 3,
+   "resumo": "“Oyá Por Nós” é a faixa mais ouvida do álbum de sambas-enredo de 2027, com mais de 1,8 milhão de reproduções. A gravação também reúne Alcione e Leci Brandão.",
+   "tags": [
+    "daniela",
+    "carnaval"
+   ],
+   "titulo": "Samba da Mangueira com Daniela e Bethânia lidera no Spotify",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-17",
+   "id": "n-mangueira-oya-spotify"
   },
   {
    "data": "2026-12-03",
@@ -3382,6 +3469,19 @@
    "id": "n-virada-um-mes"
   },
   {
+   "data": "2026-12-17",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/17/carnaval-2027-prefeitura-de-salvador-inicia-vistoria-nos-circuitos-da-folia/",
+   "ordem": 8,
+   "resumo": "Equipes de 38 órgãos percorreram a Barra-Ondina na quarta (16) para avaliar riscos, rotas de fuga e iluminação. Nesta quinta (17), é a vez do Campo Grande e do Centro Histórico.",
+   "tags": [
+    "carnaval"
+   ],
+   "titulo": "Prefeitura começa a vistoriar os circuitos do Carnaval 2027",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-17",
+   "id": "n-vistoria-circuitos-2027"
+  },
+  {
    "data": "2026-12-10",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1245-blog-do-marrom-alem-de-bell-marques-festa-viva-bonfim-tera-a-presenca-de-tuca-fernandes",
    "ordem": 2,
@@ -3411,6 +3511,20 @@
    "id": "n-voce-e-a-paz-2026"
   },
   {
+   "data": "2026-12-17",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/17/pitty-e-joyce-melo-levam-premios-no-wme-awards-by-billboard-2026-para-a-bahia/",
+   "ordem": 5,
+   "resumo": "Pitty venceu em Música Mainstream com “Sobremesa”, e Joyce Melo, do Pagode Por Elas, foi a Empreendedora Musical. A cerimônia de quarta (16), em São Paulo, teve apresentação de Daniela Mercury.",
+   "tags": [
+    "daniela",
+    "cultura"
+   ],
+   "titulo": "Pitty e Joyce Melo levam prêmios do WME Awards para a Bahia",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-17",
+   "id": "n-wme-pitty-joyce-melo"
+  },
+  {
    "data": "2026-12-04",
    "fonte": "https://www.correio24horas.com.br/salvador/de-buchada-a-hamburguer-vegano-de-jaca-feira-em-salvador-tera-sabores-de-toda-a-bahia-1126",
    "img": "cards/feira-agricultura-familiar.jpg",
@@ -3438,5 +3552,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-16 16:22"
+ "atualizado": "2026-12-17 10:22"
 }
