@@ -1026,6 +1026,19 @@
  ],
  "news": [
   {
+   "data": "2026-12-17",
+   "fonte": "https://bahia.ba/salvador/carnaval-2027-prefeitura-explica-mudancas-no-calendario-e-na-abertura/",
+   "ordem": 4,
+   "resumo": "Bruno Reis admitiu antecipar a abertura oficial de quinta para quarta, mas a Prefeitura nega dias extras de festa. O Pipoco sai da terça para a sexta do pré-Carnaval por causa da festa de Iemanjá.",
+   "tags": [
+    "carnaval"
+   ],
+   "titulo": "Abertura do Carnaval 2027 pode ser na quarta, e Pipoco muda de dia",
+   "veiculo": "bahia.ba",
+   "vistoEm": "2026-12-17",
+   "id": "n-abertura-carnaval-quarta"
+  },
+  {
    "data": "2026-12-15",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1261-agora-e-oficial-pierrinho-onassis-assume-o-afrodisiaco",
    "ordem": 4,
@@ -1156,6 +1169,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-16",
    "id": "n-anitta-explica-cordas"
+  },
+  {
+   "data": "2026-12-17",
+   "fonte": "https://www.correio24horas.com.br/carnaval/bloco-da-anitta-em-salvador-inicia-venda-de-abadas-confira-valores-1226",
+   "ordem": 5,
+   "resumo": "Os abadás da pré-venda custavam R$ 250 (meia solidária) e R$ 500 (inteira), mais taxas. A venda geral começa em 18/12, ao meio-dia, na Ingresse, e o trio deve sair às 21h de 5 de fevereiro, do Farol da Barra.",
+   "tags": [
+    "carnaval"
+   ],
+   "titulo": "Pré-venda do bloco da Anitta esgota; venda geral abre na sexta",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-17",
+   "id": "n-anitta-pre-venda-esgotada"
   },
   {
    "data": "2026-12-01",
@@ -1296,6 +1322,20 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-11",
    "id": "n-brown-desiste-acao-mano-brown"
+  },
+  {
+   "data": "2026-12-17",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86575-carlinhos-brown-anuncia-jota-quest-como-convidados-do-1o-sarau-do-brown-de-2027",
+   "ordem": 1,
+   "resumo": "A banda de Rogério Flausino estreia no projeto de Carlinhos Brown, no Candyall Guetho Square. Os ingressos já estão no Sympla, a partir de R$ 150.",
+   "tags": [
+    "ensaios",
+    "shows"
+   ],
+   "titulo": "Jota Quest é o convidado do Sarau du Brown de 10 de janeiro",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-17",
+   "id": "n-brown-jota-quest-sarau"
   },
   {
    "data": "2026-12-08",
@@ -1995,6 +2035,19 @@
    "id": "n-escultura-chocolate-percussionista"
   },
   {
+   "data": "2026-12-16",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/16/salvador-recebe-exposicao-gratuita-com-registros-ineditos-da-festas-populares-da-bahia/",
+   "ordem": 7,
+   "resumo": "“Desvio Poético” reúne cerca de 32 imagens em preto e branco de Juca Gonçalves na Galeria Prova do Artista. Abre nesta quinta (17), às 19h, e fica até 16 de janeiro.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Fotos de festas populares da Bahia ganham mostra grátis no Rio Vermelho",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-17",
+   "id": "n-expo-juca-goncalves"
+  },
+  {
    "data": "2026-12-15",
    "fonte": "https://aloalobahia.com/noticias/2026/12/15/festa-preciosa-reune-sambaiana-alinne-rosa-e-sofia-pitta-nesta-sexta-18-no-pelourinho/",
    "ordem": 4,
@@ -2429,21 +2482,6 @@
    "id": "n-ivete-reencontra-bell-sp"
   },
   {
-   "data": "2026-12-04",
-   "fonte": "https://aloalobahia.com/noticias/2026/12/04/ivete-sangalo-apresenta-novas-musicas-para-o-carnaval-2027-em-onibus-panoramico-pelas-ruas-de-salvador-veja-video/",
-   "ordem": 1,
-   "resumo": "Num tour de teto aberto que passou pelo circuito Barra-Ondina na sexta (4), Ivete cantou três músicas novas para 2027 — “Salvador City”, “Carnaval com Você” e “Ombrinho pro Lado” — e revelou o tema “Geleia Elétrica”, inspirado na Tropicália.",
-   "tags": [
-    "ivete",
-    "lancamento",
-    "carnaval"
-   ],
-   "titulo": "Ivete apresenta “Salvador City” em ônibus pela cidade; lançamento em 11/12",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-05",
-   "id": "n-ivete-salvador-city"
-  },
-  {
    "data": "2026-12-11",
    "fonte": "https://aloalobahia.com/noticias/2026/12/11/ivete-sangalo-lanca-salvador-city-sua-aposta-para-o-carnaval-2027-em-homenagem-a-capital-baiana/",
    "ordem": 1,
@@ -2457,6 +2495,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-11",
    "id": "n-ivete-salvador-city-lancada"
+  },
+  {
+   "data": "2026-12-04",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/04/ivete-sangalo-apresenta-novas-musicas-para-o-carnaval-2027-em-onibus-panoramico-pelas-ruas-de-salvador-veja-video/",
+   "ordem": 1,
+   "resumo": "Num tour de teto aberto que passou pelo circuito Barra-Ondina na sexta (4), Ivete cantou três músicas novas para 2027 — “Salvador City”, “Carnaval com Você” e “Ombrinho pro Lado” — e revelou o tema “Geleia Elétrica”, inspirado na Tropicália.",
+   "tags": [
+    "ivete",
+    "lancamento",
+    "carnaval"
+   ],
+   "titulo": "Ivete apresenta “Salvador City” em ônibus pela cidade; lançamento em 11/12",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-ivete-salvador-city"
   },
   {
    "data": "2026-11-25",
@@ -2695,20 +2748,6 @@
    "id": "n-margareth-lazzo-concha"
   },
   {
-   "data": "2026-12-04",
-   "fonte": "https://aloalobahia.com/noticias/2026/12/04/maria-rita-apresenta-novo-show-redescobrir-vol-2-em-salvador-ingressos-custam-a-partir-de-r-150/",
-   "ordem": 4,
-   "resumo": "O show é na sexta (11), às 19h, na Concha Acústica do TCA; ingressos a partir de R$ 150 (meia) pelo Sympla e na bilheteria, com opção solidária mediante 1 kg de alimento.",
-   "tags": [
-    "shows",
-    "cultura"
-   ],
-   "titulo": "Maria Rita traz “Redescobrir Vol. 2” à Concha em 11/12",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-05",
-   "id": "n-maria-rita-concha"
-  },
-  {
    "data": "2026-12-11",
    "fonte": "https://aloalobahia.com/noticias/2026/12/11/maria-rita-lota-concha-acustica-durante-show-em-salvador/",
    "ordem": 4,
@@ -2721,6 +2760,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-12",
    "id": "n-maria-rita-concha-lotada"
+  },
+  {
+   "data": "2026-12-04",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/04/maria-rita-apresenta-novo-show-redescobrir-vol-2-em-salvador-ingressos-custam-a-partir-de-r-150/",
+   "ordem": 4,
+   "resumo": "O show é na sexta (11), às 19h, na Concha Acústica do TCA; ingressos a partir de R$ 150 (meia) pelo Sympla e na bilheteria, com opção solidária mediante 1 kg de alimento.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Maria Rita traz “Redescobrir Vol. 2” à Concha em 11/12",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-maria-rita-concha"
   },
   {
    "data": "2026-12-04",
@@ -2760,6 +2813,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-04",
    "id": "n-mercado-santa-barbara-paineis"
+  },
+  {
+   "data": "2026-12-17",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/17/metro-de-salvador-tera-horario-estendido-para-shows-de-liniker-e-encontro-de-samba-na-fonte-nova/",
+   "ordem": 6,
+   "resumo": "O horário estendido atende Liniker, em 18/12, e o encontro de Zeca Pagodinho, Alcione e Jorge Aragão, em 19/12. Depois dos shows, o embarque será só pela estação Campo da Pólvora.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Metrô roda até 0h30 nos shows da Fonte Nova na sexta e no sábado",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-17",
+   "id": "n-metro-liniker-samba"
   },
   {
    "data": "2026-12-16",
@@ -3037,6 +3103,19 @@
   },
   {
    "data": "2026-12-16",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/16/camarote-planeta-band-muda-formato-no-carnaval-de-salvador-2027-e-nao-vendera-ingressos/",
+   "ordem": 8,
+   "resumo": "O espaço do circuito Barra-Ondina não venderá ingressos nesta edição, por causa de mudanças no local que o recebia. A organização prevê retomar o modelo habitual em 2028.",
+   "tags": [
+    "carnaval"
+   ],
+   "titulo": "Camarote Planeta Band será só para convidados em 2027",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-17",
+   "id": "n-planeta-band-convidados"
+  },
+  {
+   "data": "2026-12-16",
    "fonte": "https://aloalobahia.com/noticias/2026/12/16/porto-da-barra-tera-proibicao-de-churrasqueiras-e-som-e-horario-de-utilizacao-limitado-ate-as-23h/",
    "ordem": 5,
    "resumo": "O prefeito Bruno Reis anunciou também o limite de funcionamento até as 23h, quando a energia do local será desligada. A matéria não informa a data de início das regras.",
@@ -3047,6 +3126,22 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-16",
    "id": "n-porto-da-barra-regras"
+  },
+  {
+   "data": "2026-12-17",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1272-blog-do-marrom-primeiro-ensaio-do-psirico-com-ivete-sangalo-ed-city-rachel-reis-e-filipe-escandurras",
+   "ordem": 2,
+   "resumo": "Eles se juntam a Ivete no ensaio do Psirico desta sexta (18), às 19h, na Praça das Artes, no Pelourinho, com abertura da banda Orisun Agbárà. Ingressos pelo Meu Bilhete.",
+   "tags": [
+    "psirico",
+    "ivete",
+    "ensaios",
+    "shows"
+   ],
+   "titulo": "Psi Gira terá também Ed City, Rachel Reis e Escandurras",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-17",
+   "id": "n-psi-gira-convidados"
   },
   {
    "data": "2026-12-11",
@@ -3256,6 +3351,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-09",
    "id": "n-saulo-audiovisual-paripe"
+  },
+  {
+   "data": "2026-12-16",
+   "fonte": "https://www.correio24horas.com.br/em-alta/show-de-shakira-em-salvador-esta-ameacado-venda-de-ingressos-e-suspensa-em-meio-a-crise-1226",
+   "ordem": 3,
+   "resumo": "A interrupção, na quarta (16), veio em meio à saída de produtoras da turnê brasileira. Até a publicação, não havia anúncio oficial de cancelamento do show de 6 de janeiro na Fonte Nova.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Venda de ingressos para Shakira em Salvador é suspensa",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-17",
+   "id": "n-shakira-vendas-suspensas"
   },
   {
    "data": "2026-12-11",
@@ -3552,5 +3660,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-17 10:22"
+ "atualizado": "2026-12-17 16:22"
 }
