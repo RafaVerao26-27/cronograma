@@ -401,17 +401,29 @@
    "id": "abre-alas-saulo-timbalada"
   },
   {
-   "adicionadoEm": "2026-12-11",
-   "data": "2026-12-11",
-   "dataFim": "2026-12-13",
-   "fonte": "https://www.metro1.com.br/noticias/cultura/192677,maria-rita-nattan-carlinhos-brown-e-mais-confira-a-agenda-cultural-deste-fim-de-semana-em-salvador",
-   "link": "https://bileto.sympla.com.br/event/130692",
-   "local": "CAIXA Cultural, Rua Carlos Gomes",
-   "nome": "Assucena e Catto",
-   "quando": "Sex 20h; sáb 17h e 20h; dom 19h",
-   "tipo": "musica",
-   "valor": "A partir de R$ 15",
-   "id": "assucena-catto"
+   "adicionadoEm": "2026-12-18",
+   "atracoes": "Alexandre Peixe",
+   "data": "2026-12-25",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "inicio": "16:00",
+   "local": "Cerimonial Conceição da Praia, Comércio",
+   "nome": "Axézin de Natal – Alexandre Peixe",
+   "obs": "Informações no Instagram @axezin_oficial",
+   "tipo": "axe",
+   "id": "axezin-de-natal-2026"
+  },
+  {
+   "adicionadoEm": "2026-12-18",
+   "atracoes": "Sarajane, DJs e convidados",
+   "data": "2026-12-27",
+   "fonte": "https://www.salvadordabahia.com/eventos/sarajane-apresenta-bailinho-axe-pra-voce/",
+   "local": "Largo Tereza Batista, Pelourinho",
+   "nome": "Bailinho Axé Pra Você – Sarajane",
+   "obs": "Axé das antigas; sujeito à lotação. Horário a confirmar. Em 10/01 coincide com o Circuito de Mainha",
+   "quando": "Domingos 27/12 e 10/01",
+   "tipo": "axe",
+   "valor": "Gratuito",
+   "id": "bailinho-axe-sarajane"
   },
   {
    "adicionadoEm": "2026-12-14",
@@ -472,16 +484,6 @@
   },
   {
    "adicionadoEm": "2026-11-28",
-   "data": "2026-12-13",
-   "fonte": "https://muitainformacao.com.br/cultura/carlinhos-brown-anuncia-xand-aviao-para-a-abertura-do-sarau-du-brown-em-salvador/",
-   "inicio": "16:00",
-   "local": "Candyall Guetho Square",
-   "nome": "Sarau du Brown (estreia, com Xand Avião e Os Garotin)",
-   "tipo": "musica",
-   "id": "c2"
-  },
-  {
-   "adicionadoEm": "2026-11-28",
    "data": "2026-12-30",
    "dataFim": "2027-01-03",
    "fonte": "https://www.correio24horas.com.br/salvador/daniela-mercury-confirma-por-do-som-no-dia-1-de-janeiro-de-2027-no-farol-da-barra-1126",
@@ -531,18 +533,29 @@
    "id": "canto-da-sereiona"
   },
   {
-   "adicionadoEm": "2026-12-11",
-   "atracoes": "Juliana Ribeiro e convidados",
-   "data": "2026-12-13",
-   "fonte": "https://www.metro1.com.br/noticias/cultura/192677,maria-rita-nattan-carlinhos-brown-e-mais-confira-a-agenda-cultural-deste-fim-de-semana-em-salvador",
-   "inicio": "12:30",
-   "link": "https://www.sympla.com.br/evento/culinaria-musical-13-dez-com-juliana-ribeiro-taian-riachao-e-lazzo-matumbi/3665049",
-   "local": "Casa Rosa, Rio Vermelho",
-   "nome": "Culinária Musical com Juliana Ribeiro",
-   "obs": "Última edição de 2026",
+   "adicionadoEm": "2026-12-18",
+   "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
+   "link": "https://clubedosamba.com/ingressos/",
+   "local": "Terreiro de Jesus, Pelourinho",
+   "nome": "Clube do Samba",
+   "obs": "Ingresso no site ou no local; horário a confirmar",
+   "quando": "Terça a sábado",
+   "tipo": "bar",
+   "valor": "R$ 30",
+   "id": "clube-do-samba-pelo"
+  },
+  {
+   "adicionadoEm": "2026-12-18",
+   "atracoes": "Samba Chula Poder do Samba, Samba Duro Hody Bamba e Samba do Boi Boca de Ouro",
+   "data": "2026-12-20",
+   "fonte": "https://www.salvadordabahia.com/eventos/coletivo-nosso-kilombo-promove-cortejo-em-celebracao-a-festa-de-sao-tome/",
+   "inicio": "16:00",
+   "local": "Praça Dorival Caymmi, Itapuã, até o Cruzeiro de Piatã",
+   "nome": "Cortejo da Festa de São Tomé (Nosso Kilombo)",
+   "obs": "Concentração às 16h; programação das 17h30 às 23h30. Mesmo dia da piscina na casa de Ganem",
    "tipo": "samba",
-   "valor": "R$ 40",
-   "id": "culinaria-musical-juliana"
+   "valor": "Gratuito",
+   "id": "cortejo-sao-tome-2026"
   },
   {
    "adicionadoEm": "2026-12-14",
@@ -595,18 +608,16 @@
    "id": "enxaguada-yemanja-2027"
   },
   {
-   "adicionadoEm": "2026-12-04",
-   "atracoes": "Feira com mais de 20 artistas, discotecagem de vinil, acarajé, tarot e roda de bordado",
-   "data": "2026-12-12",
-   "dataFim": "2026-12-13",
-   "fonte": "https://atarde.com.br/cultura/festival-gratuito-reune-arte-musica-e-criatividade-em-salvador-1411312",
-   "inicio": "15:00",
-   "local": "Ativa Atelier Livre, Rua Tupinambás, 423, Rio Vermelho",
-   "nome": "Festiva – Feira de Arte e Afins (8ª edição)",
-   "obs": "Das 15h às 21h nos dois dias",
-   "tipo": "passeio",
-   "valor": "Gratuito",
-   "id": "festiva-feira-arte"
+   "adicionadoEm": "2026-12-18",
+   "atracoes": "Samba ao vivo",
+   "fonte": "https://jornalgrandebahia.com.br/2026/02/salvador-casaria-lanca-feijoada-com-sambinha-aos-sabados-no-palacete-tirachapeu/",
+   "local": "Casaria, Palacete Tirachapéu, Rua Chile, Centro Histórico",
+   "nome": "Feijoada com sambinha no Casaria",
+   "obs": "Preço divulgado em fev/2026; confirmar antes de ir",
+   "quando": "Sábados, 12h às 16h",
+   "tipo": "bar",
+   "valor": "R$ 115 (com sobremesa e caipirinha de boas-vindas)",
+   "id": "feijoada-casaria"
   },
   {
    "adicionadoEm": "2026-12-14",
@@ -622,18 +633,6 @@
    "tipo": "arlivre",
    "valor": "Gratuito",
    "id": "festival-do-parque-2027"
-  },
-  {
-   "adicionadoEm": "2026-11-30",
-   "atracoes": "Jairo Barboza, Roberta Leal e outros",
-   "data": "2026-12-12",
-   "dataFim": "2026-12-13",
-   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
-   "local": "Largo da Mariquita, Rio Vermelho",
-   "nome": "Festival de Forró de Salvador",
-   "tipo": "arlivre",
-   "valor": "Gratuito",
-   "id": "forro-rio-vermelho"
   },
   {
    "adicionadoEm": "2026-12-07",
@@ -670,20 +669,6 @@
    "id": "heranca-de-batuque"
   },
   {
-   "adicionadoEm": "2026-12-11",
-   "atracoes": "Band'Aiyê e convidados",
-   "data": "2026-12-13",
-   "fonte": "https://www.metro1.com.br/noticias/cultura/192677,maria-rita-nattan-carlinhos-brown-e-mais-confira-a-agenda-cultural-deste-fim-de-semana-em-salvador",
-   "inicio": "16:00",
-   "link": "https://meubilhete.com.br/52-festival-de-musica-negra-do-ile-aiye",
-   "local": "Senzala do Barro Preto, Curuzu (Liberdade)",
-   "nome": "52º Festival de Música Negra do Ilê Aiyê – Final",
-   "obs": "Portões às 15h30",
-   "tipo": "musica",
-   "valor": "A partir de R$ 25",
-   "id": "ile-festival-musica-negra"
-  },
-  {
    "adicionadoEm": "2026-11-30",
    "atracoes": "Ivete Sangalo e Orquestra Sinfônica da Bahia",
    "data": "2026-12-19",
@@ -694,6 +679,18 @@
    "obs": "Beneficente (Martagão Gesteira). Ingressos no Sympla e bilheteria do TCA",
    "tipo": "axe",
    "id": "ivete-natal-estrelas"
+  },
+  {
+   "adicionadoEm": "2026-12-18",
+   "atracoes": "Jammil e Uma Noites",
+   "data": "2026-12-27",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "local": "Ponta de Humaitá, Cidade Baixa",
+   "nome": "Vamos Ver o Pôr do Sol – Jammil e Uma Noites",
+   "obs": "Horário a confirmar no Instagram @bandajammil",
+   "tipo": "arlivre",
+   "valor": "Gratuito",
+   "id": "jammil-por-do-sol-2712"
   },
   {
    "adicionadoEm": "2026-12-07",
@@ -730,17 +727,6 @@
    "obs": "Axé das antigas; mesmo dia do ensaio da Timbalada",
    "tipo": "axe",
    "id": "luiz-caldas-magia"
-  },
-  {
-   "adicionadoEm": "2026-11-30",
-   "atracoes": "Márcia Freire",
-   "data": "2026-12-13",
-   "fonte": "https://www.salvadordabahia.com/eventos/marcia-freire-apresenta-minha-historia/",
-   "inicio": "15:00",
-   "local": "Pátio da Ordem Terceira, Pelourinho",
-   "nome": "Márcia Freire apresenta \"Minha História\"",
-   "tipo": "axe",
-   "id": "marcia-freire"
   },
   {
    "adicionadoEm": "2026-12-07",
@@ -791,16 +777,27 @@
    "id": "navegantes-boa-viagem"
   },
   {
-   "adicionadoEm": "2026-12-11",
-   "atracoes": "Orquestra Afrosinfônica, Mateus Aleluia, Mayra Andrade, Alessandra Leão, Gerônimo Santana, Márcia Short, Sapopemba",
-   "data": "2026-12-10",
-   "dataFim": "2026-12-13",
-   "fonte": "https://bnews.com.br/noticias/cultura/bnews-cult-maria-rita-nattan-leo-santana-e-carlinhos-brown-agitam-o-fim-de-semana-em-salvador.html",
-   "local": "MUNCAB, Centro Histórico",
-   "nome": "Festival Paisagem Sonora 2026",
+   "adicionadoEm": "2026-12-18",
+   "atracoes": "Final do concurso Deusa do Ébano 2027",
+   "data": "2027-01-16",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/11/ile-aiye-define-finalistas-do-concurso-que-vai-eleger-a-proxima-deusa-do-ebano/",
+   "local": "Senzala do Barro Preto, Curuzu (a confirmar)",
+   "nome": "46ª Noite da Beleza Negra do Ilê Aiyê (Deusa do Ébano)",
+   "obs": "Horário e local ainda sem confirmação do Ilê. Mesmo dia do ensaio de Claudia Leitte (14h)",
    "tipo": "musica",
-   "valor": "Gratuito",
-   "id": "paisagem-sonora-2026"
+   "id": "noite-beleza-negra-2027"
+  },
+  {
+   "adicionadoEm": "2026-12-18",
+   "atracoes": "Orquestra Sinfônica da Bahia, Angela Velloso e Hiran",
+   "data": "2027-01-09",
+   "fonte": "https://www.salvadordabahia.com/eventos/osba-apresenta-osbrega-concerto-do-amor-volume-4/",
+   "inicio": "19:00",
+   "local": "Concha Acústica do TCA, Campo Grande",
+   "nome": "OSBREGA – Concerto do Amor, volume 4",
+   "obs": "Clássicos do brega com orquestra; ingressos no Instagram da OSBA",
+   "tipo": "musica",
+   "id": "osbrega-vol4-2027"
   },
   {
    "adicionadoEm": "2026-12-04",
@@ -863,6 +860,19 @@
    "id": "reveillon-baluarte"
   },
   {
+   "adicionadoEm": "2026-12-18",
+   "atracoes": "Banjo Novo e Tiee",
+   "data": "2026-12-31",
+   "fonte": "https://atarde.com.br/cultura/banjo-novo-e-tiee-comandam-reveillon-com-samba-em-salvador-1412984",
+   "inicio": "21:30",
+   "local": "Vila Caramuru, Rio Vermelho",
+   "nome": "Réveillon Banjo Novo – O Nosso Réveillon",
+   "obs": "Portões às 20h; vendas no Meu Bilhete",
+   "tipo": "samba",
+   "valor": "Arena R$ 150 (meia) / R$ 300; varanda open bar R$ 390 (1º lote)",
+   "id": "reveillon-banjo-novo"
+  },
+  {
    "adicionadoEm": "2026-12-14",
    "data": "2026-12-31",
    "fonte": "https://atarde.com.br/verao/do-gratuito-ao-luxo-veja-festas-para-curtir-o-reveillon-em-salvador-1408667",
@@ -885,16 +895,16 @@
    "id": "reveillon-guarajuba"
   },
   {
-   "adicionadoEm": "2026-12-11",
-   "atracoes": "Márcia Castro, Didá, Márcia Short, Mayra Andrade",
-   "data": "2026-12-12",
-   "fonte": "https://www.metro1.com.br/noticias/cultura/192677,maria-rita-nattan-carlinhos-brown-e-mais-confira-a-agenda-cultural-deste-fim-de-semana-em-salvador",
-   "local": "Praça Maria Felipa (em frente ao Mercado Modelo), Comércio",
-   "nome": "Márcia Castro – Roda de Samba Reggae",
-   "obs": "Horário a confirmar",
-   "tipo": "arlivre",
-   "valor": "Gratuito",
-   "id": "samba-reggae-marcia-castro"
+   "adicionadoEm": "2026-12-18",
+   "data": "2026-12-27",
+   "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
+   "link": "https://www.meubilhete.com.br/samba-de-quinta-em-alto-mar",
+   "local": "Terminal Marítimo de Salvador",
+   "nome": "Samba de Quinta em Alto-Mar",
+   "obs": "Horário de embarque a confirmar",
+   "tipo": "passeio",
+   "valor": "R$ 300 a R$ 400 (open bar)",
+   "id": "samba-quinta-alto-mar"
   },
   {
    "adicionadoEm": "2026-12-14",
@@ -909,16 +919,15 @@
    "id": "samba-saboeiro-yemanja"
   },
   {
-   "adicionadoEm": "2026-12-07",
-   "atracoes": "Sambaiana",
-   "data": "2026-12-12",
-   "fonte": "https://www.salvadordabahia.com/eventos/sambaiana-celebra-7-anos/",
-   "inicio": "22:00",
-   "link": "https://bileto.sympla.com.br/event/130339/d/429613/s/2773045",
-   "local": "Pátio Viração da Casa Rosa, Rio Vermelho",
-   "nome": "Sambaiana celebra 7 anos",
-   "tipo": "samba",
-   "id": "sambaiana-7-anos"
+   "adicionadoEm": "2026-12-18",
+   "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
+   "local": "Tonha Preta, Rio Vermelho",
+   "nome": "Samba no Tonha Preta",
+   "obs": "Horário a confirmar",
+   "quando": "Sextas e sábados",
+   "tipo": "bar",
+   "valor": "R$ 15",
+   "id": "samba-tonha-preta"
   },
   {
    "adicionadoEm": "2026-12-11",
@@ -959,33 +968,6 @@
    "id": "som-de-jorge"
   },
   {
-   "adicionadoEm": "2026-12-07",
-   "atracoes": "12/12: Márcia Castro com Didá e Márcia Short; 13/12: Josyara",
-   "data": "2026-12-12",
-   "dataFim": "2026-12-13",
-   "fonte": "https://www.salvadordabahia.com/eventos/6a-edicao-do-festival-ssa-mapping-confira-programacao/",
-   "inicio": "16:00",
-   "local": "Praça Maria Felipa, Comércio (projeções no Mercado Modelo)",
-   "nome": "Festival SSA Mapping (6ª edição)",
-   "obs": "Videomapping 19h, shows 21h",
-   "tipo": "arlivre",
-   "valor": "Gratuito",
-   "id": "ssa-mapping-2026"
-  },
-  {
-   "adicionadoEm": "2026-12-11",
-   "atracoes": "Psirico, Alinne Rosa, Filhos de Jorge, Igor Kannário, Milsinho Toque Dez, Samba Trator, Selakuatro, Soteropolitano, Léo Santana",
-   "data": "2026-12-13",
-   "fonte": "https://www.correio24horas.com.br/salvador/leo-santana-kannario-e-psirico-vao-comandar-festa-gratuita-na-barra-1226",
-   "inicio": "13:00",
-   "local": "Circuito Barra–Ondina (Farol da Barra → Clube Espanhol)",
-   "nome": "Super Bololô 2026 (6 anos da Salvador FM)",
-   "obs": "Trios na orla com Psirico; mesmo dia da Lancha",
-   "tipo": "arlivre",
-   "valor": "Gratuito",
-   "id": "super-bololo-2026"
-  },
-  {
    "adicionadoEm": "2026-12-04",
    "atracoes": "Timbalada, com Denny Denan e Buja Ferreira",
    "data": "2027-01-03",
@@ -996,6 +978,18 @@
    "obs": "Mesmo dia do show de Dani na Virada",
    "tipo": "ensaio",
    "id": "timbalada-0301"
+  },
+  {
+   "adicionadoEm": "2026-12-18",
+   "atracoes": "Ivete Sangalo, Bell Marques, Jorge & Mateus, Dennis e Tony Salles",
+   "data": "2026-12-31",
+   "fonte": "https://aloalobahia.com/noticias/2026/11/04/festival-virada-salvador-2027-tera-ivete-bell-marques-jorge-confira-programacao/",
+   "local": "Arena O Canto da Cidade, Boca do Rio",
+   "nome": "Réveillon da Virada Salvador com Ivete e Bell",
+   "obs": "Durval Lelys toca na abertura, em 30/12. Horários a confirmar",
+   "tipo": "axe",
+   "valor": "Gratuito",
+   "id": "virada-ivete-bell-3112"
   },
   {
    "adicionadoEm": "2026-12-14",
@@ -1311,6 +1305,20 @@
    "id": "n-bell-corrida-100-voce"
   },
   {
+   "data": "2026-12-17",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/17/teatro-castro-alves-recebe-espetaculo-que-celebra-o-axe-music-e-o-carnaval-de-salvador/",
+   "ordem": 5,
+   "resumo": "A MARÉ Companhia de Dança apresenta 12 sucessos do axé com a Orquestra de Câmara de Salvador ao vivo, em 27 de fevereiro, às 20h, na Sala Principal. A matéria não informa os ingressos.",
+   "tags": [
+    "cultura",
+    "shows"
+   ],
+   "titulo": "Espetáculo de dança “BRAFRICA” leva o axé ao TCA em fevereiro",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-18",
+   "id": "n-brafrica-tca"
+  },
+  {
    "data": "2026-12-10",
    "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86505-equipe-de-carlinhos-brown-desiste-de-acao-contra-registro-da-marca-mano-brown",
    "ordem": 5,
@@ -1405,6 +1413,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-04",
    "id": "n-buja-musica-cura"
+  },
+  {
+   "data": "2026-12-17",
+   "fonte": "https://www.bnews.com.br/noticias/entretenimento/caetano-veloso-recebe-titulo-de-doutor-honoris-causa-da-ufrj.html",
+   "ordem": 8,
+   "resumo": "O Conselho Universitário aprovou a homenagem por unanimidade na quinta (17). O reitor Roberto Medronho destacou a obra do baiano e sua defesa da democracia.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "UFRJ concede título de doutor honoris causa a Caetano Veloso",
+   "veiculo": "BNews",
+   "vistoEm": "2026-12-18",
+   "id": "n-caetano-honoris-causa-ufrj"
   },
   {
    "data": "2026-11-27",
@@ -1851,20 +1872,6 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-17",
    "id": "n-danca-afro-patrimonio"
-  },
-  {
-   "data": "2026-11-17",
-   "fonte": "https://aloalobahia.com/noticias/2026/11/17/daniela-mercury-anuncia-lancamento-de-versao-de-samba-enredo-da-mangueira-nesta-sexta-feira/",
-   "ordem": 5,
-   "resumo": "A cantora lançou em 20/11 sua versão de “Oyá Por Nós”, samba que ela ajudou a defender na disputa da escola e que homenageia a orixá Oyá.",
-   "tags": [
-    "daniela",
-    "lancamento"
-   ],
-   "titulo": "Daniela grava sua versão do samba-enredo da Mangueira 2027",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-11-29",
-   "id": "n-dani-mangueira"
   },
   {
    "data": "2026-12-13",
@@ -2370,6 +2377,20 @@
    "id": "n-ivete-coreografia"
   },
   {
+   "data": "2026-12-17",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/17/de-surpresa-ivete-sangalo-corre-pelo-centro-de-salvador-e-apresenta-futuro-circuito-de-mainha/",
+   "ordem": 4,
+   "resumo": "No primeiro episódio da websérie, a cantora passa pela Contorno, Elevador Lacerda e Mercado Modelo e para para fotos com turistas. O trio sai em 10 de janeiro.",
+   "tags": [
+    "ivete",
+    "carnaval"
+   ],
+   "titulo": "Ivete corre pelo Comércio e mostra o trajeto do Circuito de Mainha",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-18",
+   "id": "n-ivete-corre-circuito-mainha"
+  },
+  {
    "data": "2026-12-01",
    "fonte": "https://www.correio24horas.com.br/em-alta/ivete-sangalo-surpreende-fas-ao-correr-pelas-ruas-de-salvador-e-interage-com-moradores-veja-video-1226",
    "ordem": 1,
@@ -2731,6 +2752,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-04",
    "id": "n-marcia-freire-morro"
+  },
+  {
+   "data": "2026-12-18",
+   "fonte": "https://www.bnews.com.br/noticias/entretenimento/marcio-victor-explica-conexao-com-chico-buarque-em-novo-projeto-vi-a-minha-historia.html",
+   "ordem": 1,
+   "resumo": "A faixa do vocalista do Psirico está no segundo volume do projeto “Chico 2.0”, que chega às plataformas nesta sexta (18). Ele contou que se reconheceu na história da canção.",
+   "tags": [
+    "psirico",
+    "lancamento"
+   ],
+   "titulo": "Márcio Victor regrava “Até o Fim”, de Chico Buarque, em versão pagodão",
+   "veiculo": "BNews",
+   "vistoEm": "2026-12-18",
+   "id": "n-marcio-victor-chico-2-0"
   },
   {
    "data": "2026-11-29",
@@ -3115,6 +3150,19 @@
    "id": "n-planeta-band-convidados"
   },
   {
+   "data": "2026-12-17",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/17/sem-caixa-de-som-e-sem-garrafa-de-vidro-novas-regras-para-o-porto-da-barra-comecam-a-valer-nesta-sexta-18/",
+   "ordem": 3,
+   "resumo": "Do Morro do Cristo ao Porto da Barra, ficam proibidos objetos de vidro e caixas de som fora de eventos licenciados, e churrasqueiras só com autorização. A fiscalização é da Semop.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Regras novas na praia da Barra começam a valer nesta sexta",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-18",
+   "id": "n-porto-da-barra-decreto"
+  },
+  {
    "data": "2026-12-16",
    "fonte": "https://aloalobahia.com/noticias/2026/12/16/porto-da-barra-tera-proibicao-de-churrasqueiras-e-som-e-horario-de-utilizacao-limitado-ate-as-23h/",
    "ordem": 5,
@@ -3230,6 +3278,20 @@
    "id": "n-reveillon-2027-agenda"
   },
   {
+   "data": "2026-12-18",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/18/reveillon-de-itacare-tera-shows-gratuitos-de-timbalada-la-furia-e-samba-trator-veja-programacao/",
+   "ordem": 6,
+   "resumo": "A banda se apresenta em 30 de dezembro, na Praia da Coroinha. No dia 31, a festa tem Samba Trator, La Fúria e queima de fogos.",
+   "tags": [
+    "timbalada",
+    "shows"
+   ],
+   "titulo": "Timbalada toca de graça no Réveillon de Itacaré",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-18",
+   "id": "n-reveillon-itacare-timbalada"
+  },
+  {
    "data": "2026-12-05",
    "fonte": "https://aloalobahia.com/noticias/2026/12/05/salvador-recebe-maior-feira-de-chocolate-do-mundo-na-proxima-semana-com-entrada-gratuita-confira-programacao/",
    "ordem": 1,
@@ -3241,6 +3303,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-05",
    "id": "n-salon-du-chocolat-ssa"
+  },
+  {
+   "data": "2026-12-18",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/18/samba-de-quinta-anuncia-festa-em-alto-mar-e-edicao-especial-na-lavagem-do-bonfim/",
+   "ordem": 7,
+   "resumo": "A festa a bordo, all inclusive, sai do Terminal Náutico em 27 de dezembro, com ingressos no Meu Bilhete. Em 14 de janeiro, o samba é no pátio da paróquia de Santo Antônio Além do Carmo, com vendas na Shotgun.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Samba de Quinta terá festa em alto-mar e edição na Lavagem do Bonfim",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-18",
+   "id": "n-samba-de-quinta-alto-mar"
   },
   {
    "data": "2026-11-30",
@@ -3351,6 +3427,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-09",
    "id": "n-saulo-audiovisual-paripe"
+  },
+  {
+   "data": "2026-12-18",
+   "fonte": "https://www.bnews.com.br/noticias/entretenimento/equipe-de-shakira-deixa-o-brasil-em-meio-a-crise-da-turne-e-desabafa-muito-sentidos.html",
+   "ordem": 2,
+   "resumo": "Os técnicos foram embora depois do cancelamento do Réveillon em Balneário Camboriú (SC). Até a publicação, não havia confirmação de cancelamento da data de 6 de janeiro na Fonte Nova.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Equipe de Shakira deixa o Brasil, e show de Salvador segue incerto",
+   "veiculo": "BNews",
+   "vistoEm": "2026-12-18",
+   "id": "n-shakira-equipe-deixa-brasil"
   },
   {
    "data": "2026-12-16",
@@ -3660,5 +3749,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-17 16:22"
+ "atualizado": "2026-12-18 10:22"
 }
