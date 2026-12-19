@@ -140,9 +140,10 @@
    "cat": "verm",
    "data": "2027-01-16",
    "inicio": "14:00",
+   "link": "https://www.ingresse.com/ensaio-de-verao-reimaginario/",
    "local": "Arena A TARDE, Av. Tancredo Neves",
    "nome": "Ensaio de verão de Claudia Leitte (Reimaginário)",
-   "obs": "Mais de três horas de show, com músicas novas para o Carnaval 2027 e releituras de sucessos do axé. Ingressos ainda não divulgados.",
+   "obs": "Mais de três horas de show, com músicas novas para o Carnaval 2027 e releituras de sucessos do axé. Venda pela Ingresse, com abertura anunciada para 17/12 às 12h. Setores e preços a confirmar.",
    "status": "confirmado",
    "id": "ensaioclaudia"
   },
@@ -1140,6 +1141,20 @@
   },
   {
    "data": "2026-12-18",
+   "fonte": "https://www.correio24horas.com.br/em-alta/alinne-rosa-anuncia-tema-do-carnaval-2027-com-foco-em-saude-mental-e-neurodiversidade-1226",
+   "ordem": 4,
+   "resumo": "O tema fala de saúde mental e neurodiversidade, com emoções representadas em cores e figurinos. O EP de verão, de mesmo nome, sai em 25 de dezembro, e a cantora puxa o bloco O Vale no sábado de Carnaval, na Barra-Ondina.",
+   "tags": [
+    "carnaval",
+    "lancamento"
+   ],
+   "titulo": "Alinne Rosa leva “Divertidalinne” para o Carnaval 2027",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-19",
+   "id": "n-alinne-rosa-divertidalinne"
+  },
+  {
+   "data": "2026-12-18",
    "fonte": "https://atarde.com.br/musica/anitta-fara-show-exclusivo-em-salvador-antes-do-carnaval-veja-onde-1413086",
    "ordem": 7,
    "resumo": "Segundo a matéria, será a única apresentação dela em Salvador antes do Carnaval. Pablo e Henry Freitas também estão na festa, com ingressos nas lojas da Ticket Maker.",
@@ -1440,6 +1455,19 @@
    "veiculo": "BNews",
    "vistoEm": "2026-12-18",
    "id": "n-caetano-honoris-causa-ufrj"
+  },
+  {
+   "data": "2026-12-18",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/18/cafe-e-cana-inaugura-bar-no-terraco-do-glauber-rocha-com-vista-para-a-baia-de-todos-os-santos-veja-fotos/",
+   "ordem": 6,
+   "resumo": "O Café e Cana abriu na sexta (18), na Praça Castro Alves, com petiscos de boteco e espaço para até 150 pessoas. Funciona de sexta a domingo, das 16h às 22h, inicialmente por seis meses.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Terraço do Cinema Glauber Rocha ganha bar com vista para a Baía",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-19",
+   "id": "n-cafe-cana-glauber-rocha"
   },
   {
    "data": "2026-11-27",
@@ -2473,6 +2501,20 @@
    "id": "n-ivete-corrida-campo-grande"
   },
   {
+   "data": "2026-12-18",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/18/liniker-recebe-ivete-sangalo-em-show-na-fonte-nova-tita-da-minha-vida/",
+   "ordem": 1,
+   "resumo": "Na sexta (18), as duas dividiram “Seus Recados” e “Abalou” e trocaram um selinho no palco. O show encerrou a turnê “Bye Bye Caju” e celebrou dez anos de carreira de Liniker.",
+   "tags": [
+    "ivete",
+    "shows"
+   ],
+   "titulo": "Ivete canta com Liniker na despedida de “Caju” na Fonte Nova",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-19",
+   "id": "n-ivete-liniker-fonte-nova"
+  },
+  {
    "data": "2026-11-25",
    "fonte": "https://aloalobahia.com/noticias/2026/11/25/salvador-tera-shows-de-ivete-sangalo-liniker-e-maria-rita-em-dezembro-veja-programacao/",
    "ordem": 5,
@@ -2656,6 +2698,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-09",
    "id": "n-jabuti-juliana-cajives"
+  },
+  {
+   "data": "2026-12-18",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1275-blog-do-marrom-banda-jammil-vai-animar-a-primeira-edicao-da-corrida-bom-fim-para-agradecer",
+   "ordem": 5,
+   "resumo": "A prova de 6,5 km larga às 5h30 de 20 de dezembro, da Praça Maria Felipa, no Comércio, até a Basílica do Bonfim. Depois, a banda toca na Praça Divina, com a nova “A Lua, Você e Eu” no repertório.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Jammil anima a estreia da corrida Bom Fim para Agradecer no domingo",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-19",
+   "id": "n-jammil-corrida-bonfim"
   },
   {
    "data": "2026-12-15",
@@ -3272,6 +3328,19 @@
    "id": "n-porto-da-barra-regras"
   },
   {
+   "data": "2026-12-19",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/19/porto-da-barra-e-mais-salvador-tem-20-trechos-de-praias-improprios-para-banho-neste-fim-de-semana/",
+   "ordem": 7,
+   "resumo": "O boletim do Inema também inclui pontos do Farol da Barra, Rio Vermelho, Boca do Rio, Patamares, Piatã e Itapuã. Outros 18 trechos de Salvador foram considerados próprios.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Porto da Barra está entre os 20 trechos impróprios para banho no fim de semana",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-19",
+   "id": "n-praias-improprias-1912"
+  },
+  {
    "data": "2026-12-17",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1272-blog-do-marrom-primeiro-ensaio-do-psirico-com-ivete-sangalo-ed-city-rachel-reis-e-filipe-escandurras",
    "ordem": 2,
@@ -3552,6 +3621,19 @@
    "id": "n-shakira-equipe-deixa-brasil"
   },
   {
+   "data": "2026-12-19",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86599-produtora-confirma-show-de-shakira-em-salvador-apos-cancelamento-em-balneario-camboriu",
+   "ordem": 2,
+   "resumo": "A Fênix Entertainment cancelou só o Réveillon de Balneário Camboriú e manteve a data na Fonte Nova. A retomada da venda de ingressos, suspensa desde a semana, ainda será anunciada.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Produtora confirma Shakira em Salvador no dia 6 de janeiro",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-19",
+   "id": "n-shakira-salvador-confirmada"
+  },
+  {
    "data": "2026-12-16",
    "fonte": "https://www.correio24horas.com.br/em-alta/show-de-shakira-em-salvador-esta-ameacado-venda-de-ingressos-e-suspensa-em-meio-a-crise-1226",
    "ordem": 3,
@@ -3757,6 +3839,19 @@
    "id": "n-vila-verao-30-anos"
   },
   {
+   "data": "2026-12-19",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/19/o-que-motivou-o-cancelamento-do-show-de-jorge-e-mateus-no-festival-virada-salvador/",
+   "ordem": 3,
+   "resumo": "A Prefeitura atribuiu a saída da dupla a questões logísticas e organizacionais. O substituto está em negociação e deve ser anunciado na próxima semana.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Jorge & Mateus cancelam show de 31/12 no Festival Virada Salvador",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-19",
+   "id": "n-virada-jorge-mateus-cancelam"
+  },
+  {
    "data": "2026-11-30",
    "fonte": "https://cajaon.com.br/cajazeiras/faltam-30-dias-para-o-festival-virada-salvador-2027/",
    "ordem": 1,
@@ -3859,5 +3954,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-18 16:22"
+ "atualizado": "2026-12-19 10:22"
 }
