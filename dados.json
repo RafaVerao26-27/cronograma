@@ -313,6 +313,15 @@
    "id": "pordosom"
   },
   {
+   "cat": "lil",
+   "data": "2026-12-20",
+   "fim": "23:59",
+   "inicio": "14:00",
+   "nome": "Portinho",
+   "status": "confirmado",
+   "id": "portinho-mxw1iwcc"
+  },
+  {
    "cat": "verm",
    "data": "2026-11-15",
    "local": "Aracaju",
@@ -1237,6 +1246,19 @@
    "id": "n-axe-brasil-2027"
   },
   {
+   "data": "2026-12-20",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/20/bahia-esta-entre-os-100-melhores-destinos-gastronomicos-do-mundo-aponta-ranking-internacional/",
+   "ordem": 8,
+   "resumo": "O estado aparece em 78º no ranking do TasteAtlas, com destaque para acarajé, moqueca e bobó de camarão. Minas Gerais, Pará e Rio Grande do Sul são os outros brasileiros da lista.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Bahia entra na lista dos 100 melhores destinos gastronômicos do mundo",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-20",
+   "id": "n-bahia-tasteatlas-100"
+  },
+  {
    "data": "2026-11-27",
    "fonte": "https://atarde.com.br/carnaval/baianasystem-anuncia-atracao-internacional-para-bloco-do-carnaval-2027-1410894",
    "ordem": 3,
@@ -1333,6 +1355,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-08",
    "id": "n-bell-corrida-100-voce"
+  },
+  {
+   "data": "2026-12-20",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/20/bell-marques-reune-multidao-na-estreia-da-corrida-100-voce-em-sao-paulo/",
+   "ordem": 2,
+   "resumo": "A etapa deste domingo (20) fechou o circuito de 2026 e teve gravação do novo audiovisual de Rafa e Pipo Marques. Em 2027, a corrida ganha um percurso de 3 km.",
+   "tags": [
+    "bell",
+    "shows"
+   ],
+   "titulo": "Bell leva multidão ao Ibirapuera na estreia paulistana da Corrida 100% Você",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-20",
+   "id": "n-bell-corrida-sp-estreia"
   },
   {
    "data": "2026-12-17",
@@ -2711,21 +2747,6 @@
    "id": "n-ivete-reencontra-bell-sp"
   },
   {
-   "data": "2026-12-04",
-   "fonte": "https://aloalobahia.com/noticias/2026/12/04/ivete-sangalo-apresenta-novas-musicas-para-o-carnaval-2027-em-onibus-panoramico-pelas-ruas-de-salvador-veja-video/",
-   "ordem": 1,
-   "resumo": "Num tour de teto aberto que passou pelo circuito Barra-Ondina na sexta (4), Ivete cantou três músicas novas para 2027 — “Salvador City”, “Carnaval com Você” e “Ombrinho pro Lado” — e revelou o tema “Geleia Elétrica”, inspirado na Tropicália.",
-   "tags": [
-    "ivete",
-    "lancamento",
-    "carnaval"
-   ],
-   "titulo": "Ivete apresenta “Salvador City” em ônibus pela cidade; lançamento em 11/12",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-05",
-   "id": "n-ivete-salvador-city"
-  },
-  {
    "data": "2026-12-11",
    "fonte": "https://aloalobahia.com/noticias/2026/12/11/ivete-sangalo-lanca-salvador-city-sua-aposta-para-o-carnaval-2027-em-homenagem-a-capital-baiana/",
    "ordem": 1,
@@ -2739,6 +2760,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-11",
    "id": "n-ivete-salvador-city-lancada"
+  },
+  {
+   "data": "2026-12-04",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/04/ivete-sangalo-apresenta-novas-musicas-para-o-carnaval-2027-em-onibus-panoramico-pelas-ruas-de-salvador-veja-video/",
+   "ordem": 1,
+   "resumo": "Num tour de teto aberto que passou pelo circuito Barra-Ondina na sexta (4), Ivete cantou três músicas novas para 2027 — “Salvador City”, “Carnaval com Você” e “Ombrinho pro Lado” — e revelou o tema “Geleia Elétrica”, inspirado na Tropicália.",
+   "tags": [
+    "ivete",
+    "lancamento",
+    "carnaval"
+   ],
+   "titulo": "Ivete apresenta “Salvador City” em ônibus pela cidade; lançamento em 11/12",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-ivete-salvador-city"
   },
   {
    "data": "2026-11-25",
@@ -2907,6 +2943,19 @@
    "id": "n-ludmilla-corrida-patamares"
   },
   {
+   "data": "2026-12-20",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/20/alcione-zeca-pagodinho-e-jorge-aragao-encerram-turne-nacional-com-show-em-salvador-veja-como-foi/",
+   "ordem": 5,
+   "resumo": "O show de sábado (19) fechou “O Maior Encontro do Samba”, que passou por sete capitais. Martinho da Vila fez participação especial, e Arlindinho cantou a obra do pai, Arlindo Cruz.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Alcione, Zeca e Jorge Aragão encerram turnê na Fonte Nova",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-20",
+   "id": "n-maior-encontro-samba-fonte-nova"
+  },
+  {
    "data": "2026-12-17",
    "fonte": "https://aloalobahia.com/noticias/2026/12/17/samba-enredo-da-mangueira-com-daniela-mercury-e-maria-bethania-lidera-reproducoes-no-spotify/",
    "ordem": 3,
@@ -3034,6 +3083,20 @@
    "id": "n-margareth-lazzo-concha"
   },
   {
+   "data": "2026-12-20",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/20/lula-anuncia-permanencia-de-margareth-menezes-no-ministerio-da-cultura/",
+   "ordem": 1,
+   "resumo": "O anúncio foi feito neste domingo (20), com elogios do presidente ao trabalho da cantora baiana. O novo mandato começa em 5 de janeiro de 2027.",
+   "tags": [
+    "margareth",
+    "cultura"
+   ],
+   "titulo": "Lula confirma Margareth Menezes no Ministério da Cultura",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-20",
+   "id": "n-margareth-minc-confirmada"
+  },
+  {
    "data": "2026-12-18",
    "fonte": "https://www.dgabc.com.br/Noticia/4375223/margareth-menezes-continua-na-cultura-no-governo-lula-4",
    "ordem": 1,
@@ -3048,20 +3111,6 @@
    "id": "n-margareth-minc-lula4"
   },
   {
-   "data": "2026-12-04",
-   "fonte": "https://aloalobahia.com/noticias/2026/12/04/maria-rita-apresenta-novo-show-redescobrir-vol-2-em-salvador-ingressos-custam-a-partir-de-r-150/",
-   "ordem": 4,
-   "resumo": "O show é na sexta (11), às 19h, na Concha Acústica do TCA; ingressos a partir de R$ 150 (meia) pelo Sympla e na bilheteria, com opção solidária mediante 1 kg de alimento.",
-   "tags": [
-    "shows",
-    "cultura"
-   ],
-   "titulo": "Maria Rita traz “Redescobrir Vol. 2” à Concha em 11/12",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-05",
-   "id": "n-maria-rita-concha"
-  },
-  {
    "data": "2026-12-11",
    "fonte": "https://aloalobahia.com/noticias/2026/12/11/maria-rita-lota-concha-acustica-durante-show-em-salvador/",
    "ordem": 4,
@@ -3074,6 +3123,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-12",
    "id": "n-maria-rita-concha-lotada"
+  },
+  {
+   "data": "2026-12-04",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/04/maria-rita-apresenta-novo-show-redescobrir-vol-2-em-salvador-ingressos-custam-a-partir-de-r-150/",
+   "ordem": 4,
+   "resumo": "O show é na sexta (11), às 19h, na Concha Acústica do TCA; ingressos a partir de R$ 150 (meia) pelo Sympla e na bilheteria, com opção solidária mediante 1 kg de alimento.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Maria Rita traz “Redescobrir Vol. 2” à Concha em 11/12",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-maria-rita-concha"
   },
   {
    "data": "2026-12-04",
@@ -3219,6 +3282,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-20",
    "id": "n-natal-centro-lotado"
+  },
+  {
+   "data": "2026-12-20",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/20/natal-de-salvador-tera-ultimo-desfile-de-carros-alegoricos-e-shows-gratuitos-neste-domingo-confira-programacao/",
+   "ordem": 6,
+   "resumo": "As Estrelas Guias vão da Rua Chile ao Terreiro de Jesus neste domingo (20). A noite gratuita também tem concerto barroco na Catedral, às 18h30, e Eric Assmar com blues natalino na Praça da Sé, às 19h.",
+   "tags": [
+    "cultura",
+    "shows"
+   ],
+   "titulo": "Último cortejo de Natal sai hoje, às 19h, no Centro Histórico",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-20",
+   "id": "n-natal-cortejo-final-2012"
   },
   {
    "data": "2026-12-15",
@@ -3453,6 +3530,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-16",
    "id": "n-porto-da-barra-regras"
+  },
+  {
+   "data": "2026-12-20",
+   "fonte": "https://atarde.com.br/politica/baianasystem-baco-exu-do-blues-e-luedji-luna-sao-confirmados-no-show-de-posse-de-lula-1413253",
+   "ordem": 3,
+   "resumo": "Os novos nomes do Festival do Brasil, em janeiro, em Brasília, foram anunciados por Janja neste domingo (20). Segundo ela e Lula, os artistas se apresentam sem cachê.",
+   "tags": [
+    "daniela",
+    "shows"
+   ],
+   "titulo": "BaianaSystem, Baco e Luedji entram no festival da posse, que já tem Daniela",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-20",
+   "id": "n-posse-baianos-brasilia"
   },
   {
    "data": "2026-12-19",
@@ -3870,6 +3961,19 @@
    "id": "n-ssa-mapping-balanco"
   },
   {
+   "data": "2026-12-20",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/20/tais-araujo-traz-espetaculo-a-salvador-em-janeiro-com-ingressos-a-partir-de-r-15-2/",
+   "ordem": 7,
+   "resumo": "A peça fica de 9 a 24 de janeiro no Teatro Sesc Casa do Comércio, de quarta a sábado às 20h e domingo às 17h. Ingressos a R$ 30 (inteira) e R$ 15 (meia), à venda a partir de 4 de janeiro no Sympla e na bilheteria.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Taís Araújo traz o solo “Mudando de Pele” a Salvador em janeiro",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-20",
+   "id": "n-tais-araujo-mudando-de-pele"
+  },
+  {
    "data": "2026-11-30",
    "fonte": "https://aloalobahia.com/noticias/2026/11/30/tatau-abre-temporada-de-verao-com-show-especial-no-rio-vermelho-saiba-detalhes/",
    "ordem": 2,
@@ -4113,6 +4217,20 @@
    "id": "n-wme-pitty-joyce-melo"
   },
   {
+   "data": "2026-12-20",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1281-blog-do-marrom-leo-cavalcanti-banda-zorra-esta-de-volta-a-salvador-depois-de-um-ano-morando-em-portugal",
+   "ordem": 4,
+   "resumo": "Depois de cerca de um ano em Portugal, o cantor quer retomar o projeto Mirante da Zorra e tocar no Carnaval da cidade. A música, aposta da banda para o verão, já está nas plataformas.",
+   "tags": [
+    "lancamento",
+    "carnaval"
+   ],
+   "titulo": "Léo Cavalcante, da Banda Zorra, volta a Salvador e lança “Fé em Deus”",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-20",
+   "id": "n-zorra-fe-em-deus"
+  },
+  {
    "data": "2026-12-04",
    "fonte": "https://www.correio24horas.com.br/salvador/de-buchada-a-hamburguer-vegano-de-jaca-feira-em-salvador-tera-sabores-de-toda-a-bahia-1126",
    "img": "cards/feira-agricultura-familiar.jpg",
@@ -4140,5 +4258,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-20 10:22"
+ "atualizado": "2026-12-20 16:22"
 }
