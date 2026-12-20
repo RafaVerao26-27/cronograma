@@ -143,8 +143,9 @@
    "link": "https://www.ingresse.com/ensaio-de-verao-reimaginario/",
    "local": "Arena A TARDE, Av. Tancredo Neves",
    "nome": "Ensaio de verão de Claudia Leitte (Reimaginário)",
-   "obs": "Mais de três horas de show, com músicas novas para o Carnaval 2027 e releituras de sucessos do axé. Venda pela Ingresse, com abertura anunciada para 17/12 às 12h. Setores e preços a confirmar.",
+   "obs": "Mais de três horas de show, com músicas novas para o Carnaval 2027 e releituras de sucessos do axé. Ingressos à venda pela Ingresse, segundo o site da Arena A TARDE. Setores e preços a conferir na página de compra.",
    "status": "confirmado",
+   "valor": "À venda na Ingresse (conferir preço no site)",
    "id": "ensaioclaudia"
   },
   {
@@ -1499,6 +1500,19 @@
    "id": "n-calor-35-graus"
   },
   {
+   "data": "2026-12-19",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/19/esquentou-temperatura-passa-dos-36-oc-em-salvador-neste-sabado/",
+   "ordem": 5,
+   "resumo": "A máxima de sábado (19) foi medida na Base Naval de Aratu, segundo a Defesa Civil. Para domingo (20), a previsão é de até 34°C, com céu claro a parcialmente nublado.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Salvador chega a 36,2°C às vésperas do verão",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-20",
+   "id": "n-calor-36-graus"
+  },
+  {
    "data": "2026-12-06",
    "fonte": "https://aloalobahia.com/noticias/2026/12/06/salvador-prepara-medidas-para-enfrentar-calor-intenso-durante-festas-de-verao/",
    "ordem": 3,
@@ -1903,6 +1917,20 @@
    "id": "n-corridas-de-artistas-salvador"
   },
   {
+   "data": "2026-12-17",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/17/cortejo-afro-abre-temporada-de-ensaios-de-verao-no-pelourinho-com-participacao-de-jau/",
+   "ordem": 2,
+   "resumo": "O primeiro encontro da temporada é em 21 de dezembro, às 20h, na Praça Tieta, no Pelourinho. Os ingressos estão à venda no Meu Bilhete.",
+   "tags": [
+    "ensaios",
+    "shows"
+   ],
+   "titulo": "Cortejo Afro abre ensaios de verão na segunda, com Jau",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-20",
+   "id": "n-cortejo-afro-ensaio-jau"
+  },
+  {
    "data": "2026-11-30",
    "fonte": "https://www.correio24horas.com.br/em-alta/carla-cristina-e-anunciada-como-atracao-surpresa-do-crocodilo-no-carnaval-de-salvador-1126",
    "ordem": 1,
@@ -2166,6 +2194,19 @@
    "id": "n-festas-de-largo-calendario"
   },
   {
+   "data": "2026-12-19",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/19/sucesso-em-salvador-festival-de-cafes-anuncia-nova-edicao-em-agosto-para-celebrar-os-300-anos-do-cafe-no-brasil/",
+   "ordem": 7,
+   "resumo": "A nova edição será em 21 e 22 de agosto e vai celebrar os 300 anos do café no Brasil. O local ainda não foi anunciado.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Festival de cafés volta a Salvador em agosto de 2027",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-20",
+   "id": "n-festival-cafes-2027"
+  },
+  {
    "data": "2026-12-02",
    "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86429-festival-do-parque-confirma-edicao-de-2027-com-shows-de-filhos-de-jorge-tomate-jau-thiago-aquino-e-mais-confira",
    "ordem": 3,
@@ -2372,6 +2413,19 @@
    "id": "n-gil-honoris-causa-usp"
   },
   {
+   "data": "2026-12-19",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/19/gilberto-gil-relembra-racismo-sofrido-aos-11-anos-em-colegio-de-salvador/",
+   "ordem": 6,
+   "resumo": "Ao Globo Repórter de sexta (18), ele contou que tinha cerca de 11 anos quando foi ofendido em sala, no Colégio Marista. Disse que foi um dos seus primeiros contatos com o racismo, que ainda não compreendia bem.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Gil relembra racismo que sofreu de professor em Salvador",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-20",
+   "id": "n-gil-racismo-colegio"
+  },
+  {
    "data": "2026-12-03",
    "fonte": "https://aloalobahia.com/noticias/2026/12/03/carnaval-de-salvador-e-eleito-melhor-festa-do-ano-por-usuarios-de-aplicativo-de-relacionamento-lgbtqia/",
    "ordem": 3,
@@ -2556,6 +2610,21 @@
    "id": "n-ivete-natal-estrelas"
   },
   {
+   "data": "2026-12-20",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/20/ivete-sangalo-canta-com-a-osba-em-concerto-beneficente-no-tca-veja-fotos/",
+   "ordem": 1,
+   "resumo": "No sábado (19), ela levou seus sucessos em versão orquestral ao Natal das Estrelas, com regência de Carlos Prazeres e arranjos de Luciano Calazans. A noite teve ainda o Coral Vozes da Vida e a pianista Erika Ribeiro.",
+   "tags": [
+    "ivete",
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Ivete canta com a OSBA no TCA em noite pelo Martagão Gesteira",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-20",
+   "id": "n-ivete-osba-noite"
+  },
+  {
    "data": "2026-12-19",
    "fonte": "https://aloalobahia.com/noticias/2026/12/19/ivete-sangalo-ensaia-com-a-osba-para-concerto-beneficente-no-teatro-castro-alves/",
    "ordem": 2,
@@ -2597,20 +2666,6 @@
    "veiculo": "iBahia",
    "vistoEm": "2026-12-17",
    "id": "n-ivete-pneumonia-webserie"
-  },
-  {
-   "data": "2026-11-19",
-   "fonte": "https://www.correio24horas.com.br/em-alta/ivete-sangalo-libera-previa-de-musica-e-da-pistas-sobre-aposta-para-o-carnaval-de-2027-1126",
-   "ordem": 2,
-   "resumo": "A cantora mostrou um trecho da nova faixa nas redes e deixou os fãs especulando sobre a aposta para o verão.",
-   "tags": [
-    "ivete",
-    "lancamento"
-   ],
-   "titulo": "Ivete solta prévia da música que prepara para o Carnaval 2027",
-   "veiculo": "Correio",
-   "vistoEm": "2026-11-28",
-   "id": "n-ivete-previa"
   },
   {
    "data": "2026-12-14",
@@ -2656,21 +2711,6 @@
    "id": "n-ivete-reencontra-bell-sp"
   },
   {
-   "data": "2026-12-11",
-   "fonte": "https://aloalobahia.com/noticias/2026/12/11/ivete-sangalo-lanca-salvador-city-sua-aposta-para-o-carnaval-2027-em-homenagem-a-capital-baiana/",
-   "ordem": 1,
-   "resumo": "A aposta de Ivete para o Carnaval 2027 saiu na madrugada desta sexta (11), uma semana depois de ser apresentada no passeio de ônibus panorâmico pela cidade.",
-   "tags": [
-    "ivete",
-    "lancamento",
-    "carnaval"
-   ],
-   "titulo": "“Salvador City”, de Ivete, já está nas plataformas",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-11",
-   "id": "n-ivete-salvador-city-lancada"
-  },
-  {
    "data": "2026-12-04",
    "fonte": "https://aloalobahia.com/noticias/2026/12/04/ivete-sangalo-apresenta-novas-musicas-para-o-carnaval-2027-em-onibus-panoramico-pelas-ruas-de-salvador-veja-video/",
    "ordem": 1,
@@ -2684,6 +2724,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-05",
    "id": "n-ivete-salvador-city"
+  },
+  {
+   "data": "2026-12-11",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/11/ivete-sangalo-lanca-salvador-city-sua-aposta-para-o-carnaval-2027-em-homenagem-a-capital-baiana/",
+   "ordem": 1,
+   "resumo": "A aposta de Ivete para o Carnaval 2027 saiu na madrugada desta sexta (11), uma semana depois de ser apresentada no passeio de ônibus panorâmico pela cidade.",
+   "tags": [
+    "ivete",
+    "lancamento",
+    "carnaval"
+   ],
+   "titulo": "“Salvador City”, de Ivete, já está nas plataformas",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-11",
+   "id": "n-ivete-salvador-city-lancada"
   },
   {
    "data": "2026-11-25",
@@ -2993,20 +3048,6 @@
    "id": "n-margareth-minc-lula4"
   },
   {
-   "data": "2026-12-11",
-   "fonte": "https://aloalobahia.com/noticias/2026/12/11/maria-rita-lota-concha-acustica-durante-show-em-salvador/",
-   "ordem": 4,
-   "resumo": "Na noite de sexta (11), a cantora apresentou no TCA o show que revisita clássicos da música brasileira, com concepção visual dela e de Batman Zavareze.",
-   "tags": [
-    "shows",
-    "cultura"
-   ],
-   "titulo": "Maria Rita lota a Concha com “Redescobrir Vol. 2”",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-12",
-   "id": "n-maria-rita-concha-lotada"
-  },
-  {
    "data": "2026-12-04",
    "fonte": "https://aloalobahia.com/noticias/2026/12/04/maria-rita-apresenta-novo-show-redescobrir-vol-2-em-salvador-ingressos-custam-a-partir-de-r-150/",
    "ordem": 4,
@@ -3019,6 +3060,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-05",
    "id": "n-maria-rita-concha"
+  },
+  {
+   "data": "2026-12-11",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/11/maria-rita-lota-concha-acustica-durante-show-em-salvador/",
+   "ordem": 4,
+   "resumo": "Na noite de sexta (11), a cantora apresentou no TCA o show que revisita clássicos da música brasileira, com concepção visual dela e de Batman Zavareze.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Maria Rita lota a Concha com “Redescobrir Vol. 2”",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-12",
+   "id": "n-maria-rita-concha-lotada"
   },
   {
    "data": "2026-12-04",
@@ -3150,6 +3205,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-13",
    "id": "n-natal-baile-cruz-caida"
+  },
+  {
+   "data": "2026-12-19",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/19/programacao-de-natal-atrai-multidao-ao-centro-historico-de-salvador/",
+   "ordem": 4,
+   "resumo": "Na noite de 19/12, o público encheu o Terreiro de Jesus e a Praça da Sé, com roda-gigante, Vila Natalina e o corredor de luzes da Rua Chile. A Escola do Olodum e o Coral da Paz se apresentaram no Pelourinho.",
+   "tags": [
+    "cultura",
+    "shows"
+   ],
+   "titulo": "Natal lota as ruas do Centro Histórico no sábado",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-20",
+   "id": "n-natal-centro-lotado"
   },
   {
    "data": "2026-12-15",
@@ -4015,6 +4084,21 @@
    "id": "n-voce-e-a-paz-2026"
   },
   {
+   "data": "2026-12-19",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/19/ivete-sangalo-canta-com-carlinhos-brown-e-nando-cordel-em-evento-pela-paz-no-centro-historico-de-salvador/",
+   "ordem": 3,
+   "resumo": "O trio se juntou em “São Salvador” no sábado (19), na Praça Municipal, na 29ª edição do Movimento Você e a Paz. O encontro reuniu centenas de pessoas e lideranças de várias religiões.",
+   "tags": [
+    "ivete",
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Ivete e Brown cantam Caymmi com Nando Cordel em ato pela paz",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-20",
+   "id": "n-voce-e-a-paz-ivete-brown"
+  },
+  {
    "data": "2026-12-17",
    "fonte": "https://aloalobahia.com/noticias/2026/12/17/pitty-e-joyce-melo-levam-premios-no-wme-awards-by-billboard-2026-para-a-bahia/",
    "ordem": 5,
@@ -4056,5 +4140,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-19 16:22"
+ "atualizado": "2026-12-20 10:22"
 }
