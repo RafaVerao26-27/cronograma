@@ -485,6 +485,17 @@
    "id": "bloco-dhja8-2027"
   },
   {
+   "adicionadoEm": "2026-12-21",
+   "fonte": "https://www.correio24horas.com.br/salvador/novo-boteco-com-samba-e-churrasco-sera-inaugurado-no-rio-vermelho-1026",
+   "local": "Rua Conselheiro Pedro Luiz, 79, Rio Vermelho",
+   "nome": "Boteco de rua do Jubiabar",
+   "obs": "Churrasco na rua, por ordem de chegada. Dados da inauguração (nov/2026); confirmar o horário",
+   "quando": "Sexta a domingo; samba previsto aos domingos",
+   "tipo": "bar",
+   "valor": "Entrada gratuita, sem couvert",
+   "id": "boteco-jubiabar"
+  },
+  {
    "adicionadoEm": "2026-11-28",
    "data": "2026-12-20",
    "fonte": "https://atarde.com.br/verao/timbalada-divulga-datas-dos-ensaios-de-verao-em-salvador-confira-1405477",
@@ -533,6 +544,16 @@
    "id": "c7"
   },
   {
+   "adicionadoEm": "2026-12-21",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/18/cafe-e-cana-inaugura-bar-no-terraco-do-glauber-rocha-com-vista-para-a-baia-de-todos-os-santos-veja-fotos/",
+   "local": "Terraço do Cine Glauber Rocha, Praça Castro Alves, Centro Histórico",
+   "nome": "Café e Cana no terraço do Glauber Rocha",
+   "obs": "Bar novo, com vista para a Baía de Todos-os-Santos; bom para o pôr do sol",
+   "quando": "Sexta a domingo, 16h às 22h",
+   "tipo": "bar",
+   "id": "cafe-e-cana-terraco-glauber"
+  },
+  {
    "adicionadoEm": "2026-12-04",
    "atracoes": "Rachel Reis",
    "data": "2027-01-09",
@@ -554,6 +575,31 @@
    "tipo": "bar",
    "valor": "R$ 30",
    "id": "clube-do-samba-pelo"
+  },
+  {
+   "adicionadoEm": "2026-12-21",
+   "data": "2027-01-24",
+   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+   "inicio": "06:00",
+   "link": "https://www.ticketsports.com.br/e/CORRE-CARNAVAL-FOLIA-2027-89148",
+   "local": "Orla de Pituaçu",
+   "nome": "Corre Carnaval Folia 2027 (corrida)",
+   "obs": "Corrida em clima de Carnaval; mesmo dia da 1ª jornada pedagógica",
+   "tipo": "arlivre",
+   "id": "corre-carnaval-folia-2027"
+  },
+  {
+   "adicionadoEm": "2026-12-21",
+   "atracoes": "Cortejo Afro, com participação de Jau",
+   "data": "2026-12-21",
+   "fonte": "https://www.bahianoticias.com.br/bnhall/noticia/11562-cortejo-afro-anuncia-primeiro-ensaio-de-verao-no-pelourinho",
+   "inicio": "20:00",
+   "local": "Praça Tieta, Pelourinho",
+   "nome": "Ensaio de Verão do Cortejo Afro com Jau",
+   "obs": "Primeiro ensaio da temporada; ingressos no Meu Bilhete",
+   "tipo": "ensaio",
+   "valor": "A partir de R$ 100",
+   "id": "cortejo-afro-2112"
   },
   {
    "adicionadoEm": "2026-12-18",
@@ -595,17 +641,6 @@
    "id": "ensaio-raizes"
   },
   {
-   "adicionadoEm": "2026-12-04",
-   "atracoes": "Tatau",
-   "data": "2026-12-18",
-   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
-   "inicio": "20:00",
-   "local": "Casa Rosa, Rio Vermelho",
-   "nome": "Ensaio de Tatau",
-   "tipo": "ensaio",
-   "id": "ensaio-tatau"
-  },
-  {
    "adicionadoEm": "2026-12-07",
    "atracoes": "Carlinhos Brown e convidados",
    "data": "2027-02-02",
@@ -629,6 +664,19 @@
    "tipo": "bar",
    "valor": "R$ 115 (com sobremesa e caipirinha de boas-vindas)",
    "id": "feijoada-casaria"
+  },
+  {
+   "adicionadoEm": "2026-12-21",
+   "data": "2027-01-07",
+   "dataFim": "2027-01-17",
+   "fonte": "https://www.salvadordabahia.com/eventos/festa-do-senhor-do-bonfim-2027-confira-programacao/",
+   "local": "Basílica do Senhor do Bonfim, Cidade Baixa",
+   "nome": "Festa do Senhor do Bonfim 2027",
+   "obs": "Sáb 16/01: quermesse às 18h e apresentações musicais após a novena",
+   "quando": "07 a 17/01; novena às 19h de 07 a 16/01 (exceto 14/01)",
+   "tipo": "arlivre",
+   "valor": "Gratuito",
+   "id": "festa-senhor-do-bonfim-2027"
   },
   {
    "adicionadoEm": "2026-12-14",
@@ -692,6 +740,18 @@
    "id": "ivete-natal-estrelas"
   },
   {
+   "adicionadoEm": "2026-12-21",
+   "atracoes": "Ivete Sangalo",
+   "data": "2027-02-05",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86566-para-a-pipoca-ivete-sangalo-puxara-trio-sem-cordas-na-sexta-feira-de-carnaval-em-salvador",
+   "local": "Circuito Dodô (Barra–Ondina)",
+   "nome": "Pipoca de Ivete na sexta de Carnaval",
+   "obs": "Trio sem cordas; horário ainda não divulgado",
+   "tipo": "axe",
+   "valor": "Gratuito",
+   "id": "ivete-pipoca-sexta-carnaval"
+  },
+  {
    "adicionadoEm": "2026-12-18",
    "atracoes": "Jammil e Uma Noites",
    "data": "2026-12-27",
@@ -715,16 +775,18 @@
    "id": "lavagem-itapua-2027"
   },
   {
-   "adicionadoEm": "2026-12-04",
-   "atracoes": "Liniker",
-   "data": "2026-12-18",
-   "fonte": "https://www.salvadordabahia.com/eventos/liniker-apresenta-bye-bye-caju-turne-de-despedida/",
+   "adicionadoEm": "2026-12-21",
+   "atracoes": "Letícia Fialho",
+   "data": "2026-12-28",
+   "fonte": "https://oazis.app/en/event/leticia-fialho-na-casa-da-mae",
    "inicio": "20:00",
-   "link": "https://www.eventim.com.br/event/liniker-bye-bye-caju-casa-de-apostas-arena-fonte-nova-21117361/",
-   "local": "Casa de Apostas Arena Fonte Nova, Nazaré",
-   "nome": "Liniker – \"Bye Bye Caju\" (turnê de despedida)",
+   "link": "https://www.sympla.com.br/evento/leticia-fialho-na-casa-da-mae/3684168",
+   "local": "Casa da Mãe, Rua Guedes Cabral, 81, Rio Vermelho",
+   "nome": "Letícia Fialho na Casa da Mãe",
+   "obs": "Véspera da escuna, que sai às 7h30",
    "tipo": "musica",
-   "id": "liniker-bye-bye-caju"
+   "valor": "R$ 23,99 a R$ 44",
+   "id": "leticia-fialho-casa-da-mae"
   },
   {
    "adicionadoEm": "2026-12-04",
@@ -832,17 +894,18 @@
    "id": "por-do-jau-nando-reis"
   },
   {
-   "adicionadoEm": "2026-12-07",
-   "atracoes": "Psirico (Márcio Victor)",
-   "data": "2026-12-18",
-   "fonte": "https://www.salvadordabahia.com/eventos/psirico-apresenta-psi-gira-ensaio-de-verao/",
-   "inicio": "19:00",
-   "link": "https://www.meubilhete.com.br/ensaio-do-psi",
-   "local": "Praça das Artes Mestre Neguinho do Samba, Pelourinho",
-   "nome": "Psi Gira – Ensaio de Verão do Psirico",
-   "obs": "Ensaio de verão do Psirico",
-   "tipo": "pagode",
-   "id": "psi-gira-1812"
+   "adicionadoEm": "2026-12-21",
+   "atracoes": "Agatha Macedo",
+   "data": "2026-12-23",
+   "fonte": "https://www.sympla.com.br/evento/quarta-jazz-com-agatha-macedo-na-casa-da-mae/3669456",
+   "inicio": "17:00",
+   "link": "https://www.sympla.com.br/evento/quarta-jazz-com-agatha-macedo-na-casa-da-mae/3669456",
+   "local": "Casa da Mãe, Rua Guedes Cabral, 81, Rio Vermelho",
+   "nome": "Quarta-Jazz com Agatha Macedo",
+   "obs": "Evento das 17h às 22h; conferir o preço no Sympla",
+   "tipo": "bar",
+   "valor": "A partir de R$ 55",
+   "id": "quarta-jazz-casa-da-mae-2312"
   },
   {
    "adicionadoEm": "2026-11-30",
@@ -906,6 +969,43 @@
    "id": "reveillon-guarajuba"
   },
   {
+   "adicionadoEm": "2026-12-21",
+   "atracoes": "Grupo Botequim",
+   "data": "2027-01-08",
+   "fonte": "https://www.salvadordabahia.com/eventos/roda-de-janeiro-do-grupo-botequim/",
+   "inicio": "21:00",
+   "link": "https://www.sympla.com.br/evento/roda-de-samba-do-grupo-botequim-primeira-do-ano/3686296",
+   "local": "Pátio da Igreja de Santo Antônio Além do Carmo",
+   "nome": "Roda de Janeiro do Grupo Botequim",
+   "obs": "Primeira roda de samba do grupo em 2027",
+   "tipo": "samba",
+   "id": "roda-botequim-0801"
+  },
+  {
+   "adicionadoEm": "2026-12-21",
+   "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
+   "local": "Água de Pote Bar, Itapuã",
+   "nome": "Samba no Água de Pote",
+   "obs": "Horário e entrada a consultar no local",
+   "quando": "Sábados, domingos e feriados",
+   "tipo": "bar",
+   "id": "samba-agua-de-pote"
+  },
+  {
+   "adicionadoEm": "2026-12-21",
+   "atracoes": "Samba de Oyá",
+   "data": "2026-12-30",
+   "fonte": "https://www.sympla.com.br/evento/samba-deloya-2-9-16-e-30-dez/3669519",
+   "inicio": "20:00",
+   "link": "https://www.sympla.com.br/evento/samba-deloya-2-9-16-e-30-dez/3669519",
+   "local": "A Marujada, Rua dos Marchantes, 81, Santo Antônio Além do Carmo",
+   "nome": "Samba de Oyá no A Marujada",
+   "obs": "Vai até 1h; 18 anos",
+   "tipo": "bar",
+   "valor": "R$ 20 ou R$ 25 + taxa on-line; R$ 30 na porta",
+   "id": "samba-de-oya-marujada"
+  },
+  {
    "adicionadoEm": "2026-12-18",
    "data": "2026-12-27",
    "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
@@ -928,6 +1028,17 @@
    "tipo": "samba",
    "valor": "A partir de R$ 40",
    "id": "samba-saboeiro-yemanja"
+  },
+  {
+   "adicionadoEm": "2026-12-21",
+   "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
+   "local": "Só Shape, Rio Vermelho",
+   "nome": "Samba de segunda no Só Shape",
+   "obs": "Horário a confirmar",
+   "quando": "Toda segunda",
+   "tipo": "bar",
+   "valor": "Gratuito",
+   "id": "samba-so-shape"
   },
   {
    "adicionadoEm": "2026-12-18",
@@ -1286,6 +1397,20 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-09",
    "id": "n-bailinho-de-quinta-caixa"
+  },
+  {
+   "data": "2026-12-21",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1284-blog-do-marrom-baleia-rosa-de-itapua-comemora-40-anos-em-2027",
+   "ordem": 4,
+   "resumo": "A comemoração começa na Lavagem de Itapuã, em 28 de janeiro, com homenagem aos criadores da tradição, entre eles Waly Salomão e Rogério Duarte. A atração musical ainda será revelada.",
+   "tags": [
+    "carnaval",
+    "cultura"
+   ],
+   "titulo": "Baleia Rosa de Itapuã faz 40 anos e mostra o abadá de 2027",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-21",
+   "id": "n-baleia-rosa-40-anos"
   },
   {
    "data": "2026-12-14",
@@ -2519,6 +2644,22 @@
    "id": "n-ile-final-festival-2027"
   },
   {
+   "data": "2026-12-18",
+   "fonte": "https://www.ibahia.com/agenda-cultural/musica/festa-da-independencia-de-itaparica-anuncia-claudia-leitte-margareth-menezes-o-kannalha-e-mais-394684",
+   "ordem": 3,
+   "resumo": "Os shows vão de 7 a 10 de janeiro, no Campo Formoso: Margareth se apresenta na quinta (7) e Claudia, no sábado (9). A grade também tem Raça Negra, Edson Gomes e Wesley Safadão.",
+   "tags": [
+    "margareth",
+    "claudia",
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Margareth e Claudia Leitte cantam na Independência de Itaparica",
+   "veiculo": "iBahia",
+   "vistoEm": "2026-12-21",
+   "id": "n-itaparica-independencia-2027"
+  },
+  {
    "data": "2026-12-05",
    "fonte": "https://aloalobahia.com/noticias/2026/12/05/ivete-sangalo-e-convidada-de-astrid-fontenelle-em-temporada-especial-de-programa-gravado-em-salvador/",
    "ordem": 5,
@@ -2747,21 +2888,6 @@
    "id": "n-ivete-reencontra-bell-sp"
   },
   {
-   "data": "2026-12-11",
-   "fonte": "https://aloalobahia.com/noticias/2026/12/11/ivete-sangalo-lanca-salvador-city-sua-aposta-para-o-carnaval-2027-em-homenagem-a-capital-baiana/",
-   "ordem": 1,
-   "resumo": "A aposta de Ivete para o Carnaval 2027 saiu na madrugada desta sexta (11), uma semana depois de ser apresentada no passeio de ônibus panorâmico pela cidade.",
-   "tags": [
-    "ivete",
-    "lancamento",
-    "carnaval"
-   ],
-   "titulo": "“Salvador City”, de Ivete, já está nas plataformas",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-11",
-   "id": "n-ivete-salvador-city-lancada"
-  },
-  {
    "data": "2026-12-04",
    "fonte": "https://aloalobahia.com/noticias/2026/12/04/ivete-sangalo-apresenta-novas-musicas-para-o-carnaval-2027-em-onibus-panoramico-pelas-ruas-de-salvador-veja-video/",
    "ordem": 1,
@@ -2775,6 +2901,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-05",
    "id": "n-ivete-salvador-city"
+  },
+  {
+   "data": "2026-12-11",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/11/ivete-sangalo-lanca-salvador-city-sua-aposta-para-o-carnaval-2027-em-homenagem-a-capital-baiana/",
+   "ordem": 1,
+   "resumo": "A aposta de Ivete para o Carnaval 2027 saiu na madrugada desta sexta (11), uma semana depois de ser apresentada no passeio de ônibus panorâmico pela cidade.",
+   "tags": [
+    "ivete",
+    "lancamento",
+    "carnaval"
+   ],
+   "titulo": "“Salvador City”, de Ivete, já está nas plataformas",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-11",
+   "id": "n-ivete-salvador-city-lancada"
   },
   {
    "data": "2026-11-25",
@@ -3068,6 +3209,20 @@
    "id": "n-marcio-victor-ep-carnaval"
   },
   {
+   "data": "2026-12-21",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/21/margareth-menezes-se-emociona-ao-saber-que-segue-como-ministra-da-cultura/",
+   "ordem": 2,
+   "resumo": "A cantora recebeu a notícia num barco perto da Ilha de Maré, terra de sua mãe, e publicou o vídeo do momento, cercada pelos irmãos.",
+   "tags": [
+    "margareth",
+    "cultura"
+   ],
+   "titulo": "Margareth chora com a família ao saber que segue ministra",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-21",
+   "id": "n-margareth-emocao-minc"
+  },
+  {
    "data": "2026-11-29",
    "fonte": "https://aloalobahia.com/noticias/2026/11/29/margareth-menezes-canta-ao-lado-de-lazzo-matumbi-durante-show-na-concha-acustica/",
    "ordem": 1,
@@ -3111,20 +3266,6 @@
    "id": "n-margareth-minc-lula4"
   },
   {
-   "data": "2026-12-11",
-   "fonte": "https://aloalobahia.com/noticias/2026/12/11/maria-rita-lota-concha-acustica-durante-show-em-salvador/",
-   "ordem": 4,
-   "resumo": "Na noite de sexta (11), a cantora apresentou no TCA o show que revisita clássicos da música brasileira, com concepção visual dela e de Batman Zavareze.",
-   "tags": [
-    "shows",
-    "cultura"
-   ],
-   "titulo": "Maria Rita lota a Concha com “Redescobrir Vol. 2”",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-12",
-   "id": "n-maria-rita-concha-lotada"
-  },
-  {
    "data": "2026-12-04",
    "fonte": "https://aloalobahia.com/noticias/2026/12/04/maria-rita-apresenta-novo-show-redescobrir-vol-2-em-salvador-ingressos-custam-a-partir-de-r-150/",
    "ordem": 4,
@@ -3137,6 +3278,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-05",
    "id": "n-maria-rita-concha"
+  },
+  {
+   "data": "2026-12-11",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/11/maria-rita-lota-concha-acustica-durante-show-em-salvador/",
+   "ordem": 4,
+   "resumo": "Na noite de sexta (11), a cantora apresentou no TCA o show que revisita clássicos da música brasileira, com concepção visual dela e de Batman Zavareze.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Maria Rita lota a Concha com “Redescobrir Vol. 2”",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-12",
+   "id": "n-maria-rita-concha-lotada"
   },
   {
    "data": "2026-12-04",
@@ -3310,6 +3465,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-16",
    "id": "n-natal-cortejo-ultimas"
+  },
+  {
+   "data": "2026-12-21",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/21/natal-de-salvador-tera-desfile-de-fuscas-pelo-centro-historico-nesta-terca-feira-22/",
+   "ordem": 5,
+   "resumo": "Os carros saem da Rua Chile às 19h de 22 de dezembro e seguem até o Terreiro de Jesus, na programação do Natal de Salvador. O acesso é gratuito.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Desfile de Fuscas percorre o Centro Histórico na terça",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-21",
+   "id": "n-natal-desfile-fuscas"
   },
   {
    "data": "2026-11-28",
@@ -4016,6 +4184,21 @@
    "id": "n-timbalada-35-anos-esgotado"
   },
   {
+   "data": "2026-12-21",
+   "fonte": "https://aloalobahia.com/giro-de-fotos/2026/12/21/puro-suco-de-bahia-ensaio-da-timbalada-movimenta-candeal-as-vesperas-da-chegada-do-verao-veja-fotos/",
+   "ordem": 1,
+   "resumo": "A banda fez mais um ensaio da temporada no domingo (20). A galeria de fotos mostra Buja Ferreira, Denny Denan, Carlinhos Brown e Marcelo Sangalo, filho de Ivete.",
+   "tags": [
+    "timbalada",
+    "ensaios",
+    "shows"
+   ],
+   "titulo": "Timbalada agita o Candeal na véspera do verão",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-21",
+   "id": "n-timbalada-ensaio-2012"
+  },
+  {
    "data": "2026-12-10",
    "fonte": "https://aloalobahia.com/noticias/2026/12/10/em-salvador-ze-felipe-grava-clipe-com-timbalada-e-escandurras-e-avisa-o-hit-do-carnaval-chegou/",
    "ordem": 1,
@@ -4084,6 +4267,19 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-16",
    "id": "n-verao-bahia-pelourinho"
+  },
+  {
+   "data": "2026-12-21",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/21/verao-comeca-oficialmente-nesta-segunda-feira-21-e-deve-ter-temperaturas-acima-da-media-na-bahia/",
+   "ordem": 6,
+   "resumo": "A estação vai até 20 de março. Para a Bahia, o Inema prevê temperaturas mais altas que o normal e chuva entre normal e abaixo da média na maior parte do estado.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Verão começa hoje, às 17h50, com previsão de calor acima da média",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-21",
+   "id": "n-verao-comeca-2112"
   },
   {
    "data": "2026-12-14",
@@ -4173,6 +4369,19 @@
    "id": "n-viva-bonfim-bell-tuca"
   },
   {
+   "data": "2026-12-20",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/20/vlt-de-salvador-tem-programacao-especial-de-natal-com-papai-noel-oficinas-e-feira-criativa-confira/",
+   "ordem": 7,
+   "resumo": "Até 23 de dezembro, há oficinas infantis, apresentações e feira natalina, das 14h às 18h. A Caravana de Natal passa por Santa Luzia e Voluntários da Pátria nesta segunda (21), às 18h.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "VLT de Salvador tem Natal gratuito nas estações até quarta",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-21",
+   "id": "n-vlt-natal-2026"
+  },
+  {
    "data": "2026-12-14",
    "fonte": "https://aloalobahia.com/noticias/2026/12/14/ivete-brown-e-mais-sao-confirmados-em-evento-gratuito-pela-paz-neste-sabado-19-em-salvador/",
    "ordem": 2,
@@ -4258,5 +4467,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-20 16:22"
+ "atualizado": "2026-12-21 10:22"
 }
