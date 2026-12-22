@@ -1400,6 +1400,21 @@
   },
   {
    "data": "2026-12-21",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/21/bailinho-de-quinta-comanda-festa-a-fantasia-em-salvador/",
+   "ordem": 4,
+   "resumo": "O baile será às 18h, na área de eventos da Igreja do Santo Antônio Além do Carmo, com ingressos a partir de R$ 40 pelo Sympla.",
+   "tags": [
+    "carnaval",
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Bailinho de Quinta marca festa à fantasia no Santo Antônio em 16 de janeiro",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-22",
+   "id": "n-bailinho-quinta-fantasia"
+  },
+  {
+   "data": "2026-12-21",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1284-blog-do-marrom-baleia-rosa-de-itapua-comemora-40-anos-em-2027",
    "ordem": 4,
    "resumo": "A comemoração começa na Lavagem de Itapuã, em 28 de janeiro, com homenagem aos criadores da tradição, entre eles Waly Salomão e Rogério Duarte. A atração musical ainda será revelada.",
@@ -1813,6 +1828,19 @@
    "veiculo": "Agora RN",
    "vistoEm": "2026-12-04",
    "id": "n-carnatal-2026-baianos"
+  },
+  {
+   "data": "2026-12-21",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86616-jeronimo-rodrigues-e-raquel-lyra-propoem-roteiro-integrado-entre-bahia-e-pernambuco-no-carnaval-de-2027",
+   "ordem": 3,
+   "resumo": "A ideia, ainda informal, surgiu numa reunião do Consórcio Nordeste em Brasília e foi divulgada pelos dois governadores num vídeo bem-humorado convidando foliões a curtir os dois carnavais.",
+   "tags": [
+    "carnaval"
+   ],
+   "titulo": "Jerônimo e Raquel Lyra sugerem roteiro integrado Bahia–Pernambuco no Carnaval",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-22",
+   "id": "n-carnaval-bahia-pernambuco"
   },
   {
    "data": "2026-12-01",
@@ -2654,6 +2682,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-20",
    "id": "n-gil-racismo-colegio"
+  },
+  {
+   "data": "2026-12-21",
+   "fonte": "https://www.bahianoticias.com.br/noticia/324960-baiano-de-morro-do-chapeu-vive-escritor-joao-ubaldo-em-filme-sobre-glauber-rocha",
+   "ordem": 5,
+   "resumo": "Daniel Feitoza está no elenco de “A Primavera do Dragão”, de Walter Carvalho, que filma no Rio, em Salvador, em Monte Santo e em Cannes.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Ator de Morro do Chapéu vive João Ubaldo no filme sobre Glauber Rocha",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-22",
+   "id": "n-glauber-filme-joao-ubaldo"
   },
   {
    "data": "2026-12-03",
@@ -4093,6 +4134,20 @@
    "id": "n-santa-luzia-procissao"
   },
   {
+   "data": "2026-12-21",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/21/sarajane-recebe-gabriel-mercury-tais-nader-e-luciano-calazans-em-ensaio-gratuito-no-pelourinho/",
+   "ordem": 2,
+   "resumo": "O ensaio começa às 17h, no Largo Tereza Batista, com Gabriel Mercury, Tais Nader e Luciano Calazans como convidados e abertura do DJ Nelo.",
+   "tags": [
+    "ensaios",
+    "shows"
+   ],
+   "titulo": "Sarajane faz Bailinho Axé Pra Você grátis no Pelourinho no domingo (27)",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-22",
+   "id": "n-sarajane-bailinho-2712"
+  },
+  {
    "data": "2026-12-16",
    "fonte": "https://aloalobahia.com/noticias/2026/12/16/sarajane-anuncia-ensaios-de-verao-gratuitos-no-pelourinho/",
    "ordem": 2,
@@ -4395,6 +4450,20 @@
    "id": "n-timbalada-ensaio-2012"
   },
   {
+   "data": "2026-12-22",
+   "fonte": "https://bahia.ba/entretenimento/fa-questiona-formato-dos-ensaios-da-timbalada-e-aponta-incomodos/",
+   "ordem": 1,
+   "resumo": "Em relato nas redes, uma timbaleira apontou superlotação, tempo demais para convidados, repertório e público guardando lugar com sacolas no último ensaio do ano. A matéria não traz resposta da banda.",
+   "tags": [
+    "timbalada",
+    "ensaios"
+   ],
+   "titulo": "Fã da Timbalada critica formato dos ensaios no Candeal",
+   "veiculo": "bahia.ba",
+   "vistoEm": "2026-12-22",
+   "id": "n-timbalada-fa-critica-ensaio"
+  },
+  {
    "data": "2026-12-10",
    "fonte": "https://aloalobahia.com/noticias/2026/12/10/em-salvador-ze-felipe-grava-clipe-com-timbalada-e-escandurras-e-avisa-o-hit-do-carnaval-chegou/",
    "ordem": 1,
@@ -4663,5 +4732,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-22 10:23"
+ "atualizado": "2026-12-22 16:23"
 }
