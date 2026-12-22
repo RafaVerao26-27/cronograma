@@ -2957,21 +2957,6 @@
    "id": "n-ivete-reencontra-bell-sp"
   },
   {
-   "data": "2026-12-04",
-   "fonte": "https://aloalobahia.com/noticias/2026/12/04/ivete-sangalo-apresenta-novas-musicas-para-o-carnaval-2027-em-onibus-panoramico-pelas-ruas-de-salvador-veja-video/",
-   "ordem": 1,
-   "resumo": "Num tour de teto aberto que passou pelo circuito Barra-Ondina na sexta (4), Ivete cantou três músicas novas para 2027 — “Salvador City”, “Carnaval com Você” e “Ombrinho pro Lado” — e revelou o tema “Geleia Elétrica”, inspirado na Tropicália.",
-   "tags": [
-    "ivete",
-    "lancamento",
-    "carnaval"
-   ],
-   "titulo": "Ivete apresenta “Salvador City” em ônibus pela cidade; lançamento em 11/12",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-05",
-   "id": "n-ivete-salvador-city"
-  },
-  {
    "data": "2026-12-11",
    "fonte": "https://aloalobahia.com/noticias/2026/12/11/ivete-sangalo-lanca-salvador-city-sua-aposta-para-o-carnaval-2027-em-homenagem-a-capital-baiana/",
    "ordem": 1,
@@ -2985,6 +2970,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-11",
    "id": "n-ivete-salvador-city-lancada"
+  },
+  {
+   "data": "2026-12-04",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/04/ivete-sangalo-apresenta-novas-musicas-para-o-carnaval-2027-em-onibus-panoramico-pelas-ruas-de-salvador-veja-video/",
+   "ordem": 1,
+   "resumo": "Num tour de teto aberto que passou pelo circuito Barra-Ondina na sexta (4), Ivete cantou três músicas novas para 2027 — “Salvador City”, “Carnaval com Você” e “Ombrinho pro Lado” — e revelou o tema “Geleia Elétrica”, inspirado na Tropicália.",
+   "tags": [
+    "ivete",
+    "lancamento",
+    "carnaval"
+   ],
+   "titulo": "Ivete apresenta “Salvador City” em ônibus pela cidade; lançamento em 11/12",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-ivete-salvador-city"
   },
   {
    "data": "2026-11-25",
@@ -3014,6 +3014,19 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-06",
    "id": "n-ivete-shakira-salvador"
+  },
+  {
+   "data": "2026-12-20",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86607-video-mae-momento-entre-shawn-mendes-e-ivete-sangalo-encanta-fas-nas-redes",
+   "ordem": 2,
+   "resumo": "O vídeo foi publicado no Instagram da cantora no domingo (20). Ivete contou que os dois já se conheciam bem antes de o canadense passar uma temporada na Bahia.",
+   "tags": [
+    "ivete"
+   ],
+   "titulo": "Shawn Mendes chama Ivete de “mãe” em vídeo que encanta os fãs",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-22",
+   "id": "n-ivete-shawn-mendes-mae"
   },
   {
    "data": "2026-12-15",
@@ -3349,20 +3362,6 @@
    "id": "n-margareth-minc-lula4"
   },
   {
-   "data": "2026-12-04",
-   "fonte": "https://aloalobahia.com/noticias/2026/12/04/maria-rita-apresenta-novo-show-redescobrir-vol-2-em-salvador-ingressos-custam-a-partir-de-r-150/",
-   "ordem": 4,
-   "resumo": "O show é na sexta (11), às 19h, na Concha Acústica do TCA; ingressos a partir de R$ 150 (meia) pelo Sympla e na bilheteria, com opção solidária mediante 1 kg de alimento.",
-   "tags": [
-    "shows",
-    "cultura"
-   ],
-   "titulo": "Maria Rita traz “Redescobrir Vol. 2” à Concha em 11/12",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-05",
-   "id": "n-maria-rita-concha"
-  },
-  {
    "data": "2026-12-11",
    "fonte": "https://aloalobahia.com/noticias/2026/12/11/maria-rita-lota-concha-acustica-durante-show-em-salvador/",
    "ordem": 4,
@@ -3375,6 +3374,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-12",
    "id": "n-maria-rita-concha-lotada"
+  },
+  {
+   "data": "2026-12-04",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/04/maria-rita-apresenta-novo-show-redescobrir-vol-2-em-salvador-ingressos-custam-a-partir-de-r-150/",
+   "ordem": 4,
+   "resumo": "O show é na sexta (11), às 19h, na Concha Acústica do TCA; ingressos a partir de R$ 150 (meia) pelo Sympla e na bilheteria, com opção solidária mediante 1 kg de alimento.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Maria Rita traz “Redescobrir Vol. 2” à Concha em 11/12",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-05",
+   "id": "n-maria-rita-concha"
   },
   {
    "data": "2026-12-04",
@@ -3453,6 +3466,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-04",
    "id": "n-muncab-acaraje-santa-barbara"
+  },
+  {
+   "data": "2026-12-21",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/21/muncab-anuncia-fechamento-temporario-em-salvador-entenda/",
+   "ordem": 6,
+   "resumo": "O museu do Centro Histórico suspende a visitação para montar novas mostras. Reabre em 8 de janeiro com “A Cidade Encantada”, do artista baiano Babalu.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "MUNCAB fecha de 23/12 a 7/1 para trocar exposições",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-22",
+   "id": "n-muncab-fecha-temporario"
   },
   {
    "data": "2026-12-10",
@@ -3660,6 +3686,23 @@
    "id": "n-olodum-novembro-negro"
   },
   {
+   "data": "2026-12-22",
+   "fonte": "https://www.bnews.com.br/noticias/entretenimento/carnaval-de-salvador-2027-ordem-dos-desfiles-de-ivete-bell-e-daniela-e-divulgada.html",
+   "ordem": 1,
+   "resumo": "Ivete puxa o Coruja na Barra-Ondina no sábado (6/2) e na segunda (8/2), com saída prevista para as 14h. O Camaleão de Bell sai em segundo no domingo e na segunda e abre a terça; o Crocodilo de Daniela é o 5º no domingo e o 7º na segunda, e a Timbalada desfila na sexta e no sábado.",
+   "tags": [
+    "carnaval",
+    "ivete",
+    "bell",
+    "daniela",
+    "timbalada"
+   ],
+   "titulo": "Sai a ordem dos desfiles do Carnaval 2027: Ivete no sábado e na segunda",
+   "veiculo": "BNews",
+   "vistoEm": "2026-12-22",
+   "id": "n-ordem-desfiles-2027"
+  },
+  {
    "data": "2026-12-07",
    "fonte": "https://aloalobahia.com/noticias/2026/12/07/mayra-andrade-abre-festival-com-show-gratuito-nesta-quinta-10/",
    "ordem": 4,
@@ -3728,6 +3771,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-15",
    "id": "n-peixe-audiovisual-lancado"
+  },
+  {
+   "data": "2026-12-21",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/21/alexandre-peixe-comanda-edicao-unica-do-axezin-em-salvador/",
+   "ordem": 5,
+   "resumo": "A festa é em 25 de dezembro, a partir das 17h, no Cerimonial Conceição da Praia. Os ingressos são vendidos pela Ticketmaker; a matéria não informa os preços.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Alexandre Peixe faz edição única do Axézin no dia de Natal",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-22",
+   "id": "n-peixe-axezin-natal"
   },
   {
    "data": "2026-12-02",
@@ -4253,6 +4309,20 @@
    "id": "n-tais-araujo-mudando-de-pele"
   },
   {
+   "data": "2026-12-21",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/21/tatau-comanda-novo-ensaio-de-verao-apos-estreia-com-ingressos-esgotados-em-salvador/",
+   "ordem": 3,
+   "resumo": "Depois de esgotar a estreia em 18/12, que teve Ricardo Chaves e Filhos de Jorge, o cantor volta ao Rio Vermelho às 20h. Os ingressos estão no Sympla.",
+   "tags": [
+    "ensaios",
+    "shows"
+   ],
+   "titulo": "Tatau marca novo ensaio de verão na Casa Rosa em 7 de janeiro",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-22",
+   "id": "n-tatau-ensaio-0701"
+  },
+  {
    "data": "2026-11-30",
    "fonte": "https://aloalobahia.com/noticias/2026/11/30/tatau-abre-temporada-de-verao-com-show-especial-no-rio-vermelho-saiba-detalhes/",
    "ordem": 2,
@@ -4278,6 +4348,21 @@
    "veiculo": "Correio",
    "vistoEm": "2026-12-16",
    "id": "n-teto-original-brown"
+  },
+  {
+   "data": "2026-12-21",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/21/teto-lota-largo-do-pelourinho-em-show-gratuito-com-participacao-de-carlinhos-brown/",
+   "ordem": 4,
+   "resumo": "No domingo (20), o rapper lançou ao vivo o álbum “Original” no Largo do Pelourinho e cantou com Brown a parceria “Afrobitê”. A noite teve também Raysson, Cinara e Repiquesia, entre outros.",
+   "tags": [
+    "shows",
+    "lancamento",
+    "cultura"
+   ],
+   "titulo": "Teto lota o Pelourinho em show grátis com Carlinhos Brown",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-22",
+   "id": "n-teto-pelourinho-brown"
   },
   {
    "data": "2026-12-06",
@@ -4578,5 +4663,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-21 16:22"
+ "atualizado": "2026-12-22 10:23"
 }
