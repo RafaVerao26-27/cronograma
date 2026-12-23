@@ -2300,6 +2300,20 @@
    "id": "n-daniela-multishow-2026"
   },
   {
+   "data": "2026-12-22",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/22/daniela-mercury-abre-2027-com-tradicional-show-por-do-som-no-farol-da-barra",
+   "ordem": 1,
+   "resumo": "A cantora confirmou a 27ª edição do show tradicional de 1º de janeiro e convidou o público pelas redes. A matéria não informa horário nem se haverá cobrança.",
+   "tags": [
+    "daniela",
+    "shows"
+   ],
+   "titulo": "Daniela Mercury abre 2027 com o Pôr do Som no Farol da Barra",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-23",
+   "id": "n-daniela-por-do-som-2027"
+  },
+  {
    "data": "2026-12-16",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1266-blog-do-marrom-cantor-dao-black-aposta-na-nova-musica-brisas-apos-turne-na-africa",
    "ordem": 7,
@@ -2380,6 +2394,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-07",
    "id": "n-durval-69-anos"
+  },
+  {
+   "data": "2026-12-21",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1286-blog-do-marrom-projeto-ta-na-mesa-estreia-hoje-na-orla-de-pituacu",
+   "ordem": 2,
+   "resumo": "A apresentação será na Barraca Maré Blu, em Vilas do Atlântico, com abertura da banda Abre Asas. Os mesmos músicos estreiam o projeto Tá na Mesa, às segundas do verão, na Orla de Pituaçu.",
+   "tags": [
+    "durval",
+    "shows"
+   ],
+   "titulo": "Durval Lelys faz show depois da Corrida de Vilas, em 27 de dezembro",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-23",
+   "id": "n-durval-corrida-vilas-2712"
   },
   {
    "data": "2026-12-09",
@@ -3600,6 +3628,19 @@
    "id": "n-murais-oxum-conceicao"
   },
   {
+   "data": "2026-12-22",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/22/museus-da-bahia-terao-horarios-especiais-no-natal-e-reveillon-confira-a-programacao-completa/",
+   "ordem": 4,
+   "resumo": "MAB, MAM, MAC_Bahia, Solar Ferrão e outros espaços do estado têm horário especial nas festas. Nos outros dias, a maioria abre de terça a domingo, com variações por unidade.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Museus do IPAC fecham em 24, 25 e 31/12 e no 1º de janeiro",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-23",
+   "id": "n-museus-ipac-natal-reveillon"
+  },
+  {
    "data": "2026-12-01",
    "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86405-musical-gil-andar-com-fe-tera-temporada-em-salvador-em-2027-saiba-mais",
    "ordem": 3,
@@ -3748,6 +3789,20 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-15",
    "id": "n-netinho-cinzas-guarajuba"
+  },
+  {
+   "data": "2026-12-22",
+   "fonte": "https://www.correio24horas.com.br/em-alta/caetano-veloso-e-confirmado-em-festival-que-reune-anitta-gilberto-gil-e-baianasystem-em-2027-1226",
+   "ordem": 5,
+   "resumo": "O festival será em 24 e 25 de abril, no Parque Villa-Lobos, em São Paulo. Caetano e o BaianaSystem, que convida Gil, tocam no domingo; Anitta e Gilsons, no sábado.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Caetano entra no Nômade 2027, que terá BaianaSystem com Gilberto Gil",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-23",
+   "id": "n-nomade-caetano-baiana-gil"
   },
   {
    "data": "2026-12-11",
@@ -4324,6 +4379,19 @@
    "id": "n-shakira-equipe-deixa-brasil"
   },
   {
+   "data": "2026-12-23",
+   "fonte": "https://www.bnews.com.br/noticias/entretenimento/reviravolta-shakira-tem-estadio-cancelado-para-show-no-brasil-e-procon-cobra-respostas.html",
+   "ordem": 3,
+   "resumo": "O governo capixaba cancelou a reserva do Kleber Andrade para 3 de janeiro, e o Procon-ES notificou as empresas envolvidas. A data de 6 de janeiro na Fonte Nova continua de pé, com vendas retomadas.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Show de Shakira no Espírito Santo perde o estádio; Salvador segue mantido",
+   "veiculo": "BNews",
+   "vistoEm": "2026-12-23",
+   "id": "n-shakira-es-cancelado-ssa-mantido"
+  },
+  {
    "data": "2026-12-19",
    "fonte": "https://aloalobahia.com/noticias/2026/12/19/grupo-on-line-assume-realizacao-do-show-de-shakira-em-salvador-e-anuncia-retomada-da-venda-de-ingressos/",
    "ordem": 3,
@@ -4811,5 +4879,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-23 10:22"
+ "atualizado": "2026-12-23 16:22"
 }
