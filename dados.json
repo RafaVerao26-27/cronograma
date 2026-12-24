@@ -1231,6 +1231,21 @@
       "id": "n-agenda-fds-1712"
     },
     {
+      "data": "2026-12-24",
+      "fonte": "https://www.ibahia.com/agenda-cultural/filhos-de-jorge-jammil-e-mais-veja-a-agenda-cultural-de-salvador-e-rms-entre-25-e-27-de-dezembro-394832",
+      "ordem": 1,
+      "resumo": "Na sexta (25), Filhos de Jorge fazem o Som de Jorge na Chácara Baluarte e Alexandre Peixe comanda o Axézin de Natal. No domingo (27), Sarajane faz o Bailinho Axé Pra Você no Pelourinho e o Jammil toca na Ponta de Humaitá, ambos gratuitos.",
+      "tags": [
+        "shows",
+        "ensaios",
+        "cultura"
+      ],
+      "titulo": "Agenda do Natal tem Filhos de Jorge, Axézin de Peixe e Jammil grátis",
+      "veiculo": "iBahia",
+      "vistoEm": "2026-12-24",
+      "id": "n-agenda-fds-2512"
+    },
+    {
       "data": "2026-11-27",
       "fonte": "https://aloalobahia.com/noticias/2026/11/27/joao-gomes-mumuzinho-e-alpha-blondy-confira-os-shows-e-festas-do-fim-de-semana-em-salvador/",
       "ordem": 2,
@@ -1534,6 +1549,19 @@
       "id": "n-bonfim-gratidao-natal"
     },
     {
+      "data": "2026-12-23",
+      "fonte": "https://aloalobahia.com/noticias/2026/12/23/transito-no-bonfim-tera-interdicoes-e-proibicao-de-estacionamento-durante-festas-de-fim-e-inicio-de-ano-em-salvador/",
+      "ordem": 2,
+      "resumo": "A Transalvador fecha o Largo do Bonfim aos carros das 5h às 19h nas duas sextas-feiras e proíbe estacionar na Ladeira. Haverá ordenamento também nas missas campais de 27/12 e 3/1 e nas novenas de 7 a 16 de janeiro.",
+      "tags": [
+        "cultura"
+      ],
+      "titulo": "Bonfim terá trânsito fechado nas sextas de 25/12 e 1º/1",
+      "veiculo": "Alô Alô Bahia",
+      "vistoEm": "2026-12-24",
+      "id": "n-bonfim-transito-festas"
+    },
+    {
       "data": "2026-12-17",
       "fonte": "https://aloalobahia.com/noticias/2026/12/17/teatro-castro-alves-recebe-espetaculo-que-celebra-o-axe-music-e-o-carnaval-de-salvador/",
       "ordem": 5,
@@ -1711,6 +1739,19 @@
       "veiculo": "Alô Alô Bahia",
       "vistoEm": "2026-12-19",
       "id": "n-cafe-cana-glauber-rocha"
+    },
+    {
+      "data": "2026-12-23",
+      "fonte": "https://aloalobahia.com/noticias/2026/12/23/caixa-cultural-salvador-tem-horario-especial-de-fim-de-ano-para-visitacao-confira-os-horarios/",
+      "ordem": 3,
+      "resumo": "A unidade da Carlos Gomes não abre em 24, 25 e 31/12 nem em 1º/1; nos outros dias funciona de terça a domingo, das 9h às 18h. Em cartaz até 17 de janeiro, a exposição “Narrativas da Beleza” reúne 15 artistas do Subúrbio.",
+      "tags": [
+        "cultura"
+      ],
+      "titulo": "Caixa Cultural fecha nos feriados e mantém mostra do Acervo da Laje",
+      "veiculo": "Alô Alô Bahia",
+      "vistoEm": "2026-12-24",
+      "id": "n-caixa-cultural-fim-de-ano"
     },
     {
       "data": "2026-11-27",
@@ -1892,6 +1933,19 @@
       "veiculo": "A Tarde",
       "vistoEm": "2026-12-03",
       "id": "n-carnaval-cadastro-veiculos"
+    },
+    {
+      "data": "2026-12-22",
+      "fonte": "https://atarde.com.br/carnaval/orgaos-definem-estrategias-de-emergencia-para-carnaval-salvador-2027-1413532",
+      "ordem": 4,
+      "resumo": "Órgãos municipais e estaduais, de polícias a Saltur e Transalvador, começaram a alinhar o atendimento a emergências na folia. Um simulado está marcado para 26 de janeiro, às 18h, com concentração no Farol da Barra.",
+      "tags": [
+        "carnaval"
+      ],
+      "titulo": "Codesal e Samu preparam plano de emergência do Carnaval 2027",
+      "veiculo": "A Tarde",
+      "vistoEm": "2026-12-24",
+      "id": "n-carnaval-emergencia-simulado"
     },
     {
       "data": "2026-12-15",
@@ -4962,5 +5016,5 @@
       "id": "post-maga-convida-2027"
     }
   ],
-  "atualizado": "2026-12-24 10:22"
+  "atualizado": "2026-12-24 16:23"
 }
