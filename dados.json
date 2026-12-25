@@ -2288,6 +2288,20 @@
       "id": "n-coral-ecumenico-natal"
     },
     {
+      "data": "2026-12-25",
+      "fonte": "https://aloalobahia.com/noticias/2026/12/25/coro-barroco-na-bahia-se-apresenta-em-missas-na-catedral-basilica-veja-video/",
+      "ordem": 3,
+      "resumo": "Coro e orquestra já fizeram cinco apresentações na Catedral Basílica, no Centro Histórico. As duas últimas são nesta sexta (25) e no sábado (26), às 18h30.",
+      "tags": [
+        "cultura",
+        "shows"
+      ],
+      "titulo": "Coro Barroco na Bahia canta nas missas de Natal da Catedral",
+      "veiculo": "Alô Alô Bahia",
+      "vistoEm": "2026-12-25",
+      "id": "n-coro-barroco-catedral-natal"
+    },
+    {
       "data": "2026-12-16",
       "fonte": "https://aloalobahia.com/noticias/2026/12/16/corrida-100-voce-esgota-ingressos-para-estreia-em-sao-paulo/",
       "ordem": 6,
@@ -4454,6 +4468,20 @@
       "id": "n-reveillon-itacare-timbalada"
     },
     {
+      "data": "2026-12-24",
+      "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1297-blog-do-marrom-santo-antonio-alem-do-carmo-tera-reveillon-gratuito",
+      "ordem": 2,
+      "resumo": "A festa no Largo começa às 20h de 31 de dezembro, com Vixe Mainha, Planeta Axé, Voa Dois e o cantor Filipinho.",
+      "tags": [
+        "shows",
+        "cultura"
+      ],
+      "titulo": "Santo Antônio Além do Carmo terá Réveillon grátis com axé",
+      "veiculo": "Bahia Notícias",
+      "vistoEm": "2026-12-25",
+      "id": "n-reveillon-santo-antonio-gratis"
+    },
+    {
       "data": "2026-12-05",
       "fonte": "https://aloalobahia.com/noticias/2026/12/05/salvador-recebe-maior-feira-de-chocolate-do-mundo-na-proxima-semana-com-entrada-gratuita-confira-programacao/",
       "ordem": 1,
@@ -4879,6 +4907,21 @@
       "id": "n-timbalada-fa-critica-ensaio"
     },
     {
+      "data": "2026-12-24",
+      "fonte": "https://aloalobahia.com/noticias/2026/12/24/timbalada-anuncia-maratona-de-shows-entre-natal-e-inicio-de-janeiro-confira-agenda/",
+      "ordem": 1,
+      "resumo": "A agenda passa por Juazeiro, Ilhéus, Itacaré, Trancoso e Conde, e tem a Virada Salvador em 1º de janeiro. Em 3/1 a banda volta ao Candyall, com ensaios também em 17/1 e 14/2.",
+      "tags": [
+        "timbalada",
+        "shows",
+        "ensaios"
+      ],
+      "titulo": "Timbalada emenda shows do Natal ao primeiro ensaio de 2027",
+      "veiculo": "Alô Alô Bahia",
+      "vistoEm": "2026-12-25",
+      "id": "n-timbalada-maratona-fim-de-ano"
+    },
+    {
       "data": "2026-12-10",
       "fonte": "https://aloalobahia.com/noticias/2026/12/10/em-salvador-ze-felipe-grava-clipe-com-timbalada-e-escandurras-e-avisa-o-hit-do-carnaval-chegou/",
       "ordem": 1,
@@ -5147,5 +5190,5 @@
       "id": "post-maga-convida-2027"
     }
   ],
-  "atualizado": "2026-12-25 10:22"
+  "atualizado": "2026-12-25 16:22"
 }
