@@ -424,6 +424,17 @@
       "id": "axezin-de-natal-2026"
     },
     {
+      "adicionadoEm": "2026-12-25",
+      "data": "2027-01-23",
+      "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+      "inicio": "22:30",
+      "local": "Ginga Casa Brasileira, Rio Vermelho",
+      "nome": "Baile da Cabra",
+      "obs": "Mesmo dia da 1ª jornada pedagógica",
+      "tipo": "musica",
+      "id": "baile-da-cabra-2301"
+    },
+    {
       "adicionadoEm": "2026-12-18",
       "atracoes": "Sarajane, DJs e convidados",
       "data": "2026-12-27",
@@ -450,6 +461,19 @@
       "id": "bailinho-de-quinta-caixa"
     },
     {
+      "adicionadoEm": "2026-12-25",
+      "atracoes": "Bailinho de Quinta + concurso de fantasias",
+      "data": "2027-01-16",
+      "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+      "inicio": "18:00",
+      "link": "https://www.sympla.com.br/evento/bailinho-de-quinta-a-fantasia/3686951",
+      "local": "Largo de Santo Antônio Além do Carmo",
+      "nome": "Bailinho de Quinta à Fantasia",
+      "obs": "18h às 23h30; mesmo dia do ensaio de Claudia (14h)",
+      "tipo": "axe",
+      "id": "bailinho-quinta-fantasia"
+    },
+    {
       "adicionadoEm": "2026-12-14",
       "data": "2027-01-31",
       "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
@@ -474,6 +498,17 @@
       "id": "bencao-olodum"
     },
     {
+      "adicionadoEm": "2026-12-25",
+      "data": "2027-01-30",
+      "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+      "inicio": "15:00",
+      "local": "Pituba",
+      "nome": "Bloco da Resenha",
+      "obs": "Mesmo dia do Furdunço e Maga Convida",
+      "tipo": "arlivre",
+      "id": "bloco-da-resenha-2027"
+    },
+    {
       "adicionadoEm": "2026-12-07",
       "data": "2027-01-30",
       "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
@@ -494,15 +529,6 @@
       "tipo": "bar",
       "valor": "Entrada gratuita, sem couvert",
       "id": "boteco-jubiabar"
-    },
-    {
-      "adicionadoEm": "2026-11-28",
-      "data": "2026-12-20",
-      "fonte": "https://atarde.com.br/verao/timbalada-divulga-datas-dos-ensaios-de-verao-em-salvador-confira-1405477",
-      "local": "Candyall Guetho Square",
-      "nome": "Ensaio da Timbalada",
-      "tipo": "ensaio",
-      "id": "c1"
     },
     {
       "adicionadoEm": "2026-11-28",
@@ -565,6 +591,18 @@
       "id": "canto-da-sereiona"
     },
     {
+      "adicionadoEm": "2026-12-25",
+      "fonte": "https://www.ibahia.com/agenda-cultural/filhos-de-jorge-jammil-e-mais-veja-a-agenda-cultural-de-salvador-e-rms-entre-25-e-27-de-dezembro-394832",
+      "link": "https://www.guicheweb.com.br/circoportugalsalvador",
+      "local": "Avenida Paralela",
+      "nome": "Circo Portugal – sessões de fim de ano",
+      "obs": "Com atração de águas dançantes",
+      "quando": "Sexta a domingo, 17h30 e 20h",
+      "tipo": "passeio",
+      "valor": "A partir de R$ 30",
+      "id": "circo-portugal"
+    },
+    {
       "adicionadoEm": "2026-12-18",
       "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
       "link": "https://clubedosamba.com/ingressos/",
@@ -587,32 +625,6 @@
       "obs": "Corrida em clima de Carnaval; mesmo dia da 1ª jornada pedagógica",
       "tipo": "arlivre",
       "id": "corre-carnaval-folia-2027"
-    },
-    {
-      "adicionadoEm": "2026-12-21",
-      "atracoes": "Cortejo Afro, com participação de Jau",
-      "data": "2026-12-21",
-      "fonte": "https://www.bahianoticias.com.br/bnhall/noticia/11562-cortejo-afro-anuncia-primeiro-ensaio-de-verao-no-pelourinho",
-      "inicio": "20:00",
-      "local": "Praça Tieta, Pelourinho",
-      "nome": "Ensaio de Verão do Cortejo Afro com Jau",
-      "obs": "Primeiro ensaio da temporada; ingressos no Meu Bilhete",
-      "tipo": "ensaio",
-      "valor": "A partir de R$ 100",
-      "id": "cortejo-afro-2112"
-    },
-    {
-      "adicionadoEm": "2026-12-18",
-      "atracoes": "Samba Chula Poder do Samba, Samba Duro Hody Bamba e Samba do Boi Boca de Ouro",
-      "data": "2026-12-20",
-      "fonte": "https://www.salvadordabahia.com/eventos/coletivo-nosso-kilombo-promove-cortejo-em-celebracao-a-festa-de-sao-tome/",
-      "inicio": "16:00",
-      "local": "Praça Dorival Caymmi, Itapuã, até o Cruzeiro de Piatã",
-      "nome": "Cortejo da Festa de São Tomé (Nosso Kilombo)",
-      "obs": "Concentração às 16h; programação das 17h30 às 23h30. Mesmo dia da piscina na casa de Ganem",
-      "tipo": "samba",
-      "valor": "Gratuito",
-      "id": "cortejo-sao-tome-2026"
     },
     {
       "adicionadoEm": "2026-12-14",
@@ -639,6 +651,19 @@
       "tipo": "arlivre",
       "valor": "Gratuito",
       "id": "ensaio-raizes"
+    },
+    {
+      "adicionadoEm": "2026-12-25",
+      "atracoes": "Tatau",
+      "data": "2027-01-07",
+      "fonte": "https://muitainformacao.com.br/cultura/tatau-confirma-novo-ensaio-de-verao-para-janeiro-em-salvador-veja-como-garantir-ingressos/",
+      "inicio": "20:00",
+      "link": "https://sympla.com.br/evento/ensaios-de-tatau/3686987",
+      "local": "Casa Rosa, Rio Vermelho",
+      "nome": "Ensaio de Tatau",
+      "obs": "Axé das antigas, ex-Araketu",
+      "tipo": "ensaio",
+      "id": "ensaio-tatau-0701"
     },
     {
       "adicionadoEm": "2026-12-07",
@@ -728,18 +753,6 @@
       "id": "heranca-de-batuque"
     },
     {
-      "adicionadoEm": "2026-11-30",
-      "atracoes": "Ivete Sangalo e Orquestra Sinfônica da Bahia",
-      "data": "2026-12-19",
-      "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86287-natal-das-estrelas-da-osba-tera-ivete-sangalo-e-zeca-baleiro-em-shows-beneficentes",
-      "inicio": "20:00",
-      "local": "Sala Principal do Teatro Castro Alves",
-      "nome": "Natal das Estrelas – OSBA recebe Ivete Sangalo",
-      "obs": "Beneficente (Martagão Gesteira). Ingressos no Sympla e bilheteria do TCA",
-      "tipo": "axe",
-      "id": "ivete-natal-estrelas"
-    },
-    {
       "adicionadoEm": "2026-12-21",
       "atracoes": "Ivete Sangalo",
       "data": "2027-02-05",
@@ -750,6 +763,20 @@
       "tipo": "axe",
       "valor": "Gratuito",
       "id": "ivete-pipoca-sexta-carnaval"
+    },
+    {
+      "adicionadoEm": "2026-12-25",
+      "atracoes": "Geleia Solar",
+      "data": "2026-12-26",
+      "fonte": "https://www.ibahia.com/agenda-cultural/filhos-de-jorge-jammil-e-mais-veja-a-agenda-cultural-de-salvador-e-rms-entre-25-e-27-de-dezembro-394832",
+      "inicio": "18:00",
+      "link": "https://www.sympla.com.br/evento/jam-no-mam-26-de-dezembro-de-2026/3681119",
+      "local": "MAM Bahia, Solar do Unhão – Comércio",
+      "nome": "JAM no MAM – última de 2026",
+      "obs": "Jazz ao pôr do sol; dá para emendar com o Brega a Dois",
+      "tipo": "musica",
+      "valor": "A partir de R$ 20",
+      "id": "jam-mam-2612"
     },
     {
       "adicionadoEm": "2026-12-18",
@@ -814,18 +841,6 @@
       "id": "melhor-segunda-trio-0102"
     },
     {
-      "adicionadoEm": "2026-12-14",
-      "atracoes": "Zeca Baleiro e Orquestra Sinfônica da Bahia",
-      "data": "2026-12-20",
-      "fonte": "https://aloalobahia.com/noticias/2026/11/25/salvador-tera-shows-de-ivete-sangalo-liniker-e-maria-rita-em-dezembro-veja-programacao/",
-      "inicio": "19:00",
-      "local": "Teatro Castro Alves",
-      "nome": "Natal das Estrelas – OSBA recebe Zeca Baleiro",
-      "obs": "Beneficente (Hospital Martagão Gesteira)",
-      "tipo": "musica",
-      "id": "natal-estrelas-zeca-baleiro"
-    },
-    {
       "adicionadoEm": "2026-12-11",
       "atracoes": "Desfiles, shows, vilas temáticas",
       "data": "2026-12-10",
@@ -859,6 +874,16 @@
       "obs": "Horário e local ainda sem confirmação do Ilê. Mesmo dia do ensaio de Claudia Leitte (14h)",
       "tipo": "musica",
       "id": "noite-beleza-negra-2027"
+    },
+    {
+      "adicionadoEm": "2026-12-25",
+      "data": "2027-02-03",
+      "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+      "link": "https://vendas.ticketmaker.com.br/evento/oboe-de-carnaval/29608-203/balcao",
+      "local": "Salvador",
+      "nome": "Oboé Salvador – edição Carnaval",
+      "tipo": "musica",
+      "id": "oboe-carnaval-2027"
     },
     {
       "adicionadoEm": "2026-12-18",
@@ -1006,6 +1031,35 @@
       "id": "samba-de-oya-marujada"
     },
     {
+      "adicionadoEm": "2026-12-25",
+      "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
+      "local": "Largo da Saúde",
+      "nome": "Samba no Largo da Saúde",
+      "quando": "Toda sexta",
+      "tipo": "arlivre",
+      "valor": "Gratuito",
+      "id": "samba-largo-saude"
+    },
+    {
+      "adicionadoEm": "2026-12-25",
+      "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
+      "local": "A Marujada, Rua dos Marchantes, 81, Santo Antônio Além do Carmo",
+      "nome": "Roda de samba no A Marujada",
+      "quando": "Quartas e quintas",
+      "tipo": "bar",
+      "id": "samba-marujada-semana"
+    },
+    {
+      "adicionadoEm": "2026-12-25",
+      "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
+      "local": "Pirambeira Bar, Pituba",
+      "nome": "Samba no Pirambeira Bar",
+      "obs": "Entrada a consultar no local",
+      "quando": "Segunda a domingo",
+      "tipo": "bar",
+      "id": "samba-pirambeira"
+    },
+    {
       "adicionadoEm": "2026-12-18",
       "data": "2026-12-27",
       "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
@@ -1028,6 +1082,16 @@
       "tipo": "samba",
       "valor": "A partir de R$ 40",
       "id": "samba-saboeiro-yemanja"
+    },
+    {
+      "adicionadoEm": "2026-12-25",
+      "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
+      "local": "Federação",
+      "nome": "Samba de São Lázaro",
+      "quando": "Sextas, quinzenalmente",
+      "tipo": "samba",
+      "valor": "Gratuito",
+      "id": "samba-sao-lazaro"
     },
     {
       "adicionadoEm": "2026-12-21",
@@ -1088,6 +1152,19 @@
       "tipo": "ensaio",
       "valor": "A partir de R$ 70",
       "id": "som-de-jorge"
+    },
+    {
+      "adicionadoEm": "2026-12-25",
+      "data": "2027-01-16",
+      "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
+      "inicio": "19:00",
+      "link": "https://www.bilheteriadigital.com/suco-de-bahia-16-de-janeiro",
+      "local": "Largo da Tieta, Pelourinho",
+      "nome": "Suco de Bahia",
+      "obs": "Vendas online encerradas no site; 18+",
+      "tipo": "samba",
+      "valor": "R$ 55 (meia) / R$ 110 (inteira)",
+      "id": "suco-de-bahia-1601"
     },
     {
       "adicionadoEm": "2026-12-04",
@@ -1481,18 +1558,17 @@
       "id": "n-banho-mar-fantasia-2027"
     },
     {
-      "data": "2026-11-24",
-      "fonte": "https://aloalobahia.com/noticias/2026/11/24/quanto-custa-sair-nos-blocos-de-bell-marques-no-carnaval-de-salvador-2027/",
-      "ordem": 4,
-      "resumo": "Bell puxa Bloco da Quinta, Vumbora e Camaleão em seis dias seguidos, de 4 a 9 de fevereiro, no circuito Barra-Ondina. Os abadás vão de cerca de R$ 1 mil a quase R$ 2 mil por dia.",
+      "data": "2026-12-24",
+      "fonte": "https://aloalobahia.com/noticias/2026/12/24/salvador-e-destaque-em-reportagem-internacional-sobre-a-heranca-afro-brasileira-no-pais/",
+      "ordem": 5,
+      "resumo": "A reportagem internacional cita o Pelourinho, o Olodum e o samba-reggae, as baianas de acarajé e a capoeira, além de roteiros de turismo afro na cidade.",
       "tags": [
-        "bell",
-        "carnaval"
+        "cultura"
       ],
-      "titulo": "Quanto custa sair nos três blocos de Bell em 2027",
+      "titulo": "BBC aponta Salvador como destino para conhecer a herança afro-brasileira",
       "veiculo": "Alô Alô Bahia",
-      "vistoEm": "2026-11-29",
-      "id": "n-bell-blocos-precos"
+      "vistoEm": "2026-12-25",
+      "id": "n-bbc-salvador-heranca-afro"
     },
     {
       "data": "2026-12-08",
@@ -1521,6 +1597,19 @@
       "veiculo": "Alô Alô Bahia",
       "vistoEm": "2026-12-20",
       "id": "n-bell-corrida-sp-estreia"
+    },
+    {
+      "data": "2026-12-24",
+      "fonte": "https://aloalobahia.com/noticias/2026/12/24/bell-marques-celebra-natal-com-a-familia-em-salvador-da-nossa-melhor-maneira/",
+      "ordem": 3,
+      "resumo": "O cantor reuniu a esposa, os filhos Rafa e Pipo e a família em casa, como manda a tradição, antes de começar a maratona de shows do verão.",
+      "tags": [
+        "bell"
+      ],
+      "titulo": "Bell celebra o primeiro Natal da neta Malu no Corredor da Vitória",
+      "veiculo": "Alô Alô Bahia",
+      "vistoEm": "2026-12-25",
+      "id": "n-bell-natal-familia"
     },
     {
       "data": "2026-12-22",
@@ -3004,6 +3093,21 @@
       "id": "n-ivete-corrida-campo-grande"
     },
     {
+      "data": "2026-12-24",
+      "fonte": "https://portalmf.com.br/index.php/2026/12/24/48300ivete-sangalo-e-fitdance-lancam-coreografia-de-salvador-city-musica-aposta-para-o-carnaval-2027/",
+      "ordem": 1,
+      "resumo": "O vídeo com os passos da aposta de Ivete para o Carnaval 2027 está no canal do FitDance no YouTube. A música, composta numa imersão em Juazeiro, é assinada por Ivete, Samir Trindade, Radamés Venâncio e Gigi Cerqueira.",
+      "tags": [
+        "ivete",
+        "lancamento",
+        "carnaval"
+      ],
+      "titulo": "Ivete e FitDance soltam a coreografia oficial de “Salvador City”",
+      "veiculo": "Portal MF",
+      "vistoEm": "2026-12-25",
+      "id": "n-ivete-fitdance-salvador-city"
+    },
+    {
       "data": "2026-12-18",
       "fonte": "https://aloalobahia.com/noticias/2026/12/18/liniker-recebe-ivete-sangalo-em-show-na-fonte-nova-tita-da-minha-vida/",
       "ordem": 1,
@@ -3030,6 +3134,19 @@
       "veiculo": "Alô Alô Bahia",
       "vistoEm": "2026-11-28",
       "id": "n-ivete-natal-estrelas"
+    },
+    {
+      "data": "2026-12-24",
+      "fonte": "https://aloalobahia.com/noticias/2026/12/24/ivete-sangalo-celebra-natal-com-a-familia-na-praia-do-forte/",
+      "ordem": 2,
+      "resumo": "A cantora reuniu a família na casa do litoral norte, sua base na temporada de shows, e mandou nas redes uma mensagem de amor e paz aos fãs.",
+      "tags": [
+        "ivete"
+      ],
+      "titulo": "Ivete passa o Natal com filhos, irmãos e Daniel Cady na Praia do Forte",
+      "veiculo": "Alô Alô Bahia",
+      "vistoEm": "2026-12-25",
+      "id": "n-ivete-natal-praia-do-forte"
     },
     {
       "data": "2026-12-20",
@@ -4057,6 +4174,20 @@
       "id": "n-peixe-audiovisual-lancado"
     },
     {
+      "data": "2026-12-24",
+      "fonte": "https://aloalobahia.com/noticias/2026/12/24/alexandre-peixe-recebe-carla-cristina-e-jammil-em-ensaio-de-natal-nesta-sexta-25/",
+      "ordem": 4,
+      "resumo": "A festa climatizada começa às 17h desta sexta (25), no Cerimonial Conceição da Praia, com o Bailinho de Quinta antes do show. No fim de semana, Peixe segue para Comandatuba e Sauípe.",
+      "tags": [
+        "ensaios",
+        "shows"
+      ],
+      "titulo": "Axézin de Natal de Peixe terá Carla Cristina e Rafa Barreto hoje",
+      "veiculo": "Alô Alô Bahia",
+      "vistoEm": "2026-12-25",
+      "id": "n-peixe-axezin-convidados"
+    },
+    {
       "data": "2026-12-21",
       "fonte": "https://aloalobahia.com/noticias/2026/12/21/alexandre-peixe-comanda-edicao-unica-do-axezin-em-salvador/",
       "ordem": 5,
@@ -5016,5 +5147,5 @@
       "id": "post-maga-convida-2027"
     }
   ],
-  "atualizado": "2026-12-24 16:23"
+  "atualizado": "2026-12-25 10:22"
 }
