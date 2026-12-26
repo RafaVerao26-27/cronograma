@@ -2674,6 +2674,19 @@
    "id": "n-expresso-2222-2027"
   },
   {
+   "data": "2026-12-25",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/25/expresso-salvador-tera-linha-especial-para-lavagem-do-bonfim-em-2027-saiba-como-vai-funcionar/",
+   "ordem": 3,
+   "resumo": "A linha liga o estacionamento do shopping ao Comércio em 14 de janeiro, das 4h30 às 15h, por R$ 52 ida e volta com estacionamento. As vendas abrem em 6 de janeiro.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Lavagem do Bonfim terá ônibus especial saindo do Salvador Shopping",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-26",
+   "id": "n-expresso-lavagem-bonfim"
+  },
+  {
    "data": "2026-12-15",
    "fonte": "https://aloalobahia.com/noticias/2026/12/15/festa-preciosa-reune-sambaiana-alinne-rosa-e-sofia-pitta-nesta-sexta-18-no-pelourinho/",
    "ordem": 4,
@@ -3496,6 +3509,20 @@
    "id": "n-karol-ramos-bahia-fm"
   },
   {
+   "data": "2026-12-26",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/26/lazzo-matumbi-e-confirmado-no-por-do-som-de-daniela-mercury-em-salvador/",
+   "ordem": 1,
+   "resumo": "O cantor se junta a Liniker e O Kannalha na festa gratuita de Daniela Mercury no Farol da Barra; a apresentação dele está prevista para as 17h.",
+   "tags": [
+    "daniela",
+    "shows"
+   ],
+   "titulo": "Lazzo Matumbi entra no Pôr do Som de Daniela no 1º de janeiro",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-26",
+   "id": "n-lazzo-por-do-som-2027"
+  },
+  {
    "data": "2026-12-08",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1232-livro-escrito-por-jota-veloso-vai-contar-a-historia-dos-25-anos-da-lavagem-de-la-madeleine",
    "ordem": 5,
@@ -4239,6 +4266,20 @@
    "id": "n-pipo-mari-casamento"
   },
   {
+   "data": "2026-12-26",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/26/museu-da-vizinhanca-alberto-pitta-lanca-campanha-para-construir-museu-em-piraja/",
+   "ordem": 4,
+   "resumo": "O espaço, ao lado do ateliê do artista, vai guardar tecidos, estampas e indumentárias da história do Carnaval e da cultura afro-baiana, com residência artística. As contribuições são pelo Instagram dele.",
+   "tags": [
+    "cultura",
+    "carnaval"
+   ],
+   "titulo": "Alberto Pitta faz vaquinha para erguer o Museu da Vizinhança em Pirajá",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-26",
+   "id": "n-pitta-museu-vizinhanca"
+  },
+  {
    "data": "2026-12-16",
    "fonte": "https://aloalobahia.com/noticias/2026/12/16/camarote-planeta-band-muda-formato-no-carnaval-de-salvador-2027-e-nao-vendera-ingressos/",
    "ordem": 8,
@@ -4724,6 +4765,19 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-19",
    "id": "n-shakira-salvador-confirmada"
+  },
+  {
+   "data": "2026-12-25",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/25/a-menos-de-duas-semanas-do-show-de-shakira-em-salvador-veja-o-que-ja-se-sabe-sobre-a-apresentacao/",
+   "ordem": 2,
+   "resumo": "O show segue mantido às 21h, com portões abertos às 17h e ingressos pela Fever; o Grupo On Line assumiu a produção em Salvador, enquanto as datas de Balneário Camboriú e Cariacica foram canceladas.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Shakira na Fonte Nova: o que já se sabe sobre o show de 6 de janeiro",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-26",
+   "id": "n-shakira-ssa-o-que-se-sabe"
   },
   {
    "data": "2026-12-16",
@@ -5229,5 +5283,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-26 10:22"
+ "atualizado": "2026-12-26 16:23"
 }
