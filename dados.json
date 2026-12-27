@@ -398,6 +398,18 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
+  },
+  {
+   "id": "bencaoolodum0501",
+   "cat": "verm",
+   "data": "2027-01-05",
+   "inicio": "20:00",
+   "nome": "Bênção do Olodum (1ª de 2027)",
+   "atracoes": "Olodum; convidados ainda não anunciados",
+   "local": "Praça das Artes Mestre Neguinho do Samba, Pelourinho",
+   "obs": "Portões às 19h. Primeira das três Terças da Bênção (05, 12 e 19/01). Preços ainda não divulgados; em 2026 foi R$ 150 (meia) e R$ 300 (inteira).",
+   "valor": "Ingressos no Meu Bilhete",
+   "status": "confirmado"
   }
  ],
  "sugestoes": [
@@ -5330,5 +5342,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-27 10:22"
+ "atualizado": "2026-12-27 14:53"
 }
