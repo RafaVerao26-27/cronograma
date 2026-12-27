@@ -27,6 +27,18 @@
    "id": "baianoheleninha"
   },
   {
+   "atracoes": "Olodum; convidados ainda não anunciados",
+   "cat": "verm",
+   "data": "2027-01-05",
+   "inicio": "20:00",
+   "local": "Praça das Artes Mestre Neguinho do Samba, Pelourinho",
+   "nome": "Bênção do Olodum (1ª de 2027)",
+   "obs": "Portões às 19h. Primeira das três Terças da Bênção (05, 12 e 19/01). Preços ainda não divulgados; em 2026 foi R$ 150 (meia) e R$ 300 (inteira).",
+   "status": "confirmado",
+   "valor": "Ingressos no Meu Bilhete",
+   "id": "bencaoolodum0501"
+  },
+  {
    "cat": "lil",
    "data": "2026-12-20",
    "inicio": "06:00",
@@ -398,18 +410,6 @@
    "quem": "Vitor e Yuri",
    "status": "confirmado",
    "id": "vitoryuri"
-  },
-  {
-   "id": "bencaoolodum0501",
-   "cat": "verm",
-   "data": "2027-01-05",
-   "inicio": "20:00",
-   "nome": "Bênção do Olodum (1ª de 2027)",
-   "atracoes": "Olodum; convidados ainda não anunciados",
-   "local": "Praça das Artes Mestre Neguinho do Samba, Pelourinho",
-   "obs": "Portões às 19h. Primeira das três Terças da Bênção (05, 12 e 19/01). Preços ainda não divulgados; em 2026 foi R$ 150 (meia) e R$ 300 (inteira).",
-   "valor": "Ingressos no Meu Bilhete",
-   "status": "confirmado"
   }
  ],
  "sugestoes": [
@@ -2967,6 +2967,19 @@
    "id": "n-gandhy-ensaio-pelourinho"
   },
   {
+   "data": "2026-12-27",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/27/mae-angela-de-oxum-e-anunciada-como-nova-ialorixa-do-terreiro-do-gantois-em-salvador/",
+   "ordem": 1,
+   "resumo": "Neta de Mãe Menininha, ela sucede Mãe Carmen e se torna a sexta ialorixá do terreiro. O comunicado saiu no sábado (26), quando se completou um ano da morte de Mãe Carmen.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Mãe Ângela de Oxum será a nova ialorixá do Gantois",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-27",
+   "id": "n-gantois-mae-angela-oxum"
+  },
+  {
    "data": "2026-12-05",
    "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86466-gilberto-gil-caetano-veloso-e-chico-buarque-se-reunem-para-regravacao-de-classico-de-capinan-saiba-mais",
    "ordem": 4,
@@ -3665,6 +3678,20 @@
    "id": "n-marcelo-sangalo-dj"
   },
   {
+   "data": "2026-12-27",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/27/filho-de-ivete-marcelo-sangalo-se-apresenta-na-abertura-da-temporada-de-reveillon-em-trancoso/",
+   "ordem": 4,
+   "resumo": "O filho de Ivete tocou no sábado (26) na festa de abertura da temporada da Haute, na Pousada Estrela D'Água. Ele contou que tem músicas próprias prontas e vai lançá-las aos poucos.",
+   "tags": [
+    "ivete",
+    "shows"
+   ],
+   "titulo": "Marcelo Sangalo abre o Réveillon em Trancoso como DJ",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-27",
+   "id": "n-marcelo-sangalo-trancoso"
+  },
+  {
    "data": "2026-12-10",
    "fonte": "https://aloalobahia.com/noticias/2026/12/10/marcia-castro-comanda-show-gratuito-em-frente-ao-mercado-modelo-neste-sabado-12/",
    "ordem": 2,
@@ -4271,6 +4298,19 @@
    "id": "n-peixe-audiovisual-lancado"
   },
   {
+   "data": "2026-12-22",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1289-blog-do-marrom-tem-musica-nova-de-alexandre-peixe",
+   "ordem": 2,
+   "resumo": "A aposta de verão, composta por Peixe com Arthur Ramos, faz um passeio pela trajetória da Axé Music e do Carnaval de Salvador, citando pioneiros e blocos afro. A faixa já pode ser ouvida.",
+   "tags": [
+    "lancamento"
+   ],
+   "titulo": "Alexandre Peixe homenageia a história do axé em “Axé Babá”",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-27",
+   "id": "n-peixe-axe-baba"
+  },
+  {
    "data": "2026-12-24",
    "fonte": "https://aloalobahia.com/noticias/2026/12/24/alexandre-peixe-recebe-carla-cristina-e-jammil-em-ensaio-de-natal-nesta-sexta-25/",
    "ordem": 4,
@@ -4758,6 +4798,19 @@
    "veiculo": "bahia.ba",
    "vistoEm": "2026-12-13",
    "id": "n-sarau-du-brown-estreia"
+  },
+  {
+   "data": "2026-12-26",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/26/costa-do-sauipe-tera-reveillon-com-saulo-olodum-alexandre-peixe-e-jau-veja-programacao/",
+   "ordem": 3,
+   "resumo": "Saulo abre em 30/12, Alexandre Peixe e Olodum comandam a virada e Jau encerra em 1º de janeiro. A programação faz parte dos pacotes all inclusive dos resorts; a matéria não diz se os shows são abertos ao público.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Réveillon na Costa do Sauípe terá Saulo, Olodum, Peixe e Jau",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-27",
+   "id": "n-sauipe-reveillon-2027"
   },
   {
    "data": "2026-12-08",
@@ -5342,5 +5395,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-27 14:53"
+ "atualizado": "2026-12-27 16:22"
 }
