@@ -2222,6 +2222,21 @@
    "id": "n-circuito-mainha-prefeitura"
   },
   {
+   "data": "2026-12-28",
+   "fonte": "https://atarde.com.br/verao/circuito-de-mainha-prefeitura-apoia-festa-de-ivete-mas-seguranca-sera-por-conta-da-cantora-1414114",
+   "ordem": 1,
+   "resumo": "A Prefeitura apoia o trio grátis de Ivete em 10 de janeiro com trânsito, transporte e limpeza, mas a organização cabe à equipe da cantora e aos patrocinadores. A Secretaria da Segurança Pública afirmou não ter sido comunicada sobre a festa.",
+   "tags": [
+    "ivete",
+    "carnaval",
+    "shows"
+   ],
+   "titulo": "Circuito de Mainha: SSP diz que não foi consultada sobre a segurança",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-29",
+   "id": "n-circuito-mainha-ssp-seguranca"
+  },
+  {
    "data": "2026-12-05",
    "fonte": "https://aloalobahia.com/noticias/2026/12/05/claudia-leitte-usa-figurino-de-abelha-no-carnatal-em-referencia-a-nova-musica/",
    "ordem": 1,
@@ -2697,6 +2712,20 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-19",
    "id": "n-edu-casanova-saulo-janeiros"
+  },
+  {
+   "data": "2026-12-28",
+   "fonte": "https://www.correio24horas.com.br/em-alta/icone-do-reggae-jamaicano-eek-a-mouse-se-apresenta-em-salvador-veja-como-comprar--1226",
+   "ordem": 5,
+   "resumo": "O show na Casa Cultural Reggae, na Rua do Passo, tem DJ Raiz, Pali e Somos Uno entre os convidados. Os dois primeiros lotes esgotaram, e o terceiro sai por R$ 80 na Shotgun.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Eek-A-Mouse traz o reggae jamaicano ao Pelourinho em 24 de janeiro",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-29",
+   "id": "n-eek-a-mouse-pelourinho"
   },
   {
    "data": "2026-12-03",
@@ -3340,19 +3369,6 @@
    "id": "n-ivete-psi-gira"
   },
   {
-   "data": "2026-11-28",
-   "fonte": "https://francesnews.com.br/post/2026/11/28/47674-ivete-sangalo-se-pronuncia-sobre-rumores-de-termino-com-empresario-trata-sobre-pessoas-nao-sobre-engajamento",
-   "ordem": 1,
-   "resumo": "Depois de relatos de que o namoro com o empresário Tiago Maia teria acabado, Ivete publicou um vídeo criticando as especulações sobre sua vida pessoal e saindo em defesa dele.",
-   "tags": [
-    "ivete"
-   ],
-   "titulo": "Ivete desmente boatos de término e defende o namorado",
-   "veiculo": "Francês News",
-   "vistoEm": "2026-11-29",
-   "id": "n-ivete-rebate-rumores"
-  },
-  {
    "data": "2026-12-12",
    "fonte": "https://aloalobahia.com/noticias/2026/12/12/adorei-lhe-ver-meu-amor-ivete-sangalo-reencontra-bell-marques-em-sao-paulo/",
    "ordem": 1,
@@ -3599,6 +3615,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-26",
    "id": "n-lazzo-por-do-som-2027"
+  },
+  {
+   "data": "2026-12-28",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1303-blog-do-marrom-jornalista-vai-lancar-livro-no-sabado-de-carnaval",
+   "ordem": 6,
+   "resumo": "“Filho do Carnaval” conta a trajetória dele do teatro à TV e terá pré-lançamento nas ruas em 6 de fevereiro, dia do aniversário do autor, por R$ 60. O lançamento oficial fica para depois da folia.",
+   "tags": [
+    "carnaval",
+    "cultura"
+   ],
+   "titulo": "Jornalista Binho Gomes faz pré-lançamento de autobiografia no sábado de Carnaval",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-29",
+   "id": "n-livro-filho-do-carnaval"
   },
   {
    "data": "2026-12-08",
@@ -4090,20 +4120,6 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-21",
    "id": "n-natal-desfile-fuscas"
-  },
-  {
-   "data": "2026-11-28",
-   "fonte": "https://www.portalsalvadorfm.com.br/salvador/confira-a-programacao-completa-do-natal-do-salvador-2026-em-salvador/",
-   "ordem": 2,
-   "resumo": "A Arquidiocese abriu em 28/11 uma agenda de concertos, missas, autos de Natal e Mercado de Natal, com destaque para o concerto da Orquestra Barroco na Bahia na Catedral (13/12) e a festa de Bom Jesus dos Navegantes na virada do ano.",
-   "tags": [
-    "cultura",
-    "shows"
-   ],
-   "titulo": "Natal do Salvador 2026 começa com programação até o Dia de Reis",
-   "veiculo": "Portal Salvador FM",
-   "vistoEm": "2026-11-29",
-   "id": "n-natal-do-salvador"
   },
   {
    "data": "2026-12-02",
@@ -4663,6 +4679,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-28",
    "id": "n-salvador-4-destino-reveillon"
+  },
+  {
+   "data": "2026-12-28",
+   "fonte": "https://atarde.com.br/verao/salvador-tera-encontro-de-samba-com-homenagem-a-arlindo-cruz-1414151",
+   "ordem": 4,
+   "resumo": "A primeira edição junta Rio e Salvador no Solar do Unhão a partir das 15h, com Lado C do Samba, Banjo Novo e Arlindinho revisitando a obra de Arlindo Cruz. Ingressos a partir de R$ 60 no Ingresso Simples.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "MAM recebe Samba de Lá Pra Cá com Arlindinho em 9 de janeiro",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-29",
+   "id": "n-samba-de-la-pra-ca-mam"
   },
   {
    "data": "2026-12-18",
@@ -5228,6 +5258,19 @@
    "id": "n-vila-verao-30-anos"
   },
   {
+   "data": "2026-12-28",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/28/festival-virada-salvador-deve-movimentar-r-325-milhoes-e-reunir-2-milhoes-de-pessoas/",
+   "ordem": 2,
+   "resumo": "As projeções preliminares, apresentadas por Bruno Reis na segunda (28), preveem 153 mil turistas e 75% de ocupação hoteleira. A festa gratuita vai de 30/12 a 3/1, na Boca do Rio, com 50 atrações em dois palcos.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Virada Salvador deve reunir 2 milhões de pessoas e movimentar R$ 325 milhões",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-29",
+   "id": "n-virada-325-milhoes"
+  },
+  {
    "data": "2026-12-23",
    "fonte": "https://aratuon.com.br/entretenimento/prefeitura-divulga-primeiros-caches-de-artistas-do-festival-virada-salvador-2027-veja-valores",
    "ordem": 4,
@@ -5268,6 +5311,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-19",
    "id": "n-virada-matheus-kauan"
+  },
+  {
+   "data": "2026-12-23",
+   "fonte": "https://www.bahianoticias.com.br/noticia/325031-operacao-de-seguranca-tera-5-mil-policiais-e-bombeiros-durante-o-festival-virada-salvador-2027",
+   "ordem": 3,
+   "resumo": "A operação de cerca de R$ 2,5 milhões inclui mais de 100 câmeras, 15 com reconhecimento facial, portais de abordagem nos acessos, drones térmicos e helicópteros em volta da Arena O Canto da Cidade.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Virada Salvador terá 5 mil policiais e bombeiros e reconhecimento facial",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-29",
+   "id": "n-virada-seguranca-5-mil"
   },
   {
    "data": "2026-11-30",
@@ -5427,5 +5483,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-28 16:22"
+ "atualizado": "2026-12-29 10:22"
 }
