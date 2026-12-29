@@ -1322,6 +1322,25 @@
    "id": "n-3-obas-xango-prorrogada"
   },
   {
+   "data": "2026-12-28",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/28/carnaval-de-salvador-2027-abadas-de-blocos-variam-de-r-280-a-r-1-990-veja-precos/",
+   "ordem": 4,
+   "resumo": "Levantamento com 14 blocos aponta o Camaleão de domingo como o mais caro; Coruja, Largadinho, Crocodilo, Me Abraça e Timbalada também aparecem na lista, com valores de um dia sem pacotes.",
+   "tags": [
+    "carnaval",
+    "bell",
+    "ivete",
+    "claudia",
+    "daniela",
+    "durval",
+    "timbalada"
+   ],
+   "titulo": "Abadás do Carnaval 2027 vão de R$ 280 a R$ 1.990",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-29",
+   "id": "n-abadas-precos-2027"
+  },
+  {
    "data": "2026-12-17",
    "fonte": "https://bahia.ba/salvador/carnaval-2027-prefeitura-explica-mudancas-no-calendario-e-na-abertura/",
    "ordem": 4,
@@ -1533,6 +1552,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-20",
    "id": "n-bahia-tasteatlas-100"
+  },
+  {
+   "data": "2026-12-28",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/28/baianasystem-confirma-navio-pirata-no-furdunco-2027-com-manu-chao-e-outros-convidados/",
+   "ordem": 5,
+   "resumo": "O desfile será em 30 de janeiro no circuito Ondina-Barra, com o mote “Nostalgia do Futuro”. Alice Carvalho, Larissa Luz, BNegão e Vandal também estão entre os convidados.",
+   "tags": [
+    "carnaval",
+    "shows"
+   ],
+   "titulo": "BaianaSystem confirma Navio Pirata no Furdunço com Manu Chao",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-29",
+   "id": "n-baianasystem-furdunco-manu-chao"
   },
   {
    "data": "2026-12-08",
@@ -2001,6 +2034,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-03",
    "id": "n-camarote-baiano-veneza"
+  },
+  {
+   "data": "2026-12-28",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1304-blog-do-marrom-camarote-de-carlinhos-brown-tera-decoracao-de-david-bastos",
+   "ordem": 7,
+   "resumo": "O arquiteto baiano David Bastos assina a decoração do espaço na Barra, que segue o conceito “A Bahia é o Mundo” no Carnaval 2027.",
+   "tags": [
+    "carnaval"
+   ],
+   "titulo": "Camarote Brown terá margaridas suspensas e pilares em forma de timbau",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-29",
+   "id": "n-camarote-brown-david-bastos"
   },
   {
    "data": "2026-12-15",
@@ -2575,6 +2621,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-23",
    "id": "n-daniela-por-do-som-2027"
+  },
+  {
+   "data": "2026-12-29",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/29/daniela-mercury-tera-palco-de-294-m%c2%b2-e-passarela-de-30-metros-no-por-do-som-2027/",
+   "ordem": 1,
+   "resumo": "A 27ª edição, gratuita, começa às 16h do dia 1º no Farol da Barra, com palco de 294 m² e passarela de 30 metros. Liniker, O Kannalha, Lazzo Matumbi e Mayra Andrade são os convidados.",
+   "tags": [
+    "daniela",
+    "shows"
+   ],
+   "titulo": "Pôr do Som de Daniela terá palco gigante e passarela até o Farol",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-29",
+   "id": "n-daniela-por-do-som-palco"
   },
   {
    "data": "2026-12-16",
@@ -4190,6 +4250,21 @@
    "id": "n-nomade-caetano-baiana-gil"
   },
   {
+   "data": "2026-12-29",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1307-blog-do-marrom-olodum-inicia-a-serie-de-comemoracoes-dos-40-anos-da-musica-farao",
+   "ordem": 2,
+   "resumo": "A primeira Bênção de 2027 é às 20h na Praça das Artes, no Pelourinho, com novas edições em 12 e 19/1. Os ingressos estão no Meu Bilhete, a partir de R$ 165 (meia).",
+   "tags": [
+    "ensaios",
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Olodum abre a festa dos 40 anos de “Faraó” na Bênção de 5 de janeiro",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-29",
+   "id": "n-olodum-40-anos-farao"
+  },
+  {
    "data": "2026-12-11",
    "fonte": "https://aloalobahia.com/noticias/2026/12/11/olodum-apresenta-musica-do-carnaval-2027-durante-festival-no-pelourinho/",
    "ordem": 2,
@@ -4234,6 +4309,20 @@
    "veiculo": "BNews",
    "vistoEm": "2026-12-22",
    "id": "n-ordem-desfiles-2027"
+  },
+  {
+   "data": "2026-12-29",
+   "fonte": "https://www.bahianoticias.com.br/bnhall/enjoy/2173-osba-anuncia-programacao-de-verao-com-nova-edicao-do-baile-concerto-e-sidney-magal-no-osbrega",
+   "ordem": 6,
+   "resumo": "O OSBREGA é em 9 de janeiro, às 19h, com ingressos de R$ 40 a R$ 80; antes, de 4 a 7/1, há concertos grátis em museus. O Baile Concerto volta em 13 de fevereiro.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "OSBA anuncia verão com OSBREGA e Sidney Magal na Concha",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-29",
+   "id": "n-osba-verao-osbrega-magal"
   },
   {
    "data": "2026-12-23",
@@ -4386,6 +4475,20 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-02",
    "id": "n-peixe-tudo-vira-bahia"
+  },
+  {
+   "data": "2026-12-29",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/29/felipe-pezzoni-divulga-agenda-de-despedida-do-eva-com-shows-em-salvador-e-outras-cidades-da-bahia/",
+   "ordem": 3,
+   "resumo": "Depois de 14 anos no grupo, o cantor segue nos vocais até o Carnaval 2027 e prepara um disco solo. A agenda inclui ainda Prado, Trancoso e Costa do Sauípe.",
+   "tags": [
+    "shows",
+    "carnaval"
+   ],
+   "titulo": "Felipe Pezzoni marca show de despedida do Eva em Salvador para 17 de janeiro",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-29",
+   "id": "n-pezzoni-despedida-eva"
   },
   {
    "data": "2026-12-21",
@@ -4625,6 +4728,19 @@
    "veiculo": "BNews",
    "vistoEm": "2026-12-10",
    "id": "n-reveillon-2027-agenda"
+  },
+  {
+   "data": "2026-12-28",
+   "fonte": "https://www.bahianoticias.com.br/noticia/325144-bruno-reis-confirma-24-pontos-de-fogos-no-reveillon-confira",
+   "ordem": 8,
+   "resumo": "Bruno Reis anunciou 12 minutos de queima em pontos como Farol da Barra, Rio Vermelho, Itapuã, Paripe e ilhas da Baía de Todos-os-Santos.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Réveillon de Salvador terá 24 pontos de fogos, inclusive nas ilhas",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-29",
+   "id": "n-reveillon-24-pontos-fogos"
   },
   {
    "data": "2026-12-18",
@@ -5483,5 +5599,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-29 10:22"
+ "atualizado": "2026-12-29 16:22"
 }
