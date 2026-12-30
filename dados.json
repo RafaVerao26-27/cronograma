@@ -1447,20 +1447,6 @@
    "id": "n-agenda-verao-ensaios-1012"
   },
   {
-   "data": "2026-11-29",
-   "fonte": "https://atarde.com.br/musica/alice-caymmi-celebra-legado-da-tia-nana-em-quatro-shows-em-salvador-1410956",
-   "ordem": 4,
-   "resumo": "O tributo “Para minha tia Nana” ocupa a unidade da Rua Carlos Gomes de 4 a 6 de dezembro, com piano de Eduardo Farias; ingressos a R$ 30 (inteira) pelo Sympla.",
-   "tags": [
-    "shows",
-    "cultura"
-   ],
-   "titulo": "Alice Caymmi faz quatro shows em homenagem a Nana na Caixa Cultural",
-   "veiculo": "A Tarde",
-   "vistoEm": "2026-12-02",
-   "id": "n-alice-caymmi-nana"
-  },
-  {
    "data": "2026-12-18",
    "fonte": "https://www.correio24horas.com.br/em-alta/alinne-rosa-anuncia-tema-do-carnaval-2027-com-foco-em-saude-mental-e-neurodiversidade-1226",
    "ordem": 4,
@@ -1539,6 +1525,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-01",
    "id": "n-arlete-sala-do-olhar"
+  },
+  {
+   "data": "2026-12-28",
+   "fonte": "https://atarde.com.br/cultura/os-acontecimentos-que-marcaram-a-cultura-em-2026-na-bahia-e-no-brasil-1413637",
+   "ordem": 6,
+   "resumo": "A retrospectiva cita a reabertura do TCA e do Teatro Vila Velha, o Grammy Latino de Excelência Musical para Daniela Mercury, a chegada do CCBB ao Palácio da Aclamação e os grandes shows na Fonte Nova.",
+   "tags": [
+    "daniela",
+    "cultura"
+   ],
+   "titulo": "A Tarde relembra os destaques da cultura baiana em 2026",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-30",
+   "id": "n-atarde-retrospectiva-cultura-2026"
   },
   {
    "data": "2026-12-20",
@@ -1628,6 +1628,20 @@
    "veiculo": "Band",
    "vistoEm": "2026-12-27",
    "id": "n-band-disputa-hit-carnaval"
+  },
+  {
+   "data": "2026-12-29",
+   "fonte": "https://bahianoticias.com.br/holofote/noticia/86670-no-estudio-com-o-bn-com-foco-na-historia-do-axe-e-na-percussao-futuro-vocalista-da-banda-eva-comenta-preparacao-para-nova-fase",
+   "ordem": 2,
+   "resumo": "Ele assume depois do Carnaval 2027, no lugar de Felipe Pezzoni, que segue carreira solo. Em entrevista, contou que prepara um repertório com foco no axé raiz e na percussão.",
+   "tags": [
+    "carnaval",
+    "shows"
+   ],
+   "titulo": "Biel Brito, da Didengo, será o novo vocalista da Banda Eva",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-30",
+   "id": "n-banda-eva-biel-brito"
   },
   {
    "data": "2026-12-14",
@@ -1750,6 +1764,19 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-23",
    "id": "n-biblioteca-central-tombamento"
+  },
+  {
+   "data": "2026-12-28",
+   "fonte": "https://www.bahianoticias.com.br/noticia/325132-festa-da-boa-viagem-altera-transito-em-salvador-durante-dois-dias-confira-ruas-e-horarios",
+   "ordem": 5,
+   "resumo": "Haverá interdições na Cidade Baixa em 31/12 e 1º/1 para as procissões; a procissão marítima sai às 16h do dia 31 rumo à Codeba, e a imagem volta à Igreja da Boa Viagem no dia 1º.",
+   "tags": [
+    "cultura"
+   ],
+   "titulo": "Festa de Bom Jesus dos Navegantes muda o trânsito na Boa Viagem",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-30",
+   "id": "n-boa-viagem-transito-navegantes"
   },
   {
    "data": "2026-12-22",
@@ -2075,19 +2102,6 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-10",
    "id": "n-camarote-glamour-abertura"
-  },
-  {
-   "data": "2026-11-29",
-   "fonte": "https://aloalobahia.com/noticias/2026/11/29/camarote-red-anuncia-ampliacao-da-estrutura-e-novidades-para-o-carnaval-de-salvador-em-2027/",
-   "ordem": 1,
-   "resumo": "O espaço no circuito Barra-Ondina funciona de 4 a 9 de fevereiro com novo andar corporativo, open bar ampliado e um modelo de abadá diferente para cada dia, sob o mote “Sagrado. Profano. Baiano”.",
-   "tags": [
-    "carnaval"
-   ],
-   "titulo": "Camarote RED ganha terceiro andar no Carnaval 2027",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-11-29",
-   "id": "n-camarote-red-2027"
   },
   {
    "data": "2026-12-26",
@@ -3899,21 +3913,6 @@
    "id": "n-margareth-emocao-minc"
   },
   {
-   "data": "2026-11-29",
-   "fonte": "https://aloalobahia.com/noticias/2026/11/29/margareth-menezes-canta-ao-lado-de-lazzo-matumbi-durante-show-na-concha-acustica/",
-   "ordem": 1,
-   "resumo": "No domingo (29), Margareth cantou com Lazzo, homenageado do 24º Festival de Música da Educadora FM, em noite que também teve Chico César. O festival distribui R$ 530 mil em prêmios.",
-   "tags": [
-    "margareth",
-    "shows",
-    "cultura"
-   ],
-   "titulo": "Margareth divide o palco com Lazzo Matumbi na Concha",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-11-30",
-   "id": "n-margareth-lazzo-concha"
-  },
-  {
    "data": "2026-12-20",
    "fonte": "https://aloalobahia.com/noticias/2026/12/20/lula-anuncia-permanencia-de-margareth-menezes-no-ministerio-da-cultura/",
    "ordem": 1,
@@ -4278,20 +4277,6 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-11",
    "id": "n-olodum-femadum-2026"
-  },
-  {
-   "data": "2026-11-29",
-   "fonte": "https://aloalobahia.com/noticias/2026/11/29/olodum-lota-pelourinho-com-show-gratuito-no-encerramento-do-novembro-negro/",
-   "ordem": 2,
-   "resumo": "O grupo lotou o Largo do Pelourinho no fim de semana com convidados e avisou nas redes que já se prepara para a temporada de verão, prometendo novidades.",
-   "tags": [
-    "shows",
-    "cultura"
-   ],
-   "titulo": "Olodum fecha o Novembro Negro com show grátis no Pelourinho",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-11-30",
-   "id": "n-olodum-novembro-negro"
   },
   {
    "data": "2026-12-22",
@@ -5045,6 +5030,19 @@
    "id": "n-shakira-justica-plagio"
   },
   {
+   "data": "2026-12-30",
+   "fonte": "https://bahia.ba/entretenimento/salvador-comeca-a-receber-estrutura-para-show-de-shakira-confira/",
+   "ordem": 4,
+   "resumo": "A montagem começou na segunda (28) para a apresentação de 6 de janeiro, com equipes de palco e som de grandes festivais. Os ingressos seguem à venda pela Fever e na loja oficial do Shopping da Bahia.",
+   "tags": [
+    "shows"
+   ],
+   "titulo": "Fonte Nova começa a montar o palco do show de Shakira",
+   "veiculo": "bahia.ba",
+   "vistoEm": "2026-12-30",
+   "id": "n-shakira-montagem-fonte-nova"
+  },
+  {
    "data": "2026-12-19",
    "fonte": "https://aloalobahia.com/noticias/2026/12/19/grupo-on-line-assume-realizacao-do-show-de-shakira-em-salvador-e-anuncia-retomada-da-venda-de-ingressos/",
    "ordem": 3,
@@ -5401,6 +5399,25 @@
    "id": "n-virada-caches-durval"
   },
   {
+   "data": "2026-12-30",
+   "fonte": "https://www.ibahia.com/diversao/musica/festival-virada-salvador-comeca-com-pedro-sampaio-tony-salles-natanzinho-lima-pablo-e-mais-nesta-quarta-feira-30-395014",
+   "ordem": 1,
+   "resumo": "O festival gratuito na Arena O Canto da Cidade, na Boca do Rio, vai até 3 de janeiro. Ivete faz a contagem e Bell toca no dia 31, a Timbalada fecha o dia 1º, e Daniela e Psirico estão no domingo (3); haverá três linhas especiais de ônibus.",
+   "tags": [
+    "durval",
+    "ivete",
+    "bell",
+    "timbalada",
+    "daniela",
+    "psirico",
+    "shows"
+   ],
+   "titulo": "Virada Salvador começa hoje, com Durval Lelys na primeira noite",
+   "veiculo": "iBahia",
+   "vistoEm": "2026-12-30",
+   "id": "n-virada-comeca-durval"
+  },
+  {
    "data": "2026-12-19",
    "fonte": "https://aloalobahia.com/noticias/2026/12/19/o-que-motivou-o-cancelamento-do-show-de-jorge-e-mateus-no-festival-virada-salvador/",
    "ordem": 3,
@@ -5427,6 +5444,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-19",
    "id": "n-virada-matheus-kauan"
+  },
+  {
+   "data": "2026-12-29",
+   "fonte": "https://www.correio24horas.com.br/salvador/festival-virada-salvador-2027-tera-26-atracoes-no-palco-brisa-confira-a-programacao-completa-1226",
+   "ordem": 3,
+   "resumo": "O segundo palco do festival mistura nomes consagrados e novos, como Sarajane no dia 31 e Marcia Castro e Samba Trator no dia 1º. Os shows começam às 18h30, e às 17h no domingo.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Palco Brisa da Virada terá 26 atrações baianas em cinco dias",
+   "veiculo": "Correio",
+   "vistoEm": "2026-12-30",
+   "id": "n-virada-palco-brisa"
   },
   {
    "data": "2026-12-23",
@@ -5599,5 +5630,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-29 16:22"
+ "atualizado": "2026-12-30 10:22"
 }
