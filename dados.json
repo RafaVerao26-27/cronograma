@@ -2399,6 +2399,20 @@
    "id": "n-claudia-ensaio-arena-a-tarde"
   },
   {
+   "data": "2026-12-30",
+   "fonte": "https://www.metropolitana.com.br/noticias-da-musica/claudia-leitte-surpreende-e-reage-apos-seguidor-afirmar-que-prefere-ivete-sangalo",
+   "ordem": 5,
+   "resumo": "Nas redes, a cantora disse que também ama Ivete e, sobre a disputa pelo hit do verão, respondeu que todas vão fazer sucesso na estação.",
+   "tags": [
+    "claudia",
+    "ivete"
+   ],
+   "titulo": "Claudia Leitte responde fã que prefere Ivete e nega rivalidade",
+   "veiculo": "Metropolitana FM",
+   "vistoEm": "2026-12-31",
+   "id": "n-claudia-nega-rivalidade-ivete"
+  },
+  {
    "data": "2026-12-28",
    "fonte": "https://www.bnews.com.br/noticias/entretenimento/pai-de-claudia-leitte-apoia-decisao-da-filha-de-ficar-fora-do-festival-virada-salvador-corretissima.html",
    "ordem": 1,
@@ -2551,20 +2565,6 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-27",
    "id": "n-cortejo-afro-marcio-victor"
-  },
-  {
-   "data": "2026-11-30",
-   "fonte": "https://www.correio24horas.com.br/em-alta/carla-cristina-e-anunciada-como-atracao-surpresa-do-crocodilo-no-carnaval-de-salvador-1126",
-   "ordem": 1,
-   "resumo": "A surpresa foi anunciada nas redes de Daniela Mercury: Carla Cristina comanda o bloco em 8/2 no circuito Barra-Ondina, e Daniela segue à frente do Crocodilo no domingo, 7/2.",
-   "tags": [
-    "daniela",
-    "carnaval"
-   ],
-   "titulo": "Carla Cristina vai puxar o Crocodilo na segunda de Carnaval",
-   "veiculo": "Correio",
-   "vistoEm": "2026-12-01",
-   "id": "n-crocodilo-carla-cristina"
   },
   {
    "data": "2026-12-02",
@@ -2777,6 +2777,20 @@
    "id": "n-durval-69-anos"
   },
   {
+   "data": "2026-12-30",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86678-durval-lelys-abre-a-virada-salvador-2027-com-classicos-do-asa-de-aguia-e-embala-diferentes-geracoes-na-boca-do-rio",
+   "ordem": 1,
+   "resumo": "Na primeira noite do festival, na Boca do Rio, Durval cantou sucessos como “Com Amor”, “Tôa Tôa” e “Quebra Aê” e transformou o show numa prévia dos 40 anos do Asa, completados em 2027.",
+   "tags": [
+    "durval",
+    "shows"
+   ],
+   "titulo": "Durval Lelys abre a Virada Salvador com clássicos do Asa de Águia",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-31",
+   "id": "n-durval-abre-virada-2027"
+  },
+  {
    "data": "2026-12-21",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1286-blog-do-marrom-projeto-ta-na-mesa-estreia-hoje-na-orla-de-pituacu",
    "ordem": 2,
@@ -2803,6 +2817,21 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-10",
    "id": "n-durval-luiz-caldas-eletroacustico"
+  },
+  {
+   "data": "2026-12-30",
+   "fonte": "https://www.bnews.com.br/noticias/entretenimento/festival-virada-salvador-durval-lelys-anuncia-projetos-para-celebrar-40-anos-do-asa-de-aguia.html",
+   "ordem": 2,
+   "resumo": "Em coletiva antes do show na Virada, o cantor contou os planos para celebrar a banda criada em 1987 e não descartou um segundo volume do “Eternamente Asa”. A Trivela volta depois do Carnaval, em cidade ainda não definida.",
+   "tags": [
+    "durval",
+    "lancamento",
+    "shows"
+   ],
+   "titulo": "Durval prepara DVD e reedição para os 40 anos do Asa de Águia",
+   "veiculo": "BNews",
+   "vistoEm": "2026-12-31",
+   "id": "n-durval-projetos-40-anos-asa"
   },
   {
    "data": "2026-12-22",
@@ -3957,6 +3986,20 @@
    "id": "n-margareth-emocao-minc"
   },
   {
+   "data": "2026-12-30",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/30/margareth-menezes-recebe-lazzo-matumbi-em-show-que-celebra-seus-40-anos-de-carreira/",
+   "ordem": 3,
+   "resumo": "O show de 30 de janeiro, no Candyall Guetho Square, abre a festa dos 40 anos de carreira de Margareth Menezes. Os ingressos estão no Sympla.",
+   "tags": [
+    "margareth",
+    "shows"
+   ],
+   "titulo": "Lazzo Matumbi é o primeiro convidado do Maga Convida de Margareth",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-31",
+   "id": "n-margareth-lazzo-maga-convida"
+  },
+  {
    "data": "2026-12-20",
    "fonte": "https://aloalobahia.com/noticias/2026/12/20/lula-anuncia-permanencia-de-margareth-menezes-no-ministerio-da-cultura/",
    "ordem": 1,
@@ -4411,20 +4454,6 @@
    "id": "n-palco-flutuante-porto-barra"
   },
   {
-   "data": "2026-11-30",
-   "fonte": "https://aloalobahia.com/noticias/2026/11/30/desfile-dos-palhacos-do-rio-vermelho-anuncia-data-e-homenagem-especial-para-2027/",
-   "ordem": 3,
-   "resumo": "O desfile gratuito, uma das festas que antecedem o Carnaval, sai no sábado, 23 de janeiro, unindo palhaçaria e capoeira regional em tributo ao mestre.",
-   "tags": [
-    "carnaval",
-    "cultura"
-   ],
-   "titulo": "Palhaços do Rio Vermelho homenageiam Mestre Bimba em 2027",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-01",
-   "id": "n-palhacos-mestre-bimba"
-  },
-  {
    "data": "2026-12-08",
    "fonte": "https://atarde.com.br/musica/paulinho-boca-de-cantor-comemora-80-anos-e-ja-faz-planos-para-o-carnaval-1412060",
    "ordem": 4,
@@ -4573,6 +4602,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-17",
    "id": "n-planeta-band-convidados"
+  },
+  {
+   "data": "2026-12-30",
+   "fonte": "https://www.ebc.com.br/imprensa/2026/tv-brasil-apresenta-especial-por-do-som-com-daniela-mercury-nesta-sexta-1-1",
+   "ordem": 4,
+   "resumo": "O especial de cerca de cinco horas, feito com a TVE Bahia, vai ao ar às 21h na TV aberta e também pode ser visto no TV Brasil Play. Liniker, Lazzo Matumbi, Mayra Andrade e O Kannalha são os convidados.",
+   "tags": [
+    "daniela",
+    "shows"
+   ],
+   "titulo": "TV Brasil exibe o Pôr do Som de Daniela na noite de 1º de janeiro",
+   "veiculo": "EBC",
+   "vistoEm": "2026-12-31",
+   "id": "n-por-do-som-tv-brasil"
   },
   {
    "data": "2026-12-17",
@@ -4880,20 +4923,6 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-18",
    "id": "n-samba-de-quinta-alto-mar"
-  },
-  {
-   "data": "2026-11-30",
-   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1195-blog-do-marrom-o-samba-toma-conta-do-pelourinho-durante-dois-dias",
-   "ordem": 3,
-   "resumo": "Nesta segunda (30/11) e terça (1º/12), a partir das 18h, o Largo Pedro Archanjo recebe rodas de samba com entrada mediante doação de brinquedo novo. É o aquecimento para o Samba na Concha, em 2 de dezembro.",
-   "tags": [
-    "shows",
-    "cultura"
-   ],
-   "titulo": "Pelourinho tem rodas de samba hoje e amanhã pelo Dia do Samba",
-   "veiculo": "Bahia Notícias",
-   "vistoEm": "2026-11-30",
-   "id": "n-samba-pelourinho-dia-do-samba"
   },
   {
    "data": "2026-12-01",
@@ -5261,20 +5290,6 @@
    "id": "n-tatau-ensaio-0701"
   },
   {
-   "data": "2026-11-30",
-   "fonte": "https://aloalobahia.com/noticias/2026/11/30/tatau-abre-temporada-de-verao-com-show-especial-no-rio-vermelho-saiba-detalhes/",
-   "ordem": 2,
-   "resumo": "O primeiro Ensaio de Verão do cantor será em 18/12, às 20h, na Casa Rosa, com abertura de Jéssica Montez e repertório de sucessos. Ingressos pelo Sympla.",
-   "tags": [
-    "ensaios",
-    "shows"
-   ],
-   "titulo": "Tatau abre a temporada de verão com ensaio no Rio Vermelho",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-01",
-   "id": "n-tatau-ensaio-verao"
-  },
-  {
    "data": "2026-12-15",
    "fonte": "https://www.correio24horas.com.br/em-alta/teto-lanca-album-gravado-em-salvador-com-anitta-carlinhos-brown-e-leo-santana-1226",
    "ordem": 2,
@@ -5573,25 +5588,6 @@
    "id": "n-virada-seguranca-5-mil"
   },
   {
-   "data": "2026-11-30",
-   "fonte": "https://cajaon.com.br/cajazeiras/faltam-30-dias-para-o-festival-virada-salvador-2027/",
-   "ordem": 1,
-   "resumo": "A festa gratuita vai de 30/12 a 3/1 na Arena O Canto da Cidade, na Boca do Rio, com dois palcos. Ivete comanda a contagem regressiva, e a grade tem Daniela, Bell, Durval, Timbalada, Olodum e Psirico.",
-   "tags": [
-    "shows",
-    "ivete",
-    "daniela",
-    "bell",
-    "durval",
-    "timbalada",
-    "psirico"
-   ],
-   "titulo": "Falta um mês para o Festival Virada Salvador",
-   "veiculo": "Notícias Cajazeiras",
-   "vistoEm": "2026-11-30",
-   "id": "n-virada-um-mes"
-  },
-  {
    "data": "2026-12-17",
    "fonte": "https://aloalobahia.com/noticias/2026/12/17/carnaval-2027-prefeitura-de-salvador-inicia-vistoria-nos-circuitos-da-folia/",
    "ordem": 8,
@@ -5730,5 +5726,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-30 16:22"
+ "atualizado": "2026-12-31 10:22"
 }
