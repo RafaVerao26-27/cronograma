@@ -1527,6 +1527,26 @@
    "id": "n-arlete-sala-do-olhar"
   },
   {
+   "data": "2026-12-30",
+   "fonte": "https://atarde.com.br/carnaval/qual-sera-a-musica-do-carnaval-2027-confira-as-apostas-e-vote-1413758",
+   "ordem": 4,
+   "resumo": "A lista tem 23 apostas, entre elas “Salvador City”, de Ivete, “Tira Essa Boca da Latinha”, de Claudia, “Sou Bellzeiro, Sim”, de Bell, “Esqueça”, da Timbalada, e “Oyá por Nós”, com Daniela.",
+   "tags": [
+    "carnaval",
+    "lancamento",
+    "ivete",
+    "claudia",
+    "bell",
+    "timbalada",
+    "daniela",
+    "psirico"
+   ],
+   "titulo": "A Tarde abre votação para a música do Carnaval 2027",
+   "veiculo": "A Tarde",
+   "vistoEm": "2026-12-31",
+   "id": "n-atarde-enquete-musica-carnaval"
+  },
+  {
    "data": "2026-12-28",
    "fonte": "https://atarde.com.br/cultura/os-acontecimentos-que-marcaram-a-cultura-em-2026-na-bahia-e-no-brasil-1413637",
    "ordem": 6,
@@ -2399,6 +2419,21 @@
    "id": "n-claudia-ensaio-arena-a-tarde"
   },
   {
+   "data": "2026-12-29",
+   "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1309-blog-do-marrom-claudia-leitte-recebe-brown-e-tomate-em-seu-ensaio-de-verao",
+   "ordem": 3,
+   "resumo": "O Ensaio de Verão do projeto Reimaginário é em 16 de janeiro, a partir das 14h, na Arena A Tarde. Segundo a coluna, mais da metade dos ingressos, vendidos pela Ingresse, já saiu.",
+   "tags": [
+    "claudia",
+    "ensaios",
+    "shows"
+   ],
+   "titulo": "Brown e Tomate são os convidados do ensaio de Claudia em Salvador",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2026-12-31",
+   "id": "n-claudia-ensaio-brown-tomate"
+  },
+  {
    "data": "2026-12-30",
    "fonte": "https://www.metropolitana.com.br/noticias-da-musica/claudia-leitte-surpreende-e-reage-apos-seguidor-afirmar-que-prefere-ivete-sangalo",
    "ordem": 5,
@@ -2621,6 +2656,20 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-21",
    "id": "n-daniela-atriz-cinema"
+  },
+  {
+   "data": "2026-12-30",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/30/daniela-mercury-faz-ensaio-no-farol-da-barra-a-dois-dias-do-por-do-som-2027/",
+   "ordem": 2,
+   "resumo": "Na quarta (30), a cantora passou o repertório com o balé enquanto a estrutura era finalizada. O show gratuito de 1º de janeiro começa às 16h, com tema da força feminina e homenagem a Iansã, e terá transmissão ao vivo da TVE.",
+   "tags": [
+    "daniela",
+    "shows"
+   ],
+   "titulo": "Daniela ensaia no Farol da Barra às vésperas do Pôr do Som",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2026-12-31",
+   "id": "n-daniela-ensaio-farol"
   },
   {
    "data": "2026-12-23",
@@ -5575,6 +5624,21 @@
    "id": "n-virada-palco-brisa"
   },
   {
+   "data": "2026-12-31",
+   "fonte": "https://www.ibahia.com/diversao/musica/festival-virada-salvador-tem-ivete-sangalo-bell-marques-matheus--kauan-e-mais-nesta-quinta-feira-31-395015",
+   "ordem": 1,
+   "resumo": "A noite de quinta (31), gratuita, na Arena O Canto da Cidade, tem Parangolé, Matheus & Kauan, Ivete, Dennis DJ e Bell, previsto para 3h30, além de 12 minutos de fogos. Sarajane está no Palco Brisa.",
+   "tags": [
+    "ivete",
+    "bell",
+    "shows"
+   ],
+   "titulo": "Ivete faz a contagem regressiva e Bell fecha a madrugada na Virada",
+   "veiculo": "iBahia",
+   "vistoEm": "2026-12-31",
+   "id": "n-virada-quinta-ivete-bell"
+  },
+  {
    "data": "2026-12-23",
    "fonte": "https://www.bahianoticias.com.br/noticia/325031-operacao-de-seguranca-tera-5-mil-policiais-e-bombeiros-durante-o-festival-virada-salvador-2027",
    "ordem": 3,
@@ -5726,5 +5790,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-31 10:22"
+ "atualizado": "2026-12-31 16:22"
 }
