@@ -433,6 +433,20 @@
    "id": "abre-alas-saulo-timbalada"
   },
   {
+   "adicionadoEm": "2027-01-01",
+   "atracoes": "Show de canções autorais (produção de Rodrigo Oiticica)",
+   "data": "2027-01-02",
+   "fonte": "https://www.ibahia.com/agenda-cultural/festival-virada-salvador-por-do-som-e-mais-agenda-cultural-de-salvador-e-rms-entre-31-de-dezembro-e-3-de-janeiro-395058",
+   "inicio": "14:30",
+   "link": "https://www.sympla.com.br/evento/autorais-na-mare-blu/3684130",
+   "local": "Barraca Maré Blú, Vilas do Atlântico",
+   "nome": "Autorais na Maré Blú",
+   "obs": "Show pé na areia",
+   "tipo": "arlivre",
+   "valor": "R$ 30 + taxa",
+   "id": "autorais-mare-blu-0201"
+  },
+  {
    "adicionadoEm": "2026-12-25",
    "data": "2027-01-23",
    "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
@@ -517,6 +531,34 @@
    "quando": "Terças 05, 12 e 19/01",
    "tipo": "ensaio",
    "id": "bencao-olodum"
+  },
+  {
+   "adicionadoEm": "2027-01-01",
+   "atracoes": "Olodum, Durval Lelys e Igor Kannário",
+   "data": "2027-01-12",
+   "fonte": "https://muitainformacao.com.br/cultura/olodum-confirma-igor-kannario-e-durval-lelys-para-segundo-ensaio-de-verao-em-salvador/",
+   "inicio": "20:00",
+   "link": "https://www.meubilhete.com.br/",
+   "local": "Praça das Artes Mestre Neguinho do Samba, Pelourinho",
+   "nome": "Bênção do Olodum com Durval Lelys e Igor Kannário",
+   "obs": "2ª Terça da Bênção; portões às 19h",
+   "tipo": "ensaio",
+   "valor": "Ingressos no Meu Bilhete (meia, solidária e inteira)",
+   "id": "bencao-olodum-durval-1201"
+  },
+  {
+   "adicionadoEm": "2027-01-01",
+   "atracoes": "Bia Ferreira e Ellen Oléria",
+   "data": "2027-01-02",
+   "fonte": "https://www.ibahia.com/agenda-cultural/festival-virada-salvador-por-do-som-e-mais-agenda-cultural-de-salvador-e-rms-entre-31-de-dezembro-e-3-de-janeiro-395058",
+   "inicio": "21:00",
+   "link": "https://www.sympla.com.br/evento/bia-ferreira-e-ellen-oleria/3690163",
+   "local": "Casa da Mãe, Rio Vermelho",
+   "nome": "Bia Ferreira e Ellen Oléria",
+   "obs": "Mesmo dia do churrasco de Vitor e Yuri",
+   "tipo": "musica",
+   "valor": "R$ 80 + taxa",
+   "id": "bia-ferreira-ellen-oleria-0201"
   },
   {
    "adicionadoEm": "2026-12-25",
@@ -712,6 +754,30 @@
    "id": "expo-atlantico-sertao"
   },
   {
+   "adicionadoEm": "2027-01-01",
+   "dataFim": "2027-01-17",
+   "fonte": "https://www.ibahia.com/agenda-cultural/festival-virada-salvador-por-do-som-e-mais-agenda-cultural-de-salvador-e-rms-entre-31-de-dezembro-e-3-de-janeiro-395058",
+   "local": "Museu Solar Ferrão, Pelourinho",
+   "nome": "Exposição \"Encontro com o Tempo\"",
+   "obs": "Em cartaz até 17/01",
+   "quando": "Terça a domingo, 9h às 17h",
+   "tipo": "passeio",
+   "valor": "Gratuito",
+   "id": "expo-encontro-com-o-tempo"
+  },
+  {
+   "adicionadoEm": "2027-01-01",
+   "dataFim": "2027-05-30",
+   "fonte": "https://www.ibahia.com/agenda-cultural/festival-virada-salvador-por-do-som-e-mais-agenda-cultural-de-salvador-e-rms-entre-31-de-dezembro-e-3-de-janeiro-395058",
+   "local": "Casa das Histórias de Salvador, Comércio",
+   "nome": "Exposição \"Milton Santos: Imagem e Pensamento\"",
+   "obs": "Em cartaz até 30/05",
+   "quando": "Terça a sábado, 9h às 17h; domingos e feriados, 10h às 17h",
+   "tipo": "passeio",
+   "valor": "R$ 20 (inteira) / R$ 10 (meia); grátis às quartas",
+   "id": "expo-milton-santos"
+  },
+  {
    "adicionadoEm": "2026-12-28",
    "dataFim": "2027-03-29",
    "fonte": "https://atarde.com.br/verao/alexandre-pires-jau-e-timbalada-movimentam-a-programacao-de-salvador-1411687",
@@ -734,6 +800,31 @@
    "tipo": "passeio",
    "valor": "Gratuito",
    "id": "expo-narrativas-da-beleza"
+  },
+  {
+   "adicionadoEm": "2027-01-01",
+   "dataFim": "2027-01-13",
+   "fonte": "https://www.ibahia.com/agenda-cultural/festival-virada-salvador-por-do-som-e-mais-agenda-cultural-de-salvador-e-rms-entre-31-de-dezembro-e-3-de-janeiro-395058",
+   "link": "https://bileto.sympla.com.br/event/104545/d/342997",
+   "local": "Museu Nacional da Cultura Afro-Brasileira, Centro Histórico",
+   "nome": "Exposição \"Padê Onã – Encontrar Caminhos\"",
+   "obs": "Em cartaz até 13/01",
+   "quando": "Terça a domingo, 9h às 17h",
+   "tipo": "passeio",
+   "valor": "R$ 20 (inteira) / R$ 10 (meia); grátis às quartas e domingos, com reserva",
+   "id": "expo-pade-ona"
+  },
+  {
+   "adicionadoEm": "2027-01-01",
+   "dataFim": "2027-01-17",
+   "fonte": "https://www.ibahia.com/agenda-cultural/festival-virada-salvador-por-do-som-e-mais-agenda-cultural-de-salvador-e-rms-entre-31-de-dezembro-e-3-de-janeiro-395058",
+   "local": "CAIXA Cultural Salvador, Rua Carlos Gomes",
+   "nome": "Exposição \"O Reinado do Riso\"",
+   "obs": "Em cartaz até 17/01; dá pra ver junto com \"Narrativas da Beleza\"",
+   "quando": "Terça a domingo, 9h às 18h",
+   "tipo": "passeio",
+   "valor": "Gratuito",
+   "id": "expo-reinado-do-riso"
   },
   {
    "adicionadoEm": "2026-12-18",
@@ -843,32 +934,6 @@
    "id": "ivete-pipoca-sexta-carnaval"
   },
   {
-   "adicionadoEm": "2026-12-25",
-   "atracoes": "Geleia Solar",
-   "data": "2026-12-26",
-   "fonte": "https://www.ibahia.com/agenda-cultural/filhos-de-jorge-jammil-e-mais-veja-a-agenda-cultural-de-salvador-e-rms-entre-25-e-27-de-dezembro-394832",
-   "inicio": "18:00",
-   "link": "https://www.sympla.com.br/evento/jam-no-mam-26-de-dezembro-de-2026/3681119",
-   "local": "MAM Bahia, Solar do Unhão – Comércio",
-   "nome": "JAM no MAM – última de 2026",
-   "obs": "Jazz ao pôr do sol; dá para emendar com o Brega a Dois",
-   "tipo": "musica",
-   "valor": "A partir de R$ 20",
-   "id": "jam-mam-2612"
-  },
-  {
-   "adicionadoEm": "2026-12-18",
-   "atracoes": "Jammil e Uma Noites",
-   "data": "2026-12-27",
-   "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
-   "local": "Ponta de Humaitá, Cidade Baixa",
-   "nome": "Vamos Ver o Pôr do Sol – Jammil e Uma Noites",
-   "obs": "Horário a confirmar no Instagram @bandajammil",
-   "tipo": "arlivre",
-   "valor": "Gratuito",
-   "id": "jammil-por-do-sol-2712"
-  },
-  {
    "adicionadoEm": "2026-12-07",
    "data": "2027-01-28",
    "fonte": "https://www.salvadordabahia.com/eventos/calendario-do-verao-de-salvador-2026-2027-programacao-completa/",
@@ -878,20 +943,6 @@
    "tipo": "arlivre",
    "valor": "Gratuito",
    "id": "lavagem-itapua-2027"
-  },
-  {
-   "adicionadoEm": "2026-12-21",
-   "atracoes": "Letícia Fialho",
-   "data": "2026-12-28",
-   "fonte": "https://oazis.app/en/event/leticia-fialho-na-casa-da-mae",
-   "inicio": "20:00",
-   "link": "https://www.sympla.com.br/evento/leticia-fialho-na-casa-da-mae/3684168",
-   "local": "Casa da Mãe, Rua Guedes Cabral, 81, Rio Vermelho",
-   "nome": "Letícia Fialho na Casa da Mãe",
-   "obs": "Véspera da escuna, que sai às 7h30",
-   "tipo": "musica",
-   "valor": "R$ 23,99 a R$ 44",
-   "id": "leticia-fialho-casa-da-mae"
   },
   {
    "adicionadoEm": "2026-12-04",
@@ -930,6 +981,19 @@
    "tipo": "arlivre",
    "valor": "Gratuito",
    "id": "melhor-segunda-trio-0102"
+  },
+  {
+   "adicionadoEm": "2027-01-01",
+   "atracoes": "Menos é Mais e participações especiais",
+   "data": "2027-01-09",
+   "fonte": "https://muitainformacao.com.br/cultura/salvador-tera-verao-com-shakira-anitta-ivete-sangalo-e-atracoes-gratuitas-veja-datas-e-ingressos/",
+   "inicio": "14:00",
+   "local": "Parque de Exposições, Paralela",
+   "nome": "Churrasquinho Menos é Mais",
+   "obs": "Ingressos na Ingresse e balcões Pida",
+   "tipo": "pagode",
+   "valor": "Arena a partir de R$ 85; VIP a partir de R$ 170; open bar a partir de R$ 300",
+   "id": "menos-e-mais-churrasquinho-0901"
   },
   {
    "adicionadoEm": "2026-12-11",
@@ -1121,6 +1185,20 @@
    "id": "samba-de-oya-marujada"
   },
   {
+   "adicionadoEm": "2027-01-01",
+   "atracoes": "Lado C do Samba, Banjo Novo e Arlindinho (homenagem a Arlindo Cruz)",
+   "data": "2027-01-09",
+   "fonte": "https://atarde.com.br/verao/salvador-tera-encontro-de-samba-com-homenagem-a-arlindo-cruz-1414151",
+   "inicio": "15:00",
+   "link": "https://ingressosimples.com.br/evento-1044-samba-de-la-pra-ca",
+   "local": "MAM Bahia, Solar do Unhão – Comércio",
+   "nome": "Samba de Lá Pra Cá (1ª edição)",
+   "obs": "Mesmo dia do Pôr do Jau e do Canto da Sereiona",
+   "tipo": "samba",
+   "valor": "A partir de R$ 60 (sujeito a lote)",
+   "id": "samba-la-pra-ca-0901"
+  },
+  {
    "adicionadoEm": "2026-12-25",
    "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
    "local": "Largo da Saúde",
@@ -1148,18 +1226,6 @@
    "quando": "Segunda a domingo",
    "tipo": "bar",
    "id": "samba-pirambeira"
-  },
-  {
-   "adicionadoEm": "2026-12-18",
-   "data": "2026-12-27",
-   "fonte": "https://www.correio24horas.com.br/salvador/dia-nacional-do-samba-veja-onde-curtir-rodas-e-shows-em-salvador-1226",
-   "link": "https://www.meubilhete.com.br/samba-de-quinta-em-alto-mar",
-   "local": "Terminal Marítimo de Salvador",
-   "nome": "Samba de Quinta em Alto-Mar",
-   "obs": "Horário de embarque a confirmar",
-   "tipo": "passeio",
-   "valor": "R$ 300 a R$ 400 (open bar)",
-   "id": "samba-quinta-alto-mar"
   },
   {
    "adicionadoEm": "2026-12-14",
@@ -1512,19 +1578,6 @@
    "veiculo": "Correio",
    "vistoEm": "2026-12-17",
    "id": "n-anitta-pre-venda-esgotada"
-  },
-  {
-   "data": "2026-12-01",
-   "fonte": "https://aloalobahia.com/noticias/2026/12/01/prestes-a-completar-87-anos-arlete-soares-inaugura-espaco-com-acervo-de-70-mil-imagens-no-centro-historico-de-salvador/",
-   "ordem": 2,
-   "resumo": "Fundadora da Editora Corrupio, que publicou Pierre Verger, a fotógrafa inaugura o acervo em 17 de dezembro, no edifício Martins Catharino; depois as visitas serão agendadas pelo Instagram.",
-   "tags": [
-    "cultura"
-   ],
-   "titulo": "Arlete Soares abre a Sala do Olhar com 70 mil imagens na Rua Chile",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-01",
-   "id": "n-arlete-sala-do-olhar"
   },
   {
    "data": "2026-12-30",
@@ -2210,19 +2263,6 @@
    "id": "n-carnaval-bahia-pernambuco"
   },
   {
-   "data": "2026-12-01",
-   "fonte": "https://atarde.com.br/carnaval/moradores-ganham-novo-prazo-para-cadastrar-veiculos-no-carnaval-1411303",
-   "ordem": 4,
-   "resumo": "A Transalvador prorrogou o prazo, que acabaria em 30/11; o cadastro é feito no site do órgão, por área de restrição. Até agora só cerca de 11% dos imóveis aptos se inscreveram.",
-   "tags": [
-    "carnaval"
-   ],
-   "titulo": "Moradores têm até 10/12 para cadastrar veículos para o Carnaval",
-   "veiculo": "A Tarde",
-   "vistoEm": "2026-12-03",
-   "id": "n-carnaval-cadastro-veiculos"
-  },
-  {
    "data": "2026-12-22",
    "fonte": "https://atarde.com.br/carnaval/orgaos-definem-estrategias-de-emergencia-para-carnaval-salvador-2027-1413532",
    "ordem": 4,
@@ -2783,21 +2823,6 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-15",
    "id": "n-deusa-ebano-finalistas"
-  },
-  {
-   "data": "2026-12-01",
-   "fonte": "https://atarde.com.br/carnaval/tema-do-carnaval-da-banda-dida-vai-homenagear-a-copa-do-mundo-feminina-1411285",
-   "ordem": 1,
-   "resumo": "O tema “As Nêgas Vão Virar o Jogo” terá a ex-jogadora Formiga como madrinha. A banda festeja 33 anos em 13/12 na sede, no Centro Histórico, e faz ensaios em 16 e 23 de janeiro na Praça Tereza Batista.",
-   "tags": [
-    "carnaval",
-    "ensaios",
-    "cultura"
-   ],
-   "titulo": "Banda Didá leva a Copa do Mundo Feminina para o Carnaval 2027",
-   "veiculo": "A Tarde",
-   "vistoEm": "2026-12-03",
-   "id": "n-dida-copa-feminina"
   },
   {
    "data": "2026-12-15",
@@ -3422,6 +3447,21 @@
    "id": "n-ivete-clareou-campinas"
   },
   {
+   "data": "2027-01-01",
+   "fonte": "https://www.correio24horas.com.br/salvador/sob-o-comando-de-ivete-sangalo-baianos-e-turistas-celebram-a-chegada-de-2027-em-salvador-com-fogos-esperanca-e-boas-vibracoes-0127",
+   "ordem": 1,
+   "resumo": "Pelo segundo ano seguido, Ivete fez a contagem regressiva do Festival Virada Salvador, com 12 minutos de fogos na Arena O Canto da Cidade. Depois da meia-noite, Bell Marques seguiu madrugada adentro.",
+   "tags": [
+    "ivete",
+    "bell",
+    "shows"
+   ],
+   "titulo": "Ivete comanda a chegada de 2027 na Boca do Rio",
+   "veiculo": "Correio",
+   "vistoEm": "2027-01-01",
+   "id": "n-ivete-contagem-2027"
+  },
+  {
    "data": "2026-12-17",
    "fonte": "https://aloalobahia.com/noticias/2026/12/17/de-surpresa-ivete-sangalo-corre-pelo-centro-de-salvador-e-apresenta-futuro-circuito-de-mainha/",
    "ordem": 4,
@@ -3434,19 +3474,6 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-18",
    "id": "n-ivete-corre-circuito-mainha"
-  },
-  {
-   "data": "2026-12-01",
-   "fonte": "https://www.correio24horas.com.br/em-alta/ivete-sangalo-surpreende-fas-ao-correr-pelas-ruas-de-salvador-e-interage-com-moradores-veja-video-1226",
-   "ordem": 1,
-   "resumo": "No fim da tarde de terça (1º), a cantora alternou corrida e caminhada até o Campo Grande, cumprimentou quem a reconheceu e mostrou o treino nas redes, comemorando o calorão de Salvador.",
-   "tags": [
-    "ivete"
-   ],
-   "titulo": "Ivete corre pelo Corredor da Vitória e para para falar com fãs",
-   "veiculo": "Correio",
-   "vistoEm": "2026-12-02",
-   "id": "n-ivete-corrida-campo-grande"
   },
   {
    "data": "2026-12-24",
@@ -3476,6 +3503,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-19",
    "id": "n-ivete-liniker-fonte-nova"
+  },
+  {
+   "data": "2027-01-01",
+   "fonte": "https://aloalobahia.com/noticias/2027/01/01/ivete-sangalo-apresenta-musica-inedita-no-festival-virada-salvador/",
+   "ordem": 2,
+   "resumo": "No show de 31/12, a cantora apresentou uma faixa nova, ainda sem nome divulgado, que mistura cultura de rua baiana com temas atuais e tem comandos de coreografia. A matéria não informa data de lançamento.",
+   "tags": [
+    "ivete",
+    "lancamento",
+    "carnaval"
+   ],
+   "titulo": "Ivete mostra música inédita na noite da Virada",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2027-01-01",
+   "id": "n-ivete-musica-inedita-virada"
   },
   {
    "data": "2026-12-24",
@@ -4235,19 +4277,6 @@
    "id": "n-museus-ipac-natal-reveillon"
   },
   {
-   "data": "2026-12-01",
-   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86405-musical-gil-andar-com-fe-tera-temporada-em-salvador-em-2027-saiba-mais",
-   "ordem": 3,
-   "resumo": "“Gil - Andar com Fé”, com Gui Ventura no papel do cantor, passa pelo Rio em março e depois chega à capital baiana; datas e teatro ainda não foram divulgados.",
-   "tags": [
-    "cultura"
-   ],
-   "titulo": "Musical sobre Gilberto Gil terá temporada em Salvador em 2027",
-   "veiculo": "Bahia Notícias",
-   "vistoEm": "2026-12-02",
-   "id": "n-musical-gil-salvador"
-  },
-  {
    "data": "2026-12-12",
    "fonte": "https://aloalobahia.com/noticias/2026/12/12/natal-de-salvador-tera-desfile-e-baile-gratuito-com-orquestra-no-centro-historico-neste-sabado-12/",
    "ordem": 5,
@@ -4413,6 +4442,20 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-11",
    "id": "n-olodum-femadum-2026"
+  },
+  {
+   "data": "2027-01-01",
+   "fonte": "https://aloalobahia.com/noticias/2027/01/01/olodum-celebra-chegada-de-2027-com-show-de-samba-reggae-no-reveillon-de-costa-do-sauipe/",
+   "ordem": 4,
+   "resumo": "O grupo tocou clássicos na madrugada de 1º de janeiro na Arena Sauipe. A programação do Réveillon do complexo segue com DJ e um pôr do sol com Jau para hóspedes.",
+   "tags": [
+    "shows",
+    "cultura"
+   ],
+   "titulo": "Olodum faz a virada com samba-reggae na Costa do Sauípe",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2027-01-01",
+   "id": "n-olodum-reveillon-sauipe"
   },
   {
    "data": "2026-12-30",
@@ -4974,19 +5017,6 @@
    "id": "n-samba-de-quinta-alto-mar"
   },
   {
-   "data": "2026-12-01",
-   "fonte": "https://www.correio24horas.com.br/salvador/festa-de-santa-barbara-tera-distribuicao-de-2-mil-quentinhas-de-caruru-gratuitas-em-salvador-1226",
-   "ordem": 2,
-   "resumo": "Na sexta (4), o quartel do 1º Batalhão de Bombeiros, na Barroquinha, recebe missa campal às 8h, chegada da procissão às 10h e distribuição gratuita de caruru ao meio-dia.",
-   "tags": [
-    "cultura"
-   ],
-   "titulo": "Festa de Santa Bárbara terá 2 mil quentinhas de caruru grátis",
-   "veiculo": "Correio",
-   "vistoEm": "2026-12-02",
-   "id": "n-santa-barbara-caruru"
-  },
-  {
    "data": "2026-12-13",
    "fonte": "https://aloalobahia.com/noticias/2026/12/13/festa-de-santa-luzia-reune-multidao-de-fieis-em-procissao-pelo-bairro-do-comercio/",
    "ordem": 5,
@@ -5283,19 +5313,6 @@
    "veiculo": "Bahia Notícias",
    "vistoEm": "2026-12-11",
    "id": "n-simone-moreno-verao"
-  },
-  {
-   "data": "2026-12-01",
-   "fonte": "https://aloalobahia.com/noticias/2026/12/01/elevador-lacerda-e-mercado-modelo-receberao-espetaculo-de-luzes-em-festival-gratuito-em-salvador/",
-   "ordem": 1,
-   "resumo": "A 6ª edição do festival de projeções acontece em 12 e 13 de dezembro, com programação gratuita a partir da Praça Maria Felipa, no Comércio.",
-   "tags": [
-    "cultura"
-   ],
-   "titulo": "Festival SSA Mapping projeta luzes no Elevador Lacerda e no Mercado Modelo",
-   "veiculo": "Alô Alô Bahia",
-   "vistoEm": "2026-12-01",
-   "id": "n-ssa-mapping-2026"
   },
   {
    "data": "2026-12-13",
@@ -5652,6 +5669,20 @@
    "id": "n-virada-seguranca-5-mil"
   },
   {
+   "data": "2027-01-01",
+   "fonte": "https://aloalobahia.com/noticias/2027/01/01/timbalada-nattan-e-olodum-sao-atracoes-do-festival-virada-salvador-nesta-sexta-1o/",
+   "ordem": 3,
+   "resumo": "Nesta sexta (1º), o Palco Virada tem Timbalada, Olodum, Nattan, Zé Vaqueiro e Milsinho Toque Dez, e o Palco Brisa recebe Samba Trator, entre outros. Portões às 16h e shows a partir das 19h, com entrada grátis.",
+   "tags": [
+    "timbalada",
+    "shows"
+   ],
+   "titulo": "Timbalada e Olodum tocam hoje na Virada Salvador",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2027-01-01",
+   "id": "n-virada-sexta-timbalada-olodum"
+  },
+  {
    "data": "2026-12-17",
    "fonte": "https://aloalobahia.com/noticias/2026/12/17/carnaval-2027-prefeitura-de-salvador-inicia-vistoria-nos-circuitos-da-folia/",
    "ordem": 8,
@@ -5790,5 +5821,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2026-12-31 16:22"
+ "atualizado": "2027-01-01 10:22"
 }
