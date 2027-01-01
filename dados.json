@@ -3773,6 +3773,20 @@
    "id": "n-jammil-por-do-sol-humaita"
   },
   {
+   "data": "2026-12-31",
+   "fonte": "https://www.bahianoticias.com.br/holofote/noticia/86684-morre-janio-de-carvalho-diretor-do-afoxe-filhos-de-gandhy-aos-64-anos-em-salvador",
+   "ordem": 2,
+   "resumo": "O produtor cultural morreu na quinta (31), aos 64 anos, após complicações do diabetes. A diretoria do afoxé lamentou a perda e lembrou sua defesa da cultura e das religiões de matriz africana.",
+   "tags": [
+    "carnaval",
+    "cultura"
+   ],
+   "titulo": "Morre Jânio de Carvalho, diretor dos Filhos de Gandhy",
+   "veiculo": "Bahia Notícias",
+   "vistoEm": "2027-01-01",
+   "id": "n-janio-carvalho-gandhy"
+  },
+  {
    "data": "2026-12-03",
    "fonte": "https://www.bahianoticias.com.br/holofote/coluna/1211-blog-do-marrom-cercado-de-amigos-jau-comemora-40-anos-de-carreira",
    "ordem": 3,
@@ -4626,6 +4640,21 @@
    "veiculo": "Alô Alô Bahia",
    "vistoEm": "2026-12-22",
    "id": "n-peixe-axezin-natal"
+  },
+  {
+   "data": "2026-12-31",
+   "fonte": "https://aloalobahia.com/noticias/2026/12/31/em-costa-do-sauipe-alexandre-peixe-anuncia-ep-com-bell-marques-e-durval-lelys-para-temporada-de-verao/",
+   "ordem": 1,
+   "resumo": "Durante o Réveillon da Costa do Sauípe, o cantor revelou o EP “Peixe Ft Axé”, previsto para a primeira sexta-feira de janeiro, com participações de Bell Marques, Durval Lelys, Tomate e Tuca Fernandes.",
+   "tags": [
+    "bell",
+    "durval",
+    "lancamento"
+   ],
+   "titulo": "Alexandre Peixe anuncia EP com Bell, Durval, Tomate e Tuca",
+   "veiculo": "Alô Alô Bahia",
+   "vistoEm": "2027-01-01",
+   "id": "n-peixe-ep-bell-durval"
   },
   {
    "data": "2026-12-02",
@@ -5821,5 +5850,5 @@
    "id": "post-maga-convida-2027"
   }
  ],
- "atualizado": "2027-01-01 10:22"
+ "atualizado": "2027-01-01 16:22"
 }
